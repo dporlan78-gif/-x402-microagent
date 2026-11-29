@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T03:47:07.617Z",
+  "generatedAt": "2026-11-29T13:30:20.534Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -158,21 +158,6 @@
       "eligible": true
     },
     {
-      "id": "github-6664880709",
-      "source": "github",
-      "title": "Referral cash rewards: engine + schema (V0006)",
-      "url": "https://github.com/CapturGo/Rewards-Distribution-/issues/2",
-      "description": "## Cash-Based Referral Rewards — payments scope\n\n10% USDC commission to referrer on referred user's APPROVED rewards, for 2 months from referred user's registration. Points system stays untouched (Sai confirmed both run).\n\n### Sai's confirmed decisions\n\n- Window check uses submission `reviewedAt` (approval time), NOT sync time — verify `CapturSubmission` carries it; add to captur-api payload if missing\n- `weeklyLimit: null` — no weekly cap\n- Single-level only — grand_referrer earns nothing\n- Existing referrals inside their window DO earn commissions\n\n### Work items (project #15)\n\n1. **V0006 migration** — `referral_attributions`, `referral_rewards`; ledger cols `reward_kind`, `source_reward_id`, `referral_id`, `referred_user_id`, `commission_bps`; `submission_id` nullable; unique indexes (exactly-once)\n2. **referral/ package** — ReferralContextClient → go-api `POST /api/v1/users/referral-contexts` (PR CapturGo_API---Backend- #2), ReferralAttributionRepository, ReferralRewardService (10% integer-bps math)\n3. **Sync hook** — after `insertIfAbsent` in RewardSyncService; commission rows ride existing payout pipeline unchanged\n4. **DTOs** — rewardKind + referral fields on balance/history\n5. **Endpoints** — `GET /api/v1/referrals/me`, `/rewards` (E3.1/E3.2 contracts), admin `/api/v1/admin/referrals`\n6. **Tests** — 14 spec cases: idempotency, 10% math, expiry boundary (reviewedAt), self-referral, reversal hook, payout dedup\n\nFull spec: REFERRAL_CASH_REWARDS_PLAN.md + AUDIT §E3 in CapturGo/docs.\nBranch: new feature branch off main (do NOT build on the wallet-autofill commits blindly — rebase carefully).",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-6063692800",
       "source": "github",
       "title": "Reward Issue",
@@ -307,6 +292,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6575496923",
+      "source": "github",
+      "title": "MP-V8 · Product validation: Buy crypto with cash: code first, then cash",
+      "url": "https://github.com/Micopay/micopay-protocol/issues/500",
+      "description": "> **How to submit:** apply through the Drips bot. Once **assigned**, copy [`docs/validation/TEMPLATE.md`](https://github.com/Micopay/micopay-protocol/blob/main/docs/validation/TEMPLATE.md) to `docs/validation/responses/MP-V8.md`, fill it in and open a **PR that only adds that file**. Rules: [`docs/validation/README.md`](https://github.com/Micopay/micopay-protocol/blob/main/docs/validation/README.md).\n\n**Drips research task** · `complexity: low` · **one assignee**.\n\n### What we want to learn\n\nWhether the **deposit** flow (you hand over cash, you receive crypto) is clear, including \"**code first, then cash**\" and the \"**I paid and they didn’t confirm**\" button. And whether you see **potential for MicoPay in your country**.\n\nThis is a **short test on testnet**, not a full trade: no real money moves and there are no cash agents online yet. When a step needs another person, stop there and tell us what you understood.\n\n### What you need\n\n- The app: **https://app.micopay.com.mx**\n- A browser on a computer or a phone.\n- The **Varial** wallet on **testnet**. It is the only wallet the web app supports today.\n\n### Your task\n\n1. Write step 1 of the template before signing in.\n2. Sign in with **Varial on testnet** and start a **deposit** (buy crypto with cash).\n3. Go as far as the app lets you. When it needs an agent on the other side, **stop** and read the screen you are on.\n4. Fill in the rest of the template.\n\n### Questions for this issue\n\n- Is it clear when you should hand over the cash, and when you should not yet?\n- What do you think happens if you press \"I paid and they didn’t confirm\"? Does it give you confidence?\n- What would worry you about handing cash to a stranger, and what would calm you down?\n\nSection **5. Your country** of the template is the same for every issue. Please answer it too.\n\n### Privacy first\n\n> ⚠️ No real names, phone numbers, addresses, wallet addresses, recovery phrases, private keys, transaction hashes or financial details. **No amounts of money**, not even ranges; a fee percentage is fine. General country or region only, and **your own** experience. English or Spanish. **Never share your recovery phrase with anyone, including us.**\n\n### Done when\n\nYour first-person, privacy-safe `docs/validation/responses/MP-V8.md` is merged. Answers must point at concrete parts of the app (a screen, a button, a sentence); generic text gets changes requested.\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6498230500",
       "source": "github",
       "title": "Issue Refunds immediately, for the amount paid",
@@ -326,6 +326,21 @@
       "title": "[ISSUE-42] Verified Paid Membership Subscription Workflow",
       "url": "https://github.com/AnishT16/fastora-grocery-delivery/issues/42",
       "description": "- **Module:** `apps.memberships` (Views / Services)\r\n- **User Story:** As a business owner, I want customer membership activation to require a verified payment transaction, eliminating free subscription loopholes.\r\n- **Scope & Description:** Refactor `SubscribeMembershipView`. Require payment intent creation for plan price. Activate `CustomerMembership` only upon verified payment confirmation with transaction reference.\r\n- **Dependencies:** None (Independent)\r\n- **Files Touched:**\r\n  - `backend/apps/memberships/views.py`\r\n  - `backend/apps/memberships/services.py`\r\n- **Acceptance Criteria:** Calling subscribe without payment does not activate membership; verified payment activates 30-day `CustomerMembership(status='ACTIVE')`.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6272399927",
+      "source": "github",
+      "title": "Newsletter module (subscribers, delivery, tracking, analytics, paid issues)",
+      "url": "https://github.com/genfeedai/genfeed.ai/issues/9722",
+      "description": "## Goal\n\nA creator, and Genfeed itself, runs a full newsletter from app.genfeed.ai: write or generate an issue, send it to subscribers in the brand's own look, see who opened and clicked, and charge for it in GEN credits. One module, one place in the app, no outside newsletter tool.\n\nDocument only. The week of 11-09 is a coding lock; nothing here starts until Vincent gives the go.\n\n## Today (verified in code at master `e39a197c`)\n\n- Authoring exists: `Newsletter` model with generation, approval, schedule (`packages/prisma/prisma/schema.prisma`), API at `collections/newsletters`, editor under `apps/web/app/(protected)/[orgSlug]/[brandSlug]/edit/newsletter`.\n- Delivery today is only to a connected third-party publication (`long-form-deliveries.service.ts`). Genfeed never emails an issue itself.\n- `renderNewsletterHtml` turns Markdown into sanitized HTML. There is **no email layout**: no brand logo, banner, colors, footer or plain-text part.\n- Resend sends our own mail one message at a time (`apps/server/notifications/src/services/resend/resend.service.ts`). No batch, no audience.\n- Delivery analytics exist for system mail: `EmailMessage` (accepted, delivered, opened, clicked, bounced, complained), first-party `EmailClick`, signed Resend webhook, suppression list (`email-performance.service.ts`). They are tied to a registered `userId`, so they cannot yet cover outside subscribers.\n- No subscriber model, no subscribe endpoint, no CSV import. The marketing footer's newsletter block links to a third-party sign-up page.\n- Brand has colors, font, watermark logo ids and an end card; `BANNER` exists as an asset category (`asset.enum.ts`). No dedicated newsletter header fields.\n\n## Recommendation\n\nYes, make it a module. The pieces share one subscriber table, one send pipeline and one analytics store, and splitting them across the article, profile and credits work would duplicate all three. The module is one app section (Issues, Subscribers, Analytics, Settings) over three API modules: subscribers, sends, analytics.\n\n## Scope and existing issues\n\n| Area | Issue |\n| --- | --- |\n| Creator profile URLs and showcase | #9662, #9661 (under #9666) |\n| Public subscribe, subscriber model, double opt-in, first send | #9665 (under #9666) |\n| Credits ledger, tips, paid subscriptions, paid issues, earnings, cash-out decision | #9715 to #9720 (under #9714) |\n| App section and module boundaries | new, linked below |\n| Subscriber management: add by email, CSV import and export | new |\n| Email template and brand identity | new |\n| Bulk delivery engine | new (carves the engine out of #9665) |\n| Tracking and analytics | new |\n| Genfeed's own newsletter: homepage, footer, archive | new |\n| Remove third-party newsletter platform references | new |\n\n## Order\n\n1. Decisions below.\n2. #9662 URLs, then subscriber model and subscribe flow (#9665 first half).\n3. Subscriber management in the app (add, CSV).\n4. Email template and brand identity.\n5. Bulk delivery engine, then tracking and analytics.\n6. Genfeed's own newsletter on the homepage, then the reference cleanup (needs a working sign-up before the old link goes).\n7. Credits: #9715, #9716, #9717, #9718, #9719. #9720 is a decision, not a build.\n\n## Decisions needed before building\n\n- Sending domain: shared Genfeed domain first, or each brand verifies its own.\n- Plan limits: subscribers and sends per month per plan (Cloud runtime gate).\n- Platform fee on paid issues (from #9714).\n- Whether the existing connected-publication delivery stays as an optional target.\n- Whether CSV import needs a per-import consent confirmation (recommended: yes).\n\n## Done when\n\nA visitor subscribes on Genfeed's homepage, confirms by email, and receives the next issue in Genfeed's look; the owner imports a CSV in the app; the issue shows opens and clicks; a paid issue is unlocked with credits. Each sub-issue has its own finish condition and evidence.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -371,21 +386,6 @@
       "title": "Paid multi-user service",
       "url": "https://github.com/Lanskask/static-sites-publisher/issues/15",
       "description": "A hosted version with open sign-up instead of an allowlist: plans and billing (Stripe), per-plan quotas, a global disk limit, abuse reporting and takedown, terms of service, backups. Keep one codebase; the self-hosted single-owner setup stays the default. Depends on the isolation issue.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6272399927",
-      "source": "github",
-      "title": "Epic: Newsletter module (subscribers, delivery, tracking, analytics, paid issues)",
-      "url": "https://github.com/genfeedai/genfeed.ai/issues/9722",
-      "description": "## Goal\n\nA creator, and Genfeed itself, runs a full newsletter from app.genfeed.ai: write or generate an issue, send it to subscribers in the brand's own look, see who opened and clicked, and charge for it in GEN credits. One module, one place in the app, no outside newsletter tool.\n\nDocument only. The week of 11-09 is a coding lock; nothing here starts until Vincent gives the go.\n\n## Today (verified in code at master `e39a197c`)\n\n- Authoring exists: `Newsletter` model with generation, approval, schedule (`packages/prisma/prisma/schema.prisma`), API at `collections/newsletters`, editor under `apps/web/app/(protected)/[orgSlug]/[brandSlug]/edit/newsletter`.\n- Delivery today is only to a connected third-party publication (`long-form-deliveries.service.ts`). Genfeed never emails an issue itself.\n- `renderNewsletterHtml` turns Markdown into sanitized HTML. There is **no email layout**: no brand logo, banner, colors, footer or plain-text part.\n- Resend sends our own mail one message at a time (`apps/server/notifications/src/services/resend/resend.service.ts`). No batch, no audience.\n- Delivery analytics exist for system mail: `EmailMessage` (accepted, delivered, opened, clicked, bounced, complained), first-party `EmailClick`, signed Resend webhook, suppression list (`email-performance.service.ts`). They are tied to a registered `userId`, so they cannot yet cover outside subscribers.\n- No subscriber model, no subscribe endpoint, no CSV import. The marketing footer's newsletter block links to a third-party sign-up page.\n- Brand has colors, font, watermark logo ids and an end card; `BANNER` exists as an asset category (`asset.enum.ts`). No dedicated newsletter header fields.\n\n## Recommendation\n\nYes, make it a module. The pieces share one subscriber table, one send pipeline and one analytics store, and splitting them across the article, profile and credits work would duplicate all three. The module is one app section (Issues, Subscribers, Analytics, Settings) over three API modules: subscribers, sends, analytics.\n\n## Scope and existing issues\n\n| Area | Issue |\n| --- | --- |\n| Creator profile URLs and showcase | #9662, #9661 (under #9666) |\n| Public subscribe, subscriber model, double opt-in, first send | #9665 (under #9666) |\n| Credits ledger, tips, paid subscriptions, paid issues, earnings, cash-out decision | #9715 to #9720 (under #9714) |\n| App section and module boundaries | new, linked below |\n| Subscriber management: add by email, CSV import and export | new |\n| Email template and brand identity | new |\n| Bulk delivery engine | new (carves the engine out of #9665) |\n| Tracking and analytics | new |\n| Genfeed's own newsletter: homepage, footer, archive | new |\n| Remove third-party newsletter platform references | new |\n\n## Order\n\n1. Decisions below.\n2. #9662 URLs, then subscriber model and subscribe flow (#9665 first half).\n3. Subscriber management in the app (add, CSV).\n4. Email template and brand identity.\n5. Bulk delivery engine, then tracking and analytics.\n6. Genfeed's own newsletter on the homepage, then the reference cleanup (needs a working sign-up before the old link goes).\n7. Credits: #9715, #9716, #9717, #9718, #9719. #9720 is a decision, not a build.\n\n## Decisions needed before building\n\n- Sending domain: shared Genfeed domain first, or each brand verifies its own.\n- Plan limits: subscribers and sends per month per plan (Cloud runtime gate).\n- Platform fee on paid issues (from #9714).\n- Whether the existing connected-publication delivery stays as an optional target.\n- Whether CSV import needs a per-import consent confirmation (recommended: yes).\n\n## Done when\n\nA visitor subscribes on Genfeed's homepage, confirms by email, and receives the next issue in Genfeed's look; the owner imports a CSV in the app; the issue shows opens and clicks; a paid issue is unlocked with credits. Each sub-issue has its own finish condition and evidence.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

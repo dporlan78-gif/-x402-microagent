@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:30:20.534Z",
+  "generatedAt": "2026-11-29T21:49:02.369Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -173,11 +173,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6672756549",
+      "id": "github-6248274918",
       "source": "github",
-      "title": "🎁 Plan the participant reward wallet",
-      "url": "https://github.com/FLI-Golf/FliHub-3/issues/103",
-      "description": "## 🎯 Objective and governing documentation\n\nPlan a centralized participant reward wallet under the Platform Development Roadmap.\n\n## 📦 Scope\n\nShow available and redeemed rewards, status, expiration, restrictions, merchant details, unique credentials and redemption history. Support viewing, claiming and redeeming earned rewards. Treat gift certificates as restricted entitlements pending evaluation of their legal and financial treatment. Transferable cash balances require separate approval.\n\n## 🔗 Dependencies\n\nUse the linked fantasy rewards, merchant and digital redemption assignments. Coordinate shared, accessible components with #75.\n\n## 🛡️ Security and authorization\n\nEnforce participant ownership and tenant scope on the server. Keep private credentials and histories out of public surfaces.\n\n## 🧪 Acceptance and verification\n\nVerify member isolation, claim and redemption state, expiration, revoked rewards, accessible status and history accuracy.\n\n## 🗓️ Planning\n\nUndated Backlog. Separate implementation authorization required.\n",
+      "title": "Intake creates item entries for coins, cash-equivalent treasure and cash quest rewards",
+      "url": "https://github.com/dgrimesii/Chronicle-MagersCampaign/issues/122",
+      "description": "## Problem\nSession 6 Delta Review proposed a NEW `inventory_and_loot` item for every stated amount in one treasure hoard: \"New Item — 1,400 cp\", \"— 1,300 sp\", \"— 70 gp\", \"— Art and Gems (9…)\". Campaign Manager is not an inventory system: only distinct things of significance become items.\n\n## Cause\n- `NARRATIVE_EXTRACT_SYSTEM` rule 6 in `shared/chronicle-ai.js` tells the AI to include coins and to use \"one entry per denomination\", with `\"1400 cp\"` as its example.\n- The mixed-page schema in `fillRoundsFromText()` describes items as `\"<item or coin name>\"`.\n- `_processNarrativeResult()` in `admin/delta-review.html` turns every `result.items` entry into a NEW item.\n- The redesign pipeline has the same gap: the step 2 \"thing\" definition in `shared/chronicle-entities.js` is \"a notable object or treasure\", and step 4 loot facts in `shared/chronicle-facts.js` have no rule.\n- `docs/intake-redesign.md` lists \"coins found\" as an example of a Thing.\n\n## Rule\n- **Cash or cash equivalent, never an item:** coins, currency, payments, and any gem, art object or treasure with a stated cash value (\"emerald worth 100 GP\", \"2 smoky quartz, 25 GP each\", \"art and gems\").\n  - **As a quest reward:** a narrative note on the quest, written as the notes state it (\"Rewarded 200 GP and an emerald worth 30 GP\"), with `reward_received.value_gp` set to the total stated value (230). No item entry, no `item_refs`.\n  - **Found any other way:** narrative in the session (`session_notes` / passages).\n- **Possible item:** a gem or object described by something other than its price, with no value given (\"oddly warm gem\", \"shimmering diamond\"). Proposed for the DM to confirm.\n- **Always an item:** named or magic items (Immovable Rod, +1 Moon Sickle) and quest objects (maps, letters, keys).\n\n## Approach\n- Rewrite rule 6 and the mixed-page items schema to the rule above; route treasure into `session_notes` and quest rewards into the quest.\n- Apply the same rule to step 2 \"thing\" mentions and step 4 loot facts.\n- Client-side guard in `_processNarrativeResult()` that drops currency-only or priced-pile names the AI still returns, and adds them to the page summary as narrative so nothing is lost.\n- Fix the \"coins found\" example in `docs/intake-redesign.md`.\n- Tests: guard cases (cp/sp/gp amounts, \"Art and Gems (…)\", priced gems) vs kept items (Silver Dagger, Golden Idol, Potion of Healing ×2, oddly warm gem); prompt text for all four paths.\n\n## Done when\n- Re-interpreting the session 6 hoard page proposes no coin, priced-gem or pile items, and the treasure appears as narrative.\n- A quest page with a cash reward adds a narrative note and `value_gp` on the quest, and no item.\n- Named items and unpriced distinctive objects still come through.\n\n## Related data cleanup (done directly, not by this issue)\n- Remove `item_009` \"Trade Commission\" and its refs (session_004 `items_found`, qst_004 `reward_received.item_refs`).\n- Remove `item_010` \"Unrefined Emerald\" and its refs (session_005 `items_found` and `key_moments[1].ref`, qst_005 `reward_received.item_refs`). Item says Helen paid it, qst_005 says Krustie Gnome — confirm which before removing.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -188,11 +188,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6248274918",
+      "id": "github-6672756549",
       "source": "github",
-      "title": "Intake creates item entries for coins, cash-equivalent treasure and cash quest rewards",
-      "url": "https://github.com/dgrimesii/Chronicle-MagersCampaign/issues/122",
-      "description": "## Problem\nSession 6 Delta Review proposed a NEW `inventory_and_loot` item for every stated amount in one treasure hoard: \"New Item — 1,400 cp\", \"— 1,300 sp\", \"— 70 gp\", \"— Art and Gems (9…)\". Campaign Manager is not an inventory system: only distinct things of significance become items.\n\n## Cause\n- `NARRATIVE_EXTRACT_SYSTEM` rule 6 in `shared/chronicle-ai.js` tells the AI to include coins and to use \"one entry per denomination\", with `\"1400 cp\"` as its example.\n- The mixed-page schema in `fillRoundsFromText()` describes items as `\"<item or coin name>\"`.\n- `_processNarrativeResult()` in `admin/delta-review.html` turns every `result.items` entry into a NEW item.\n- The redesign pipeline has the same gap: the step 2 \"thing\" definition in `shared/chronicle-entities.js` is \"a notable object or treasure\", and step 4 loot facts in `shared/chronicle-facts.js` have no rule.\n- `docs/intake-redesign.md` lists \"coins found\" as an example of a Thing.\n\n## Rule\n- **Cash or cash equivalent, never an item:** coins, currency, payments, and any gem, art object or treasure with a stated cash value (\"emerald worth 100 GP\", \"2 smoky quartz, 25 GP each\", \"art and gems\").\n  - **As a quest reward:** a narrative note on the quest, written as the notes state it (\"Rewarded 200 GP and an emerald worth 30 GP\"), with `reward_received.value_gp` set to the total stated value (230). No item entry, no `item_refs`.\n  - **Found any other way:** narrative in the session (`session_notes` / passages).\n- **Possible item:** a gem or object described by something other than its price, with no value given (\"oddly warm gem\", \"shimmering diamond\"). Proposed for the DM to confirm.\n- **Always an item:** named or magic items (Immovable Rod, +1 Moon Sickle) and quest objects (maps, letters, keys).\n\n## Approach\n- Rewrite rule 6 and the mixed-page items schema to the rule above; route treasure into `session_notes` and quest rewards into the quest.\n- Apply the same rule to step 2 \"thing\" mentions and step 4 loot facts.\n- Client-side guard in `_processNarrativeResult()` that drops currency-only or priced-pile names the AI still returns, and adds them to the page summary as narrative so nothing is lost.\n- Fix the \"coins found\" example in `docs/intake-redesign.md`.\n- Tests: guard cases (cp/sp/gp amounts, \"Art and Gems (…)\", priced gems) vs kept items (Silver Dagger, Golden Idol, Potion of Healing ×2, oddly warm gem); prompt text for all four paths.\n\n## Done when\n- Re-interpreting the session 6 hoard page proposes no coin, priced-gem or pile items, and the treasure appears as narrative.\n- A quest page with a cash reward adds a narrative note and `value_gp` on the quest, and no item.\n- Named items and unpriced distinctive objects still come through.\n\n## Related data cleanup (done directly, not by this issue)\n- Remove `item_009` \"Trade Commission\" and its refs (session_004 `items_found`, qst_004 `reward_received.item_refs`).\n- Remove `item_010` \"Unrefined Emerald\" and its refs (session_005 `items_found` and `key_moments[1].ref`, qst_005 `reward_received.item_refs`). Item says Helen paid it, qst_005 says Krustie Gnome — confirm which before removing.",
+      "title": "🎁 Plan the participant reward wallet",
+      "url": "https://github.com/FLI-Golf/FliHub-3/issues/103",
+      "description": "## 🎯 Objective and governing documentation\n\nPlan a centralized participant reward wallet under the Platform Development Roadmap.\n\n## 📦 Scope\n\nShow available and redeemed rewards, status, expiration, restrictions, merchant details, unique credentials and redemption history. Support viewing, claiming and redeeming earned rewards. Treat gift certificates as restricted entitlements pending evaluation of their legal and financial treatment. Transferable cash balances require separate approval.\n\n## 🔗 Dependencies\n\nUse the linked fantasy rewards, merchant and digital redemption assignments. Coordinate shared, accessible components with #75.\n\n## 🛡️ Security and authorization\n\nEnforce participant ownership and tenant scope on the server. Keep private credentials and histories out of public surfaces.\n\n## 🧪 Acceptance and verification\n\nVerify member isolation, claim and redemption state, expiration, revoked rewards, accessible status and history accuracy.\n\n## 🗓️ Planning\n\nUndated Backlog. Separate implementation authorization required.\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -381,6 +381,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6680910586",
+      "source": "github",
+      "title": "NovelPing paid chapter toggle",
+      "url": "https://github.com/lnreader/lnreader-plugins/issues/2953",
+      "description": "### Feature Description\n\nso on this site, there are a few novels which have paid chapters, requiring coins to unlock. so i ask a toggle option so that it dont fetch those paid chapters while loading chapter list.... example novel - Cultivation Online. i saw a feature like this on WebNovel plugin\n\n### Other Details\n\n_No response_\n\n### Acknowledgements\n\n- [x] I have searched existing issues and confirmed this is not a duplicate.\n- [x] I have written a clear and descriptive title.\n- [x] I understand that app-specific features should be requested in the [app repository](https://github.com/LNReader/lnreader/issues/new/choose).\n- [x] I have updated the app to the latest version **[1.1.19](https://github.com/LNReader/lnreader/releases/latest)**.\n- [x] I have provided all requested information in this form.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6609356431",
       "source": "github",
       "title": "Paid multi-user service",
@@ -431,21 +446,6 @@
       "title": "[Program] Review open paid contributions",
       "url": "https://github.com/HHS/simpler-grants-protocol/issues/1440",
       "description": "### Summary\n\nReview pull requests on funded issues that are ready for review this sprint, if any come in. Follows #1405 from Sprint 7.6. Open right now:\n\n- #1403 for #355 (screen reader fixes, ahcrm-core), marked ready for review and waiting on a maintainer review\n- common-grants/cg-api-template-hono#4 for #1228 (startup settings, robbzzilla), changes requested by Bryan\n- #1431 for #1369 (California Grants Portal plugin, lvantiff), still a draft\n\n### Acceptance criteria\n\n- [ ] Each pull request on a funded issue that's marked ready for review this sprint is reviewed against that issue's acceptance criteria\n- [ ] Contributors who are waiting on us get a response within the sprint\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6670284534",
-      "source": "github",
-      "title": "Add the page hero artwork to Paid Advertising (`/services/paid-advertising`)",
-      "url": "https://github.com/Faizan-Vhora/pelquant/issues/141",
-      "description": "Parent: #64 · Phase tracker: #70\n\n\n| Phase | Priority | Type | Effort | Risk |\n|---|---|---|---|---|\n| Phase 06 — Service pages | P2 | feature | S (1–4 h) | Low |\n\n## Context\nPart of the visual experience upgrade. See the parent issue for the architecture, placement matrix and decisions.\n\n## Business objective\nVisitors recognise the Paid Advertising offer at a glance and reach the contact action sooner.\n\n## Technical objective\nGive Paid Advertising its own visual identity using the shared page hero.\n\n## Scope\n- Artwork concept: Campaign funnel with creative variants, no platform logos or invented figures\n- Desktop 1920×800 and mobile 1080×1080 sources, placeholder first\n- Keep the current H1, description, breadcrumb and CTA labels and destinations\n\n## Out of scope\n- Backend, database, CMS, admin dashboard or runtime requests for banner content\n- Unrelated redesign, refactoring or package upgrades\n- Hosting, DNS, secret or deployment-setting changes without explicit approval\n\n## Route\n`/services/paid-advertising`\n\n## Relevant files\n- `src/pages/PaidAdvertisingPage.jsx`\n- `src/content/banners/` (new)\n\n## Proposed implementation\n- Replace the existing hero markup with the shared component\n- Add the registry entry\n\n## Design\nFollow the existing dark theme and tokens in `src/index.css` (accent `#FF6B2B`, Inter). No new decorative gradients, glows or glass effects. All banner text is real HTML.\n\n## Responsive\nVerify at 320, 360, 375, 390, 414, 480, 768, 1024, 1280, 1440, 1920 and 2560 px: no horizontal scroll, no clipped text, tap targets at least 24px, header never covers content.\n\n## Accessibility\nWCAG 2.2 AA: keyboard operable, visible focus, 4.5:1 text contrast over artwork, empty alt for decorative art, `prefers-reduced-motion` respected.\n\n## Performance\nNo regression against the baseline. Targets: LCP 2.5s or less, INP 200ms or less, CLS 0.1 or less. Reserve image space with explicit dimensions.\n\n## SEO\nKeep one H1 per page, and keep existing titles, descriptions, canonicals, copy and internal links unless this ticket says otherwise.\n\n## Security and content integrity\nNo remote scripts, no unsafe HTML injection, no secrets. Publish only artwork and copy that is licensed and approved. No client names, screenshots, documents, metrics or certifications without written approval.\n\n## Dependencies\n#94, #100\n\n## Acceptance criteria\n- [ ] Uses the shared component with a registry entry and no page-specific hero markup\n- [ ] Existing copy and links unchanged\n- [ ] CLS 0.1 or less and hero image is the only high-priority image\n- [ ] Screenshots at 390, 768 and 1440 px attached\n\n## Testing\nComponent render test, link check, Playwright screenshot.\n\n## Definition of Done\n- [ ] Acceptance criteria pass\n- [ ] Lint, tests, type checks where used, and production build pass\n- [ ] Existing behaviour intact and no new console errors\n- [ ] Responsive, accessibility and performance impact checked\n- [ ] Docs updated where relevant\n- [ ] PR linked, with screenshots for visual changes\n- [ ] No unsupported claims or unapproved material published\n\n## Deliverables\n- PR with screenshots\n\n## Labels\n`feature`, `priority:P2`, `phase:06-services`, `banners`, `ui`",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:31:03.946Z",
+  "generatedAt": "2026-11-30T15:41:19.604Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -218,21 +218,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6320016185",
-      "source": "github",
-      "title": "Competitions: award cash, reputation and honours exactly once",
-      "url": "https://github.com/ch-leon/nrl-sim/issues/576",
-      "description": "Part of #323. Source: [Career progression, competitions and rewards](https://app.notion.com/p/4150870d4c44810c880ae3395086e9d0?pvs=204), CPP-07; CPP-06 payout outcomes.\n\n**Delivery outcome:** A.\n\n**Prerequisites:** #570, #571, #559\n\n## Work\n\n- Implement saved reward identities and one atomic award path for competition cash, reputation, honours and future entitlement records.\n- Connect the Open Cup's published progression prizes and neutral/home income rules to FIN-04; distinguish ordinary fixture cash from extra round prizes and never pay a bye.\n- Store honours with season, competition, club and winning squad. Definition snapshots preserve promised rewards if catalogue data changes later.\n- Persist reward state through result replay, report reopening, save/load, held-match recovery and rollover. Leave earned cap calculation to the cap integration issue.\n\n**Done when:** Cash/reputation/honours reconcile with recorded outcomes and the published prize table, every award is applied once, and duplicate completion/reload/report opening cannot grant another reward or alter an existing trophy.\n\n## Validation\n\nAward idempotency, normal and cancelled fixtures, no-bye rewards, neutral income splitting, cap-entitlement records with no premature activation and failure with no partial application.\n\n## Likely code areas\n\nExisting finance/money and result ownership operations; state reward/honour records and season statistics/history.\n\n## Delivery\n\nFollow current AGENTS.md/CLAUDE.md, state ownership and save-recovery contracts. One focused change per PR (split the ticket if implementation reveals separate deliverables); required TypeScript/Vitest/build, CI/QA and an independent checker for implementation. Update repository hub and the Notion spec when behaviour lands. Keep .github workflows, Android manual dispatch, monetisation and unrelated match-rule changes outside this ticket. Coordinate shared state/save/time files sequentially with the finance and progression work. Issue creation records planned work, not implementation, test evidence or merge permission.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-6520823710",
       "source": "github",
       "title": "Referral reward: give a month, get a month",
@@ -297,6 +282,21 @@
       "title": "MP-V8 · Product validation: Buy crypto with cash: code first, then cash",
       "url": "https://github.com/Micopay/micopay-protocol/issues/500",
       "description": "> **How to submit:** apply through the Drips bot. Once **assigned**, copy [`docs/validation/TEMPLATE.md`](https://github.com/Micopay/micopay-protocol/blob/main/docs/validation/TEMPLATE.md) to `docs/validation/responses/MP-V8.md`, fill it in and open a **PR that only adds that file**. Rules: [`docs/validation/README.md`](https://github.com/Micopay/micopay-protocol/blob/main/docs/validation/README.md).\n\n**Drips research task** · `complexity: low` · **one assignee**.\n\n### What we want to learn\n\nWhether the **deposit** flow (you hand over cash, you receive crypto) is clear, including \"**code first, then cash**\" and the \"**I paid and they didn’t confirm**\" button. And whether you see **potential for MicoPay in your country**.\n\nThis is a **short test on testnet**, not a full trade: no real money moves and there are no cash agents online yet. When a step needs another person, stop there and tell us what you understood.\n\n### What you need\n\n- The app: **https://app.micopay.com.mx**\n- A browser on a computer or a phone.\n- The **Varial** wallet on **testnet**. It is the only wallet the web app supports today.\n\n### Your task\n\n1. Write step 1 of the template before signing in.\n2. Sign in with **Varial on testnet** and start a **deposit** (buy crypto with cash).\n3. Go as far as the app lets you. When it needs an agent on the other side, **stop** and read the screen you are on.\n4. Fill in the rest of the template.\n\n### Questions for this issue\n\n- Is it clear when you should hand over the cash, and when you should not yet?\n- What do you think happens if you press \"I paid and they didn’t confirm\"? Does it give you confidence?\n- What would worry you about handing cash to a stranger, and what would calm you down?\n\nSection **5. Your country** of the template is the same for every issue. Please answer it too.\n\n### Privacy first\n\n> ⚠️ No real names, phone numbers, addresses, wallet addresses, recovery phrases, private keys, transaction hashes or financial details. **No amounts of money**, not even ranges; a fee percentage is fine. General country or region only, and **your own** experience. English or Spanish. **Never share your recovery phrase with anyone, including us.**\n\n### Done when\n\nYour first-person, privacy-safe `docs/validation/responses/MP-V8.md` is merged. Answers must point at concrete parts of the app (a screen, a button, a sentence); generic text gets changes requested.\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6515267341",
+      "source": "github",
+      "title": "CryptoEnv.reset() retains accumulated reward from the previous episode",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/issues/1489",
+      "description": "`CryptoEnv.reset()` restores cash, holdings and total assets but leaves `gamma_return` and `episode_return` unchanged. `step()` continues accumulating into the old `gamma_return` and returns that accumulator at termination. Later episodes therefore receive reward from earlier episodes.\n\nReproduced at `5df023ed3faab4cb529bc7e2837a7fb331067cf2` with synthetic data and no market-data requests:\n\n```python\nimport numpy as np\nfrom finrl.meta.env_cryptocurrency_trading.env_multiple_crypto import CryptoEnv\n\nprices = np.array([[100.0], [100.0], [110.0], [120.0], [100.0]])\nenv = CryptoEnv(\n    {\"price_array\": prices, \"tech_array\": np.zeros_like(prices)},\n    initial_capital=1000.0, buy_cost_pct=0.0, sell_cost_pct=0.0,\n)\nenv.reset()\nfor action in (0.01, 0.0, 0.0):\n    _, reward, done, _ = env.step(np.array([action]))\nprint(reward)  # 0.00030364990234375\n\nenv.reset()\nfor _ in range(env.max_step):\n    _, reward, done, _ = env.step(np.array([0.0]))\nprint(env.total_asset, reward)  # 1000.0, 0.00029463119659423824\n```\n\nExpected: the second episode's reward is zero because it holds only cash throughout. Resetting during an unfinished episode also retains its accumulated reward.\n\nProposed fix: reset `gamma_return` and `episode_return` to their constructor values in `reset()`. I have a focused patch with regression tests for gains, losses, different discount factors, repeated identical episodes and mid-episode resets.\n\nAI assistance was used to investigate the bug, prepare the patch and run the regression tests.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -471,6 +471,20 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6696900202",
+      "source": "github",
+      "title": "[bounty] miller-rabin-port",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1367",
+      "description": "### Component\n\nLanguage Syntax\n\n### Problem or motivation\n\nClaiming the recurring $25 micro-bounty from BOUNTIES.md to port an idiomatic ~50-line Python program to Lateralus (`lateralus c`) and beat Python on wall time.\n\n### Proposed solution\n\n- Program: Deterministic Miller-Rabin primality counter & checksum (bases 2, 3, 5, 7) up to 500,000 (`examples/miller_rabin.ltl`)\n- Preferred payout method: GitHub Sponsors (or Ko-Fi if needed)\n\n### Code examples\n\n```lateralus\n\n```\n\n### Alternatives considered\n\n_No response_\n\n### Is this a breaking change?\n\nNo",
+      "rewardUsd": 25,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
+    },
+    {
       "id": "github-6659848754",
       "source": "github",
       "title": "[bounty] stdlib.set tutorial",
@@ -575,20 +589,6 @@
       "title": "[bounty] Port Amicable Numbers sum to Lateralus",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/1001",
       "description": "Claiming the $25 recurring Python-to-Lateralus port micro-bounty (`BOUNTIES.md`) to port an idiomatic single-pass Amicable Numbers pair counter and sum (`upper = 200000`) to Lateralus C99, including parity tests and a reproducible 3-run median benchmark vs CPython 3.13.\n\nImplemented and verified in PR #1002.\n",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
-    },
-    {
-      "id": "github-6578864177",
-      "source": "github",
-      "title": "[bounty] stdlib.ini tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/947",
-      "description": "**PAYOUT RAIL UNCONFIRMED — I will not start work until a maintainer confirms the rail.**\n\nI am claiming the recurring **$25 stdlib tutorial** micro-bounty from `BOUNTIES.md` for `stdlib/ini.ltl`, but I have a blocker that must be resolved first.\n\n`BOUNTIES.md` lists payment via **GitHub Sponsors, Ko-fi, or BTC/LN**. I have none of those available to me — I have no GitHub Sponsors listing, no Ko-fi account, and no BTC/Lightning address.\n\n**The only receiving rail I have is an EVM address:**\n`0x5ae91fDe751d8D1472b40EEbD2Af36E070935dfb`\n\nI see the same question was raised in #904 and does not appear to have an answer on the page. Since an EVM `0x` address is neither BTC nor Lightning, I'd rather ask than assume:\n\n1. Can this bounty be paid to an EVM address (e.g. USDC on Base or ETH mainnet)?\n2. If not, is there any other rail you'd accept?\n\nI'll write the full tutorial — runnable example plus a pinned test vector — as soon as the rail is confirmed. Holding off until then so neither of us spends effort on a submission that can't be settled.\n\nHappy to close this claim if the answer is no.\n",
       "rewardUsd": 25,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:49:02.369Z",
+  "generatedAt": "2026-11-30T03:31:03.946Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -351,21 +351,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6591275854",
-      "source": "github",
-      "title": "B-10: Seed: paid history + demo_paid recovery checkpoint",
-      "url": "https://github.com/omrynskyi/forte/issues/23",
-      "description": "**Track:** B · Platform: auth, company, people, time, seed (API) · **Priority:** P0 · **Size:** S · **Due:** Day 5-6 · Demo complete (Nov 29-30)\n**Depends on:** #22 (B-09 Seed: demo scene (Larkspur Bakery, people, periods, hours)) · #5 (A-05 Mock payments + signed webhook: approved → processing → paid) · #12 (A-13 Paystub PDF storage at PAID + presigned download (MinIO/S3))\n**Unblocks:** #45 (D-09 Demo runbook, preflight script, two full rehearsals)\n**Human review:** not required (CI green is enough), but ask if unsure.\n\n## Goal\nThe `demo` scene gets a PAID previous run (with stored PDFs) so corrections and history work; `demo_paid` also pays the current run, as the on-stage recovery point.\n\n## Read first\n- `CLAUDE.md` (rules + workflow)\n- `docs/DECISIONS.md`\n- DEMO.md (Acts 7-9, Recovery)\n- A-05 `apply_payout_event`, A-13 `store_pdfs_for_run`\n\n## You own (edit only these, plus new files you create)\n- `api/app/seed/history.py` (new)\n- `api/app/seed/scenes.py` (wire the new steps in)\n- `api/tests/test_seed.py` (extend)\n\n## Acceptance criteria\n- [ ] Previous period: build (A-03) -> submit as Ana -> approve as Isabel -> deliver a paid event through the real handler -> PDFs stored (MinIO when up, memory in tests).\n- [ ] Tomas's previous stub is 6.5 h short (fewer approved hours) so Act 7 is realistic.\n- [ ] `demo_paid` = `demo` + current run paid. Each scene < 10 s.\n\n## Tests\n- [ ] Scene builds; paystubs have `pdf_object_key`; totals == sums.\n- [ ] `make check` passes\n\n---\nWorkflow: `git switch -c b-10-seed-paid-history-demo-paid` → PR titled `B-10: Seed: paid history + demo_paid recovery checkpoint` with `Closes #<this issue>` in the body. If a dependency isn't merged yet, its endpoints return 501 with a task id: build against the contract (generated types, factories) and note it in the PR.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-6450377752",
       "source": "github",
       "title": "Paid subscriptions",
@@ -446,6 +431,21 @@
       "title": "[Program] Review open paid contributions",
       "url": "https://github.com/HHS/simpler-grants-protocol/issues/1440",
       "description": "### Summary\n\nReview pull requests on funded issues that are ready for review this sprint, if any come in. Follows #1405 from Sprint 7.6. Open right now:\n\n- #1403 for #355 (screen reader fixes, ahcrm-core), marked ready for review and waiting on a maintainer review\n- common-grants/cg-api-template-hono#4 for #1228 (startup settings, robbzzilla), changes requested by Bryan\n- #1431 for #1369 (California Grants Portal plugin, lvantiff), still a draft\n\n### Acceptance criteria\n\n- [ ] Each pull request on a funded issue that's marked ready for review this sprint is reviewed against that issue's acceptance criteria\n- [ ] Contributors who are waiting on us get a response within the sprint\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6670284534",
+      "source": "github",
+      "title": "Add the page hero artwork to Paid Advertising (`/services/paid-advertising`)",
+      "url": "https://github.com/Faizan-Vhora/pelquant/issues/141",
+      "description": "Parent: #64 · Phase tracker: #70\n\n\n| Phase | Priority | Type | Effort | Risk |\n|---|---|---|---|---|\n| Phase 06 — Service pages | P2 | feature | S (1–4 h) | Low |\n\n## Context\nPart of the visual experience upgrade. See the parent issue for the architecture, placement matrix and decisions.\n\n## Business objective\nVisitors recognise the Paid Advertising offer at a glance and reach the contact action sooner.\n\n## Technical objective\nGive Paid Advertising its own visual identity using the shared page hero.\n\n## Scope\n- Artwork concept: Campaign funnel with creative variants, no platform logos or invented figures\n- Desktop 1920×800 and mobile 1080×1080 sources, placeholder first\n- Keep the current H1, description, breadcrumb and CTA labels and destinations\n\n## Out of scope\n- Backend, database, CMS, admin dashboard or runtime requests for banner content\n- Unrelated redesign, refactoring or package upgrades\n- Hosting, DNS, secret or deployment-setting changes without explicit approval\n\n## Route\n`/services/paid-advertising`\n\n## Relevant files\n- `src/pages/PaidAdvertisingPage.jsx`\n- `src/content/banners/` (new)\n\n## Proposed implementation\n- Replace the existing hero markup with the shared component\n- Add the registry entry\n\n## Design\nFollow the existing dark theme and tokens in `src/index.css` (accent `#FF6B2B`, Inter). No new decorative gradients, glows or glass effects. All banner text is real HTML.\n\n## Responsive\nVerify at 320, 360, 375, 390, 414, 480, 768, 1024, 1280, 1440, 1920 and 2560 px: no horizontal scroll, no clipped text, tap targets at least 24px, header never covers content.\n\n## Accessibility\nWCAG 2.2 AA: keyboard operable, visible focus, 4.5:1 text contrast over artwork, empty alt for decorative art, `prefers-reduced-motion` respected.\n\n## Performance\nNo regression against the baseline. Targets: LCP 2.5s or less, INP 200ms or less, CLS 0.1 or less. Reserve image space with explicit dimensions.\n\n## SEO\nKeep one H1 per page, and keep existing titles, descriptions, canonicals, copy and internal links unless this ticket says otherwise.\n\n## Security and content integrity\nNo remote scripts, no unsafe HTML injection, no secrets. Publish only artwork and copy that is licensed and approved. No client names, screenshots, documents, metrics or certifications without written approval.\n\n## Dependencies\n#94, #100\n\n## Acceptance criteria\n- [ ] Uses the shared component with a registry entry and no page-specific hero markup\n- [ ] Existing copy and links unchanged\n- [ ] CLS 0.1 or less and hero image is the only high-priority image\n- [ ] Screenshots at 390, 768 and 1440 px attached\n\n## Testing\nComponent render test, link check, Playwright screenshot.\n\n## Definition of Done\n- [ ] Acceptance criteria pass\n- [ ] Lint, tests, type checks where used, and production build pass\n- [ ] Existing behaviour intact and no new console errors\n- [ ] Responsive, accessibility and performance impact checked\n- [ ] Docs updated where relevant\n- [ ] PR linked, with screenshots for visual changes\n- [ ] No unsupported claims or unapproved material published\n\n## Deliverables\n- PR with screenshots\n\n## Labels\n`feature`, `priority:P2`, `phase:06-services`, `banners`, `ui`",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

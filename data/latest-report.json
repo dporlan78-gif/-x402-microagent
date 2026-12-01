@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:41:19.604Z",
+  "generatedAt": "2026-12-01T06:59:06.504Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -396,6 +396,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6614297813",
+      "source": "github",
+      "title": "[Program] Review open paid contributions",
+      "url": "https://github.com/HHS/simpler-grants-protocol/issues/1440",
+      "description": "### Summary\n\nReview pull requests on funded issues that are ready for review this sprint, if any come in. Follows #1405 from Sprint 7.6. Open right now:\n\n- #1403 for #355 (screen reader fixes, ahcrm-core), marked ready for review and waiting on a maintainer review\n- common-grants/cg-api-template-hono#4 for #1228 (startup settings, robbzzilla), changes requested by Bryan\n- #1431 for #1369 (California Grants Portal plugin, lvantiff), still a draft\n\n### Acceptance criteria\n\n- [ ] Each pull request on a funded issue that's marked ready for review this sprint is reviewed against that issue's acceptance criteria\n- [ ] Contributors who are waiting on us get a response within the sprint\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6480358567",
       "source": "github",
       "title": "feat(paid): paid read gate over a recorded exclusion view",
@@ -416,21 +431,6 @@
       "title": "Complete #3714 native bug-issue paid-label guard acceptance",
       "url": "https://github.com/WingedGuardian/GENesis-AGI/issues/4773",
       "description": "## Remaining acceptance\n\nPR #3714 declares a post-merge work-issue trial and a repeat with a `bug` issue and Verification answers. Its original receipt explicitly skipped applying `devin-ready`, because that label can start a paid session.\n\nRead-only recovery now establishes the ordinary work and bug missing-label roundtrips on closed scratch issues #3730 and #3731. GitHub Actions added `premises-missing`, removed it after the corresponding answers were supplied, and the owner closed both issues. The bug label was retained.\n\nFive natural issues (#3729, #3732, #3751, #3752 and #3753) also have actual owner additions and bot removals of `devin-ready`, paired with bot comments whose first line is `(aside)` and that name the six missing premises. Their complete label-event histories contain no `bug` label. The scratch bug issue #3731 has no `devin-ready` event. This establishes real guard effects, but not the exact native bug-with-Verification repeat. It does not establish that this branch has never worked or that the guard is defective.\n\nCurrent verification passed 225 cases across the complete Actions-gate, shared-reader and plan-hook modules plus the changed importer-parity test. Another 314 independent original/current observations include actual script processes using an owned `gh` executable, verified-bug and opposite cases, fresh-state reads, failure propagation and first-write ordering. These are controlled mechanism evidence, not the missing native receipt.\n\n## Acceptance\n\n- Prefer recovering retained, attributable GitHub Actions evidence for the bug case during ordinary authorized work. If a new trial is necessary, an operator must first have explicit authorization for its label, possible paid-session and spending effects. This issue itself authorizes no paid launch or new application of `devin-ready`.\n- For a `bug` issue with five complete Verification answers but missing the six premise answers, confirm the real workflow removes `devin-ready` and posts the missing-six comment with `(aside)` on its first line. Confirm `premises-missing` follows the bug's Verification section independently of that paid-label decision.\n- Retain an opposite case showing that complete premise answers allow the paid label to remain, while the bug's own missing-label status still follows Verification. Recover existing evidence where possible; close any authorized scratch issues after the trial.\n- Record the actual workflow/code revision, issue, relevant run/job or label-event identifiers and comment links. Do not infer a run head from a bot comment. Add the evidence to #3714's verification obligation and read back its result.\n\nThe owner already accepted that the external integration can start before the guard removes the label. Preserve that stated limit. This task does not request a preventive hook, an atomic-startup guarantee, or a new guard design. #4045 is a separate native plan-approval acceptance task; #4182's token-created issue-label fix and #4158's later test failures do not supply this receipt.\n\n## Premise checks\n\n1. The missing requirement comes from #3714's exact E2E declaration and its explicit post-merge receipt. Actual retained label events and bot comments establish the completed effects; no assumed external API result is treated as a new measurement.\n2. Searched issues in all states for #3714, premise-gate and devin-ready acceptance, and read the related tasks. The two scratch issues are closed, #4045 concerns native plan approval, and no existing task found owns this native bug-guard repeat.\n3. Keep this verification only. Reuse the existing workflow, parser and evidence record; do not redesign the accepted post-label control or relax its six-premise requirement.\n4. The consumer is the repository's issue-triggered premise-gate workflow. An operator authorized for the possible paid integration effect can recover evidence or qualify a suitable ordinary event. The original post-merge obligation remains open until that acceptance is established or the owner explicitly accepts an equivalent.\n5. Counts are fresh retained populations: 225 current test cases, 314 independent observations, two scratch label roundtrips and five natural guard removals. They are not failure rates or a full repository-event census.\n6. A bounded acceptance task and sanitized receipt are expected, with no production-code PR. Any defect discovered while collecting evidence follows a separate normal change process; no running checkout, service, live data or spending authority is changed by filing this issue.\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6614297813",
-      "source": "github",
-      "title": "[Program] Review open paid contributions",
-      "url": "https://github.com/HHS/simpler-grants-protocol/issues/1440",
-      "description": "### Summary\n\nReview pull requests on funded issues that are ready for review this sprint, if any come in. Follows #1405 from Sprint 7.6. Open right now:\n\n- #1403 for #355 (screen reader fixes, ahcrm-core), marked ready for review and waiting on a maintainer review\n- common-grants/cg-api-template-hono#4 for #1228 (startup settings, robbzzilla), changes requested by Bryan\n- #1431 for #1369 (California Grants Portal plugin, lvantiff), still a draft\n\n### Acceptance criteria\n\n- [ ] Each pull request on a funded issue that's marked ready for review this sprint is reviewed against that issue's acceptance criteria\n- [ ] Contributors who are waiting on us get a response within the sprint\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:59:06.504Z",
+  "generatedAt": "2026-12-02T04:38:31.937Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 20,
+  "eligible": 19,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -411,11 +411,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6480358567",
+      "id": "github-6706825122",
       "source": "github",
-      "title": "feat(paid): paid read gate over a recorded exclusion view",
-      "url": "https://github.com/nerdmachines/scitadel-hub/issues/60",
-      "description": "## Context\n\nD-010 (filter now, purge on rebuild) requires that a recorded opt-out withdrawal applies at once on every paid read path, held providers and sessions included. The rule and its probe are in §1.2 of the tessera-boundary document; the code does not exist. The paid tier is not part of the stage-0 build, so this issue has no milestone until a hosted-tier milestone exists.\n\n## Proposal\n\n- Implement `PaidTier` as the only holder of paid scopes and `PaidServing` as the paid service's only input: filtered batches, leaf `GuardedExec` providers, streams, sessions without DDL and guarded crops.\n- Implement the exclusion view: source and item verdicts, cycle completions and per-generation admissions in one hash-chained log with its head in keep; `admitted(generation)` and `not withdrawn(now)` per scan and per batch.\n- Add one conformance case per paid read path, as listed in §5.\n\n## Acceptance\n\n- [ ] **TEST-151** (DES-057), as specified in the design's verification table: 0 rows of a withdrawn source (recorded `OptedOut`, cycle complete or not), a reserved item or an item with no verdict on any path after the withdrawal, held providers, sessions, streams, crops and derived rows included; 0 rows of a source allowed, or allowed again, after the generation's admission until its rebuild, on every path; a withdrawal between an admission and a refresh filtered; only batches inside `exclusion_max_age` may still carry one, and they are counted; every compile-fail case fails with its pinned code.\n- [ ] **TEST-152** (DES-058), as specified in the design's verification table: every fault is `Integrity` before any row is served; a generation without an admission is `Refused`; a missing verdict excludes its rows; a scan created after a withdrawal never serves it; no batch after `max_age` serves it.\n- [ ] Every node under **Delivers** keeps its `delivered_by` edge to this issue in `docs/traceability/edges.json`.\n\n**Delivers:** DES-057, DES-058, TEST-151, TEST-152.\n\nDesign: [docs/architecture/tessera-boundary.md](https://github.com/nerdmachines/scitadel-hub/blob/dev/docs/architecture/tessera-boundary.md) §1.2 — DES-057, DES-058 ([traceability](https://github.com/nerdmachines/scitadel-hub/blob/dev/docs/traceability/README.md)).\n",
+      "title": "M4 Paid tier: progress",
+      "url": "https://github.com/UrsSchweigert/TheTasteOfCoffee/issues/197",
+      "description": "**Goal:** the paid tier: StoreKit 2 subscription, community numbers (5-rater rule), Explore, private notes, typed feedback, anonymous counters, admin page. Planned in `backlog/BACKLOG.md` (M4, tasks T1 to T42, PR #196). The lead ticks a box when a task's pull request merges.\n\n**Free to start (no cost, no deploy)**\n- [x] M4-T1 ADR: paid tier design (#198)\n- [x] M4-T2 (#211) and M4-T3 (#212) Contract: entitlement and subscription routes, community and rankings read routes (dev deploys need your approval)\n- [x] M4-T4 ADR 0047 top recipes and M4-T5 contract for the top recipes route (#222, merged ea2b8ca)\n- [x] M4-T6 Contract: vocabulary v5, feedback and placement events (#224, merged 176982b; contract 0.13.0). Next: T7 (check script), then the backend tasks T8 to T16\n- [x] M4-T7 `check-no-free-text.sh` allows typed text only in the two named files (#229)\n- [ ] M4-T8 to T16 Backend: T8 entitlement and the paid-route guard done (#233); T9 Apple signed-data verification built and reviewed (#237, blocked on your Apple root certificate, issue #236); T10 to T16 todo (subscription routes, community reads, feedback, ...)\n- [ ] M4-T17 Infra for the M4 backend (no deploy)\n- [ ] M4-T18 to T20 iOS entitlement and private notes (device only)\n- [ ] M4-T21 to T29 iOS StoreKit 2, paywall, community numbers, Explore, feedback screen, texts\n\n**Needs you (blocked until you act)**\n- [ ] M4-T30 App Store Connect products, agreements, Small Business Program, App Privacy answers\n- [ ] M4-T31 Approve and run the dev deploy of the M4 backend\n- [ ] M4-T32 Sandbox purchase check on your phone\n- [ ] M4-T33 to T41 Admin page, operator login, audit, validation: cost approved 2026-12-01 (rules-only validation, no model); T33 ADR done (#207, ADR 0048); T34 admin contract done (#221, ADR 0051); the deploys (T31, T38, T39) still need your approval\n\n**Your items:** all eight M4 cost decisions were answered on 2026-12-01 (S3 + CloudFront, separate Cognito operator pool with TOTP, audit 24 months in the existing table, rules-only validation first, routes in the existing API, prices 19.99/2.99, app-side 30-day trial only, counters now and the placement shelf after launch). Still yours: the Apple root certificate and its fingerprint (#236, for T9), the deploy approvals (T31, T38, T39), App Store Connect (T30), the sandbox purchase (T32). Expected total at launch scale about 1 to 3 EUR a month (estimates).\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -441,11 +441,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6670284534",
+      "id": "github-6480358567",
       "source": "github",
-      "title": "Add the page hero artwork to Paid Advertising (`/services/paid-advertising`)",
-      "url": "https://github.com/Faizan-Vhora/pelquant/issues/141",
-      "description": "Parent: #64 · Phase tracker: #70\n\n\n| Phase | Priority | Type | Effort | Risk |\n|---|---|---|---|---|\n| Phase 06 — Service pages | P2 | feature | S (1–4 h) | Low |\n\n## Context\nPart of the visual experience upgrade. See the parent issue for the architecture, placement matrix and decisions.\n\n## Business objective\nVisitors recognise the Paid Advertising offer at a glance and reach the contact action sooner.\n\n## Technical objective\nGive Paid Advertising its own visual identity using the shared page hero.\n\n## Scope\n- Artwork concept: Campaign funnel with creative variants, no platform logos or invented figures\n- Desktop 1920×800 and mobile 1080×1080 sources, placeholder first\n- Keep the current H1, description, breadcrumb and CTA labels and destinations\n\n## Out of scope\n- Backend, database, CMS, admin dashboard or runtime requests for banner content\n- Unrelated redesign, refactoring or package upgrades\n- Hosting, DNS, secret or deployment-setting changes without explicit approval\n\n## Route\n`/services/paid-advertising`\n\n## Relevant files\n- `src/pages/PaidAdvertisingPage.jsx`\n- `src/content/banners/` (new)\n\n## Proposed implementation\n- Replace the existing hero markup with the shared component\n- Add the registry entry\n\n## Design\nFollow the existing dark theme and tokens in `src/index.css` (accent `#FF6B2B`, Inter). No new decorative gradients, glows or glass effects. All banner text is real HTML.\n\n## Responsive\nVerify at 320, 360, 375, 390, 414, 480, 768, 1024, 1280, 1440, 1920 and 2560 px: no horizontal scroll, no clipped text, tap targets at least 24px, header never covers content.\n\n## Accessibility\nWCAG 2.2 AA: keyboard operable, visible focus, 4.5:1 text contrast over artwork, empty alt for decorative art, `prefers-reduced-motion` respected.\n\n## Performance\nNo regression against the baseline. Targets: LCP 2.5s or less, INP 200ms or less, CLS 0.1 or less. Reserve image space with explicit dimensions.\n\n## SEO\nKeep one H1 per page, and keep existing titles, descriptions, canonicals, copy and internal links unless this ticket says otherwise.\n\n## Security and content integrity\nNo remote scripts, no unsafe HTML injection, no secrets. Publish only artwork and copy that is licensed and approved. No client names, screenshots, documents, metrics or certifications without written approval.\n\n## Dependencies\n#94, #100\n\n## Acceptance criteria\n- [ ] Uses the shared component with a registry entry and no page-specific hero markup\n- [ ] Existing copy and links unchanged\n- [ ] CLS 0.1 or less and hero image is the only high-priority image\n- [ ] Screenshots at 390, 768 and 1440 px attached\n\n## Testing\nComponent render test, link check, Playwright screenshot.\n\n## Definition of Done\n- [ ] Acceptance criteria pass\n- [ ] Lint, tests, type checks where used, and production build pass\n- [ ] Existing behaviour intact and no new console errors\n- [ ] Responsive, accessibility and performance impact checked\n- [ ] Docs updated where relevant\n- [ ] PR linked, with screenshots for visual changes\n- [ ] No unsupported claims or unapproved material published\n\n## Deliverables\n- PR with screenshots\n\n## Labels\n`feature`, `priority:P2`, `phase:06-services`, `banners`, `ui`",
+      "title": "feat(paid): paid read gate over a recorded exclusion view",
+      "url": "https://github.com/nerdmachines/scitadel-hub/issues/60",
+      "description": "## Context\n\nD-010 (filter now, purge on rebuild) requires that a recorded opt-out withdrawal applies at once on every paid read path, held providers and sessions included. The rule and its probe are in §1.2 of the tessera-boundary document; the code does not exist. The paid tier is not part of the stage-0 build, so this issue has no milestone until a hosted-tier milestone exists.\n\n## Proposal\n\n- Implement `PaidTier` as the only holder of paid scopes and `PaidServing` as the paid service's only input: filtered batches, leaf `GuardedExec` providers, streams, sessions without DDL and guarded crops.\n- Implement the exclusion view: source and item verdicts, cycle completions and per-generation admissions in one hash-chained log with its head in keep; `admitted(generation)` and `not withdrawn(now)` per scan and per batch.\n- Add one conformance case per paid read path, as listed in §5.\n\n## Acceptance\n\n- [ ] **TEST-151** (DES-057), as specified in the design's verification table: 0 rows of a withdrawn source (recorded `OptedOut`, cycle complete or not), a reserved item or an item with no verdict on any path after the withdrawal, held providers, sessions, streams, crops and derived rows included; 0 rows of a source allowed, or allowed again, after the generation's admission until its rebuild, on every path; a withdrawal between an admission and a refresh filtered; only batches inside `exclusion_max_age` may still carry one, and they are counted; every compile-fail case fails with its pinned code.\n- [ ] **TEST-152** (DES-058), as specified in the design's verification table: every fault is `Integrity` before any row is served; a generation without an admission is `Refused`; a missing verdict excludes its rows; a scan created after a withdrawal never serves it; no batch after `max_age` serves it.\n- [ ] Every node under **Delivers** keeps its `delivered_by` edge to this issue in `docs/traceability/edges.json`.\n\n**Delivers:** DES-057, DES-058, TEST-151, TEST-152.\n\nDesign: [docs/architecture/tessera-boundary.md](https://github.com/nerdmachines/scitadel-hub/blob/dev/docs/architecture/tessera-boundary.md) §1.2 — DES-057, DES-058 ([traceability](https://github.com/nerdmachines/scitadel-hub/blob/dev/docs/traceability/README.md)).\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -454,6 +454,20 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6726021345",
+      "source": "github",
+      "title": "[bounty] stdlib.amqp tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1433",
+      "description": "### Micro-bounty Claim\n\n- **Module**: `stdlib/amqp.ltl`\n- **Bounty**: Recurring — stdlib module blog post tutorial from `BOUNTIES.md` ($25)\n- **Deliverables**:\n  1. `docs/blog/stdlib-amqp-tutorial.md` (AMQP 0-9-1 framing: frame envelope, protocol header, handshake builders, Basic.Publish triple, plus the known wire-encoding pitfalls in #1051)\n  2. `examples/amqp_tutorial.ltl` (Runnable end-to-end example: build a protocol header, a Connection.StartOk / Open handshake, and a full publish triple, then re-parse it with `parse_frame`)\n  3. `tests/stdlib_amqp_tutorial.ltl` + `tests/test_amqp_tutorial.py` (Pinned test vectors verifying exact frame bytes for the header, method frames, and publish frames)\n\nOpening this issue to claim the micro-bounty slot before submitting the pull request.",
+      "rewardUsd": 25,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
     },
     {
       "id": "github-6659579830",
@@ -542,6 +556,21 @@
       "eligible": true
     },
     {
+      "id": "github-6724768795",
+      "source": "github",
+      "title": "XCU top up request for testnet reproduction (bug bounty)",
+      "url": "https://github.com/xeprotocol/xe/issues/1369",
+      "description": "Hi team,\n\nI am preparing a bug bounty report and need to reproduce my finding on the public testnet first, as Step 01 asks.\nMy testnet wallet holds 5 XE but 0 XCU. The faucet only issues XE, and leases are priced in XCU. My lease attempt failed with: \"insufficient XCU: have 0 micro-units, need 2584\".\n\nCould you top up 0.1 XCU (100,000 micro-XCU) to this address?\n\naddress: af7e978cefb06f9c417c2446f5e5a3f2bb729ec48e04d7254e0ed12f10ccd89e\n\nOne 5 minute test lease costs 2,584 micro-XCU, so this covers several runs. The lease is my own, on my own accounts, and the test is bounded to my own lease hash. Testnet only.\nThank you.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6625937958",
       "source": "github",
       "title": "[bounty] stdlib.poly1305 tutorial",
@@ -567,34 +596,6 @@
       "risk": 0.15,
       "expectedProfitUsd": 250,
       "profitPerHourUsd": 3000,
-      "eligible": true
-    },
-    {
-      "id": "github-6454108563",
-      "source": "github",
-      "title": "[bounty] stdlib.algorithms tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/177",
-      "description": "Claiming the recurring $25 tutorial micro-bounty for `stdlib/algorithms.ltl`.\n\nPlanned scope: the search/sort helpers in practice — `binary_search`, `quick_sort`/`sort`, `fisher_yates_shuffle` — with correct usage, edge cases (empty/single-element input), and why binary search requires sorted input. No unmeasured performance claims.\n\nPlanned artifacts: `docs/blog/algorithms-tutorial.ltlml` in the repo blog format, `examples/algorithms_demo.ltl` runnable example (`import algorithms`, verified via `lateralus run`), a `@test` block with pinned outputs computed by actually running the module, and reproduction instructions.",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
-    },
-    {
-      "id": "github-6619840232",
-      "source": "github",
-      "title": "[bounty] Port Amicable Numbers sum to Lateralus",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1001",
-      "description": "Claiming the $25 recurring Python-to-Lateralus port micro-bounty (`BOUNTIES.md`) to port an idiomatic single-pass Amicable Numbers pair counter and sum (`upper = 200000`) to Lateralus C99, including parity tests and a reproducible 3-run median benchmark vs CPython 3.13.\n\nImplemented and verified in PR #1002.\n",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
       "eligible": true
     }
   ]

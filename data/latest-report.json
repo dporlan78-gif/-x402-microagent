@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:38:31.937Z",
+  "generatedAt": "2026-12-03T05:12:18.508Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,9 +14,24 @@
     ]
   },
   "discovered": 40,
-  "eligible": 19,
+  "eligible": 17,
   "realMoneySpentUsd": 0,
   "opportunities": [
+    {
+      "id": "github-6745437012",
+      "source": "github",
+      "title": "Feature Suggestion: Bounty rotation tracking",
+      "url": "https://github.com/akshualy/Merframe/issues/235",
+      "description": "It would be useful to have a dedicated bounty tracking interface that displays currently active reward rotations and their associated reward pools. Currently, farming specific bounty-exclusive mods or equipment requires checking websites or visiting the respective bounty vendor in-game (and sitting through multiple load screens) to determine whether the desired reward is available.\n\nFor example, I was looking to acquire Augur Reach. It would be amazing if I could quickly determine whether the appropriate Cetus bounty reward pool is currently active, or how long I'd need to wait for it to become available.\n\nThis would be particularly useful for players progressing through the game and filling gaps in their mod collections.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
     {
       "id": "github-6316305119",
       "source": "github",
@@ -102,6 +117,21 @@
       "eligible": true
     },
     {
+      "id": "github-6753278083",
+      "source": "github",
+      "title": "Add tasks/bounties",
+      "url": "https://github.com/Oathlord-Team/Oathlord/issues/67",
+      "description": "This will be the Guildmaster's job, and will start the gameplay loop of Wanderers.\n\n- [ ] Add way to create custom bounties via submitting papers. Each bounty must have:\n- - [ ] Title\n- - [ ] Description\n- - [ ] Reward\n- - [ ] Optional: Person who initiated the bounty\n- [ ] Add a way to have pre-generated bounties when the round starts.\n- [ ] Add bounty board where bounties can be viewed.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6091672069",
       "source": "github",
       "title": "[Bounty] 💰 Bounty Seguro ($$250): [Bounty] 💰 Bounty Seguro ($$250): 💰 Bounty Seguro ",
@@ -130,32 +160,19 @@
       "eligible": true
     },
     {
-      "id": "github-6169462628",
+      "id": "github-6747781271",
       "source": "github",
-      "title": "[Bounty] 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): 💰 Bounty Seguro ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4201",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/alfrexo95/bounty-bot/issues/77\n\n### 漏洞描述 / Description\n💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): 💰 Bounty Seguro \n\n🤖 **Bounty con Pago Garantizado (Escrow)**\n\n- **Título:** [Bounty] 💰 Bounty Seguro ($$750): 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro \n- **Monto:** $$750\n- **Plataforma:** GitHub Issue\n- **Enlace:** [Ir al Issue](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4199)\n\n---\n\n### 💰 Payment Details\n- BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00\n- ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED\n- LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne\n- Lightning: chieftrait089@walletofsatoshi.com\n\n**Note:** I am a developer from Cuba. Due to the economic blockade, traditional payment methods are often blocked. Cryptocurrency is the most stable and free way for me to receive payments. I would appreciate it if the bounty could be paid in crypto. Thank you!\n\n\n---\n*Este issue fue creado automáticamente por tu bot. Verifica que el escrow esté activo antes de trabajar.*\n\n\n### 积分币奖励 / Coin Reward\n937 coins\n\n### 真实赏金（USD）/ Real Reward\n$750\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 750,
+      "title": "feat(cash): codify cash claiming constraints and the six-month finder rule",
+      "url": "https://github.com/DavidDgxd/BIRUK-SUBLI/issues/196",
+      "description": "## Context\nCash already has finder details (US-27), a 14-day reminder (US-28) and a six-month payout flow (US-34, Art. 719/720). What is missing is one enforceable, documented set of claiming constraints and the statutory finder award rule.\n\n## Tasks\n- [ ] Define and enforce owner-claim evidence for cash: amount, denomination/description, claimant identity and ID reference; staff cannot record a release without them.\n- [ ] Encode the six-month rule: `reward_date = date_received + 6 months`; on/after that date unclaimed cash may be awarded to the finder; before payout an owner claim follows the Art. 720 one-tenth rule; after payout no owner release is possible.\n- [ ] Block invalid actions in the UI and DB (early payout, double payout, release without evidence, payout on a non-cash item) with clear staff copy.\n- [ ] Add the legal/policy wording to the docs and T&C source, and keep the audit fields/receipts.\n- [ ] Cover the rules with SQL, unit and e2e tests, including boundary dates.\n\n## Acceptance\n- [ ] Cash cannot be released or paid out without the required evidence and valid status.\n- [ ] The 6-month boundary awards the finder only on/after `reward_date`, and the one-tenth rule applies to a pre-payout owner claim.\n- [ ] Reminders, item details and receipts display the rule consistently.\n- [ ] Policy text is documented and linked from the relevant screens.\n- [ ] Tests cover the boundary and forbidden transitions.\n\n**Affected:** `supabase/migrations/` (`calculate_cash_reward_date`, `release_cash_reward`, owner-claim RPCs), `ai-service/supabase/schema.sql`, `web/src/lib/cashReminders.js`, `web/src/components/CashReminders.jsx`, `web/src/lib/cashReward.js`, `web/src/components/FinderPayoutForm.jsx`, `web/src/pages/ItemDetails.jsx`, `web/src/components/CustodyRecord.jsx`, `supabase/tests/test_release_cash_reward_sql.py`, `web/e2e/release-cash-reward.e2e.js`, `web/README.md`",
+      "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 750,
-      "profitPerHourUsd": 9000,
-      "eligible": true
-    },
-    {
-      "id": "github-6154738932",
-      "source": "github",
-      "title": "[Bounty] 💰 Bounty Seguro ($$750): 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4199",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/alfrexo95/bounty-bot/issues/76\n\n### 漏洞描述 / Description\n💰 Bounty Seguro ($$750): 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro \n\n🤖 **Bounty con Pago Garantizado (Escrow)**\n\n- **Título:** 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): [Bounty] 💰 Bount\n- **Monto:** $$750\n- **Plataforma:** GitHub Issue\n- **Enlace:** [Ir al Issue](https://github.com/alfrexo95/bounty-bot/issues/75)\n\n---\n\n### 💰 Payment Details\n- BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00\n- ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED\n- LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne\n- Lightning: chieftrait089@walletofsatoshi.com\n\n**Note:** I am a developer from Cuba. Due to the economic blockade, traditional payment methods are often blocked. Cryptocurrency is the most stable and free way for me to receive payments. I would appreciate it if the bounty could be paid in crypto. Thank you!\n\n\n---\n*Este issue fue creado automáticamente por tu bot. Verifica que el escrow esté activo antes de trabajar.*\n\n\n### 积分币奖励 / Coin Reward\n937 coins\n\n### 真实赏金（USD）/ Real Reward\n$750\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 750,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 750,
-      "profitPerHourUsd": 9000,
-      "eligible": true
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6063692800",
@@ -292,21 +309,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6515267341",
-      "source": "github",
-      "title": "CryptoEnv.reset() retains accumulated reward from the previous episode",
-      "url": "https://github.com/AI4Finance-Foundation/FinRL/issues/1489",
-      "description": "`CryptoEnv.reset()` restores cash, holdings and total assets but leaves `gamma_return` and `episode_return` unchanged. `step()` continues accumulating into the old `gamma_return` and returns that accumulator at termination. Later episodes therefore receive reward from earlier episodes.\n\nReproduced at `5df023ed3faab4cb529bc7e2837a7fb331067cf2` with synthetic data and no market-data requests:\n\n```python\nimport numpy as np\nfrom finrl.meta.env_cryptocurrency_trading.env_multiple_crypto import CryptoEnv\n\nprices = np.array([[100.0], [100.0], [110.0], [120.0], [100.0]])\nenv = CryptoEnv(\n    {\"price_array\": prices, \"tech_array\": np.zeros_like(prices)},\n    initial_capital=1000.0, buy_cost_pct=0.0, sell_cost_pct=0.0,\n)\nenv.reset()\nfor action in (0.01, 0.0, 0.0):\n    _, reward, done, _ = env.step(np.array([action]))\nprint(reward)  # 0.00030364990234375\n\nenv.reset()\nfor _ in range(env.max_step):\n    _, reward, done, _ = env.step(np.array([0.0]))\nprint(env.total_asset, reward)  # 1000.0, 0.00029463119659423824\n```\n\nExpected: the second episode's reward is zero because it holds only cash throughout. Resetting during an unfinished episode also retains its accumulated reward.\n\nProposed fix: reset `gamma_return` and `episode_return` to their constructor values in `reset()`. I have a focused patch with regression tests for gains, losses, different discount factors, repeated identical episodes and mid-episode resets.\n\nAI assistance was used to investigate the bug, prepare the patch and run the regression tests.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-6498230500",
       "source": "github",
       "title": "Issue Refunds immediately, for the amount paid",
@@ -396,6 +398,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6026677812",
+      "source": "github",
+      "title": "Paid membership",
+      "url": "https://github.com/Joeychez23/Chess/issues/89",
+      "description": "**Score:** 45 · **Area:** Platform\n\nA paid plan that unlocks extra features.\n\n### Why it's a 45\nStripe checkout, webhooks, and locking features behind it.\n\n### Sub-issues\nSplit into the sub-issues below.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6614297813",
       "source": "github",
       "title": "[Program] Review open paid contributions",
@@ -411,11 +428,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6706825122",
+      "id": "github-6480358567",
       "source": "github",
-      "title": "M4 Paid tier: progress",
-      "url": "https://github.com/UrsSchweigert/TheTasteOfCoffee/issues/197",
-      "description": "**Goal:** the paid tier: StoreKit 2 subscription, community numbers (5-rater rule), Explore, private notes, typed feedback, anonymous counters, admin page. Planned in `backlog/BACKLOG.md` (M4, tasks T1 to T42, PR #196). The lead ticks a box when a task's pull request merges.\n\n**Free to start (no cost, no deploy)**\n- [x] M4-T1 ADR: paid tier design (#198)\n- [x] M4-T2 (#211) and M4-T3 (#212) Contract: entitlement and subscription routes, community and rankings read routes (dev deploys need your approval)\n- [x] M4-T4 ADR 0047 top recipes and M4-T5 contract for the top recipes route (#222, merged ea2b8ca)\n- [x] M4-T6 Contract: vocabulary v5, feedback and placement events (#224, merged 176982b; contract 0.13.0). Next: T7 (check script), then the backend tasks T8 to T16\n- [x] M4-T7 `check-no-free-text.sh` allows typed text only in the two named files (#229)\n- [ ] M4-T8 to T16 Backend: T8 entitlement and the paid-route guard done (#233); T9 Apple signed-data verification built and reviewed (#237, blocked on your Apple root certificate, issue #236); T10 to T16 todo (subscription routes, community reads, feedback, ...)\n- [ ] M4-T17 Infra for the M4 backend (no deploy)\n- [ ] M4-T18 to T20 iOS entitlement and private notes (device only)\n- [ ] M4-T21 to T29 iOS StoreKit 2, paywall, community numbers, Explore, feedback screen, texts\n\n**Needs you (blocked until you act)**\n- [ ] M4-T30 App Store Connect products, agreements, Small Business Program, App Privacy answers\n- [ ] M4-T31 Approve and run the dev deploy of the M4 backend\n- [ ] M4-T32 Sandbox purchase check on your phone\n- [ ] M4-T33 to T41 Admin page, operator login, audit, validation: cost approved 2026-12-01 (rules-only validation, no model); T33 ADR done (#207, ADR 0048); T34 admin contract done (#221, ADR 0051); the deploys (T31, T38, T39) still need your approval\n\n**Your items:** all eight M4 cost decisions were answered on 2026-12-01 (S3 + CloudFront, separate Cognito operator pool with TOTP, audit 24 months in the existing table, rules-only validation first, routes in the existing API, prices 19.99/2.99, app-side 30-day trial only, counters now and the placement shelf after launch). Still yours: the Apple root certificate and its fingerprint (#236, for T9), the deploy approvals (T31, T38, T39), App Store Connect (T30), the sandbox purchase (T32). Expected total at launch scale about 1 to 3 EUR a month (estimates).\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+      "title": "feat(paid): paid read gate over a recorded exclusion view",
+      "url": "https://github.com/nerdmachines/scitadel-hub/issues/60",
+      "description": "## Context\n\nD-010 (filter now, purge on rebuild) requires that a recorded opt-out withdrawal applies at once on every paid read path, held providers and sessions included. The rule and its probe are in §1.2 of the tessera-boundary document; the code does not exist. The paid tier is not part of the stage-0 build, so this issue has no milestone until a hosted-tier milestone exists.\n\n## Proposal\n\n- Implement `PaidTier` as the only holder of paid scopes and `PaidServing` as the paid service's only input: filtered batches, leaf `GuardedExec` providers, streams, sessions without DDL and guarded crops.\n- Implement the exclusion view: source and item verdicts, cycle completions and per-generation admissions in one hash-chained log with its head in keep; `admitted(generation)` and `not withdrawn(now)` per scan and per batch.\n- Add one conformance case per paid read path, as listed in §5.\n\n## Acceptance\n\n- [ ] **TEST-151** (DES-057), as specified in the design's verification table: 0 rows of a withdrawn source (recorded `OptedOut`, cycle complete or not), a reserved item or an item with no verdict on any path after the withdrawal, held providers, sessions, streams, crops and derived rows included; 0 rows of a source allowed, or allowed again, after the generation's admission until its rebuild, on every path; a withdrawal between an admission and a refresh filtered; only batches inside `exclusion_max_age` may still carry one, and they are counted; every compile-fail case fails with its pinned code.\n- [ ] **TEST-152** (DES-058), as specified in the design's verification table: every fault is `Integrity` before any row is served; a generation without an admission is `Refused`; a missing verdict excludes its rows; a scan created after a withdrawal never serves it; no batch after `max_age` serves it.\n- [ ] Every node under **Delivers** keeps its `delivered_by` edge to this issue in `docs/traceability/edges.json`.\n\n**Delivers:** DES-057, DES-058, TEST-151, TEST-152.\n\nDesign: [docs/architecture/tessera-boundary.md](https://github.com/nerdmachines/scitadel-hub/blob/dev/docs/architecture/tessera-boundary.md) §1.2 — DES-057, DES-058 ([traceability](https://github.com/nerdmachines/scitadel-hub/blob/dev/docs/traceability/README.md)).\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -431,21 +448,6 @@
       "title": "Complete #3714 native bug-issue paid-label guard acceptance",
       "url": "https://github.com/WingedGuardian/GENesis-AGI/issues/4773",
       "description": "## Remaining acceptance\n\nPR #3714 declares a post-merge work-issue trial and a repeat with a `bug` issue and Verification answers. Its original receipt explicitly skipped applying `devin-ready`, because that label can start a paid session.\n\nRead-only recovery now establishes the ordinary work and bug missing-label roundtrips on closed scratch issues #3730 and #3731. GitHub Actions added `premises-missing`, removed it after the corresponding answers were supplied, and the owner closed both issues. The bug label was retained.\n\nFive natural issues (#3729, #3732, #3751, #3752 and #3753) also have actual owner additions and bot removals of `devin-ready`, paired with bot comments whose first line is `(aside)` and that name the six missing premises. Their complete label-event histories contain no `bug` label. The scratch bug issue #3731 has no `devin-ready` event. This establishes real guard effects, but not the exact native bug-with-Verification repeat. It does not establish that this branch has never worked or that the guard is defective.\n\nCurrent verification passed 225 cases across the complete Actions-gate, shared-reader and plan-hook modules plus the changed importer-parity test. Another 314 independent original/current observations include actual script processes using an owned `gh` executable, verified-bug and opposite cases, fresh-state reads, failure propagation and first-write ordering. These are controlled mechanism evidence, not the missing native receipt.\n\n## Acceptance\n\n- Prefer recovering retained, attributable GitHub Actions evidence for the bug case during ordinary authorized work. If a new trial is necessary, an operator must first have explicit authorization for its label, possible paid-session and spending effects. This issue itself authorizes no paid launch or new application of `devin-ready`.\n- For a `bug` issue with five complete Verification answers but missing the six premise answers, confirm the real workflow removes `devin-ready` and posts the missing-six comment with `(aside)` on its first line. Confirm `premises-missing` follows the bug's Verification section independently of that paid-label decision.\n- Retain an opposite case showing that complete premise answers allow the paid label to remain, while the bug's own missing-label status still follows Verification. Recover existing evidence where possible; close any authorized scratch issues after the trial.\n- Record the actual workflow/code revision, issue, relevant run/job or label-event identifiers and comment links. Do not infer a run head from a bot comment. Add the evidence to #3714's verification obligation and read back its result.\n\nThe owner already accepted that the external integration can start before the guard removes the label. Preserve that stated limit. This task does not request a preventive hook, an atomic-startup guarantee, or a new guard design. #4045 is a separate native plan-approval acceptance task; #4182's token-created issue-label fix and #4158's later test failures do not supply this receipt.\n\n## Premise checks\n\n1. The missing requirement comes from #3714's exact E2E declaration and its explicit post-merge receipt. Actual retained label events and bot comments establish the completed effects; no assumed external API result is treated as a new measurement.\n2. Searched issues in all states for #3714, premise-gate and devin-ready acceptance, and read the related tasks. The two scratch issues are closed, #4045 concerns native plan approval, and no existing task found owns this native bug-guard repeat.\n3. Keep this verification only. Reuse the existing workflow, parser and evidence record; do not redesign the accepted post-label control or relax its six-premise requirement.\n4. The consumer is the repository's issue-triggered premise-gate workflow. An operator authorized for the possible paid integration effect can recover evidence or qualify a suitable ordinary event. The original post-merge obligation remains open until that acceptance is established or the owner explicitly accepts an equivalent.\n5. Counts are fresh retained populations: 225 current test cases, 314 independent observations, two scratch label roundtrips and five natural guard removals. They are not failure rates or a full repository-event census.\n6. A bounded acceptance task and sanitized receipt are expected, with no production-code PR. Any defect discovered while collecting evidence follows a separate normal change process; no running checkout, service, live data or spending authority is changed by filing this issue.\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6480358567",
-      "source": "github",
-      "title": "feat(paid): paid read gate over a recorded exclusion view",
-      "url": "https://github.com/nerdmachines/scitadel-hub/issues/60",
-      "description": "## Context\n\nD-010 (filter now, purge on rebuild) requires that a recorded opt-out withdrawal applies at once on every paid read path, held providers and sessions included. The rule and its probe are in §1.2 of the tessera-boundary document; the code does not exist. The paid tier is not part of the stage-0 build, so this issue has no milestone until a hosted-tier milestone exists.\n\n## Proposal\n\n- Implement `PaidTier` as the only holder of paid scopes and `PaidServing` as the paid service's only input: filtered batches, leaf `GuardedExec` providers, streams, sessions without DDL and guarded crops.\n- Implement the exclusion view: source and item verdicts, cycle completions and per-generation admissions in one hash-chained log with its head in keep; `admitted(generation)` and `not withdrawn(now)` per scan and per batch.\n- Add one conformance case per paid read path, as listed in §5.\n\n## Acceptance\n\n- [ ] **TEST-151** (DES-057), as specified in the design's verification table: 0 rows of a withdrawn source (recorded `OptedOut`, cycle complete or not), a reserved item or an item with no verdict on any path after the withdrawal, held providers, sessions, streams, crops and derived rows included; 0 rows of a source allowed, or allowed again, after the generation's admission until its rebuild, on every path; a withdrawal between an admission and a refresh filtered; only batches inside `exclusion_max_age` may still carry one, and they are counted; every compile-fail case fails with its pinned code.\n- [ ] **TEST-152** (DES-058), as specified in the design's verification table: every fault is `Integrity` before any row is served; a generation without an admission is `Refused`; a missing verdict excludes its rows; a scan created after a withdrawal never serves it; no batch after `max_age` serves it.\n- [ ] Every node under **Delivers** keeps its `delivered_by` edge to this issue in `docs/traceability/edges.json`.\n\n**Delivers:** DES-057, DES-058, TEST-151, TEST-152.\n\nDesign: [docs/architecture/tessera-boundary.md](https://github.com/nerdmachines/scitadel-hub/blob/dev/docs/architecture/tessera-boundary.md) §1.2 — DES-057, DES-058 ([traceability](https://github.com/nerdmachines/scitadel-hub/blob/dev/docs/traceability/README.md)).\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -571,6 +573,20 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6746308521",
+      "source": "github",
+      "title": "[bounty] Native Hilbert grid indexing benchmark",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1476",
+      "description": "I would like to take the $25 native-port micro-bounty for an original Python program that indexes a square raster in Hilbert order. The port will use the same orientation, visit the same coordinates, and emit the same result. I plan to check a small hand-verifiable grid and the full benchmark checksum, then time alternating runs of Python and the native executable built from `lateralus c`. This contribution is AI-assisted.\n",
+      "rewardUsd": 25,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
+    },
+    {
       "id": "github-6625937958",
       "source": "github",
       "title": "[bounty] stdlib.poly1305 tutorial",
@@ -582,20 +598,6 @@
       "risk": 0.15,
       "expectedProfitUsd": 25,
       "profitPerHourUsd": 300,
-      "eligible": true
-    },
-    {
-      "id": "github-6441036930",
-      "source": "github",
-      "title": "[bounty] benchmark-ingest",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/156",
-      "description": "Claiming `[bounty] benchmark-ingest` ($250) per `BOUNTIES.md`.\n\nPlan:\n- Extend `benchmarks/run_benchmarks.py` with a `stdlib` group that assembles one combined source from `stdlib/xxhash.ltl`, `stdlib/lz4.ltl`, `std/crypto/chacha20.ltl` and `stdlib/aho_corasick.ltl`, plus the radix sort from `stdlib/algorithms.ltl`.\n- Five micro-benchmarks, same inputs across backends: xxhash64 over 2 MB, lz4 compress+decompress round-trip of 4 MB, chacha20 over 1 MB, aho-corasick with 1,000 patterns over 1 MB, radix_sort_u32 on 100,000 keys.\n- Matching reference implementations in `benchmarks/reference/bench.py` and `bench.js` so the Python and Node numbers come from the same harness, not from a separate script.\n- Commit `benchmarks/results/stdlib_results.md` with the table produced by the harness, plus a note on the machine and iteration count.\n\nWorking with signed-off commits (`git commit -s`), ASCII only per CONTRIBUTING. Payout preference: Ko-Fi. Will link the PR here once the numbers are reproducible.\n\nNote for transparency: I use AI assistance while writing code, with the harness run locally and every result in the table reproduced before I post it.\n",
-      "rewardUsd": 250,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 250,
-      "profitPerHourUsd": 3000,
       "eligible": true
     }
   ]

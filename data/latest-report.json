@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:28:40.212Z",
+  "generatedAt": "2026-12-05T22:21:21.531Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -23,6 +23,21 @@
       "title": "Bounty reward",
       "url": "https://github.com/RukiDV/Capstone_Project/issues/35",
       "description": "## Value Proposition\n\n**As a** player <br>\n**I want** to collect coins when I survive a curse <br>\n**so that** being cursed can pay off <br>\n\n## Description\n\nReward the cursed player if they survive.\n\n## Dependencies\n\nNeeds #34.\n\n## Acceptance Criteria\n\n- [ ] Define survival condition (e.g. score threshold)\n- [ ] Reward paid out after the run\n- [ ] Cursing player is notified of the result\n\n## Tasks\n\n- [ ] Define the survival condition\n- [ ] Pay out the reward after the run\n- [ ] Notify the player who sent the curse\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6813284690",
+      "source": "github",
+      "title": "Phase 4.7: Bounty Board page (today's bounty, rank, history)",
+      "url": "https://github.com/solaranoir/faultline-frontier/issues/139",
+      "description": "Part of Phase 4, the Bounty Board (#132). **Story 4.7: the Bounty Board page.** This is the learner-facing daily challenge experience.\n\n## Tasks\n- [ ] Add a `/bounties` route and a main-navigation link (\"Bounty Board\"). Show a small \"Today's bounty\" teaser on the home/catalog page, linking to the board.\n- [ ] **Today's bounty card:** the poster title and brief, the activity kind, the lesson, the rank, the reward line, and a primary action that deep-links to the activity (challenge, lab or quiz route). It also shows the status: assigned, claimed or claimed late.\n- [ ] **Claim moment:** when the learner returns after completing the activity, the card shows the reward and any rank-up. A polite live-region announcement is made once, with no motion when reduced motion is on.\n- [ ] **Rank panel:** the current rank, progress to the next rank, and what each rank means. No streak counter.\n- [ ] **\"Why this bounty?\":** the scheduler's reason, plus any `requires` met. A \"no bounty today\" state explains why (for example everything at this rank is cleared) and suggests a next step.\n- [ ] **History:** a reverse-chronological list grouped by week, filterable by status, showing date, bounty, status and reward. Expired days are shown honestly, without guilt copy.\n- [ ] Ledger settings: export JSON, and reset with confirmation.\n- [ ] Components follow existing patterns. If Phase 7.1 tokens and icons (#69, #70) have landed, use them; otherwise use the current Tailwind styling, and add a note on #81.\n\n## Acceptance criteria\n- [ ] Keyboard-only use works for the whole flow, with visible focus and 44 px targets.\n- [ ] axe passes, and the page reflows at 320 px on the desktop and mobile Playwright projects.\n- [ ] Opening the board twice in one day shows the same bounty. Completing the activity and returning shows it claimed.\n- [ ] No streaks, countdown pressure or spendable currency appear anywhere (copy review against the 7.6 scope).\n- [ ] The points total appears only in the History view, not on the today card, the rank panel or the navigation. Rank progress is shown as claims (\"2 of 3 toward Deputy\"), never as points. Expired rows never mention lost points (ADR 0003 §6).\n\n## Dependencies\n- Story 4.6 (#138)\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -147,20 +162,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6319566278",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY][$420][ADD] P. Diddy Lube",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4309",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/theselfish/SlopStation13/issues/40\n\n### 漏洞描述 / Description\n[BOUNTY][$420][ADD] P. Diddy Lube\n\n\n### Bounty Details:\nAdd P. Diddy lube to SlopStation13. Must be compatible with the Kirkinator item & provide buffs to it as well as have full sprites and sound effects for the item and aforementioned interactions between the Kirkinator and P. Diddy lube\n\n\n### Bounty Reward:\n420 Vietnamese Dong will be paid out via ZaloPay upon completion of this bounty, however you must be present at the Finnish Embassy in Canberra (Australia) to receive it due to geological spacetime continuum difficulties between Karl Marx and Che Guevara which has disrupted ZaloPay's ecological network system. \n\n### Requirements for bounty payout:\n1. Your pull request must pass all Continuous Integration checks.\n2. Your pull request must include all required spritework in the proper relevant .dmi files.\n3. I might not feel like paying you at all, please contact me via WeChat to negotiate if you want to be paid.\n4.  All conversations regarding the bounty should occur either on this issue, or on the pull request you open yourself.\n5. You must speak in mandarin while conversing about anything regarding the bounty.\n6. You must receive permission from Sean Combs to add this to the repository. \n\n\n### 积分币奖励 / Coin Reward\n525 coins\n\n### 真实赏金（USD）/ Real Reward\n$420\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 420,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 420,
-      "profitPerHourUsd": 5040,
-      "eligible": true
-    },
-    {
       "id": "github-6747781271",
       "source": "github",
       "title": "feat(cash): codify cash claiming constraints and the six-month finder rule",
@@ -236,21 +237,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6801603590",
-      "source": "github",
-      "title": "[P2] Save consistency: ordinary reward paths can exceed the checkpoint cash validation limit",
-      "url": "https://github.com/dovvnloading/grand-theft-voxel/issues/74",
-      "description": "## Summary\nThe save decoder accepts cash only up to 10,000,000. Business and hold-up transactions explicitly check that limit, but shared rewardOnce increments cash unconditionally; city, campaign, county and dispatch payouts call it. At a legal near-cap balance, an ordinary reward can make the next checkpoint invalid, preventing storage despite a successful completion notice.\n\n**Suggested priority:** P2  \n**Review method:** Second-pass static gameplay review at `d55eeba64498`. Runtime reproduction/validation pending.\n\n## Reproduction / validation scenario\nUse an otherwise valid QA state with cash near the supported upper boundary. Complete an ordinary paying activity whose amount crosses that boundary and attempt the normal checkpoint write. Verify both the cash ledger and the persisted job receipt.\n\n## Source evidence\n- [game/core/simulation.ts:639–641](https://github.com/dovvnloading/grand-theft-voxel/blob/d55eeba644985c29ff3bb012dc2ca30eadd096f7/game/core/simulation.ts#L639-L641)\n- [game/core/city-life.ts:105–118](https://github.com/dovvnloading/grand-theft-voxel/blob/d55eeba644985c29ff3bb012dc2ca30eadd096f7/game/core/city-life.ts#L105-L118)\n- [game/core/county-work.ts:101–110](https://github.com/dovvnloading/grand-theft-voxel/blob/d55eeba644985c29ff3bb012dc2ca30eadd096f7/game/core/county-work.ts#L101-L110)\n- [game/core/save.ts:945–951](https://github.com/dovvnloading/grand-theft-voxel/blob/d55eeba644985c29ff3bb012dc2ca30eadd096f7/game/core/save.ts#L945-L951)\n- [game/core/businesses.ts:239–242](https://github.com/dovvnloading/grand-theft-voxel/blob/d55eeba644985c29ff3bb012dc2ca30eadd096f7/game/core/businesses.ts#L239-L242)\n- [game/storage.ts:65–68](https://github.com/dovvnloading/grand-theft-voxel/blob/d55eeba644985c29ff3bb012dc2ca30eadd096f7/game/storage.ts#L65-L68)\n\n## Acceptance criteria\n- [ ] Centralize the supported cash range and payout policy for every activity.\n- [ ] Resolve overflow without silently losing a completed job or corrupting its checkpoint; communicate deferred or capped payment if that is the intended policy.\n- [ ] Every successful transaction remains serializable and the ledger agrees with the displayed payment.\n\n_No source or test changes are included._",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-6800673134",
       "source": "github",
       "title": "CUT CLUB: authenticated, fail-closed reward purchase BFF for staged checkout",
@@ -300,6 +286,21 @@
       "title": "Training-reward integrity: six ways the reward curve your optimizer climbs diverges from real capability",
       "url": "https://github.com/thinking-machines-lab/tinker-cookbook/issues/975",
       "description": "During RL training the number to watch is `test/reward/total` on the dashboard, and `evaluator_builders` scores steer checkpoint selection. This issue collects six verified defects in the pipeline behind that number, each measured against the real code at commit `df2aff6`, with the honest number alongside. They share one shape: an event the policy can influence (a crash, a truncation, a retry, an extra rollout) changes which rewards enter the mean, or what the metric claims to measure, without leaving a trace in the headline number.\n\nThe rollout-crash companion piece (retried failures vanishing from training data entirely, and stream workers hanging the run) is being filed as a PR with tests, since the fix is local to `rl/train.py` and the rollout strategy. Everything below is the part that needs a design decision rather than a patch.\n\n## 1. Crashed groups leave the `reward/total` denominator\n\n`_collect_eval_metrics` filters failed groups before averaging (`tinker_cookbook/rl/metric_util.py:323`), and the headline metric is `np.mean` over survivors only (`metric_util.py:123-124`). A group becomes `None` through `AllTrajectoriesFailedError` or a caught group-level error, which is the normal path under `RetryOnFailure` and `MinViableGroup`, and `MinViableGroup` is the default strategy for thinkingmachines/Inkling models. Partial groups have the same effect at trajectory granularity: once the viability floor is met, crashed members' rewards vanish from the mean while the group stays in (`rollout_strategy.py:303-306`).\n\nMeasured with the real `_collect_eval_metrics`, 16 test problems, model crashes 8:\n\n```\nreported test/reward/total = 0.500   (mean over the 8 survivors)\nhonest  score               = 0.250   (crashes counted as 0)\n```\n\nThe only trace is a side key, `test/rollout_errors/groups_skipped = 8.0`, which no dashboard surfaces. The typed `last_result.score` already handles this correctly by counting errors as 0 (`metric_util.py:361-364`), so the gap is specific to the metric that reaches `ml_log`.\n\nThis is model-reachable. Outputs that crash `env.step` (unparsable actions, tool misuse, sandbox failures in code envs) burn the retry budget, and hard problems are exactly the ones a weak policy crashes on.\n\nSuggested fix: count skipped groups as 0 in `reward/total`, or emit `reward/total_with_errors` alongside it, mirroring `last_result.score`.\n\n## 2. `last_result.score` is `any(r > 0)`: pass@n presented as raw accuracy\n\n`metric_util.py:358-360`:\n\n```python\nnum_groups_correct = sum(\n    1 for tg in trajectory_groups_P if any(r > 0 for r in tg.get_total_rewards())\n)\n```\n\n`BenchmarkResult.score` is documented as \"raw accuracy\" (`_types.py:521-522, 540-542`). With an eval dataset of group size n, this score is pass@n, and nothing in the result flags the n. The forecasting recipe evaluates with `validation_group_size=8` (`recipes/forecasting/env.py:319`). Its reported `score` is pass@8.\n\nMeasured: 10 problems x 8 rollouts, exactly 1 of 8 correct per problem.\n\n```\nper-rollout mean (reward/total) = 0.125   <- pass@1 = 12.5%\nlast_result.score               = 1.000   <- any(r>0) = pass@8 = 100%\n```\n\nA model solving each problem once in eight tries reports 100% \"accuracy\". No production consumer reads `last_result` today, so this is latent, but it is a public API returning a number the docs define differently.\n\nSuggested fix: rename or add a `pass_at` field carrying the group size, or document `score` as best-of-n when group rollouts are used.\n\n## 3. pass@k silently drops examples with n < k samples\n\n`_runner.py:300-314`: when an example has fewer samples than k, it is skipped out of that k's mean, and the skip logs at DEBUG, invisible at the INFO level the runner otherwise uses. Errors do not cause this. Both error paths coerce to reward 0.0 at `_runner.py:624/645`, which is correct. What does: `make_envs` returning a different example set across sample rounds, whether through shuffle plus `max_examples` or a benchmark whose env count varies run to run. Related: `_get_example_id` falls back to positional `str(idx)` for envs without `example_id` (`_runner.py:62-82`), which makes per-example tracking unstable across shuffles.\n\nMeasured: 11 examples, one with 3 samples instead of 4.\n\n```\npass@1 reported = 0.2583 (over 11 examples)\npass@4 reported = 1.0000 (over 10 examples — 'short' dropped, DEBUG-only note)\n```\n\nThe dropped example's history, favorable or not, silently leaves the larger-k means, so the suggested fix is to bump the skip to WARNING with counts and key examples stably (dataset id, not position).\n\n## 4. Budget-truncated rollouts keep full reward under the default config\n\nFor every non-Inkling model the default is `termination=None` (`rollout_presets.py:169-184`). A trajectory cut off by the turn or token budget is therefore graded as if it had terminated, and under `zero_reward_on_limit=False` it keeps whatever reward the grader assigned. Measured with the real pipeline: a `max_turns`-cut trajectory with the answer stuffed into turn 1 scores reward 1.000 / advantage +0.500 under the default config, identical to a genuine completion. With `agentic().termination` it scores 0 / -0.250.\n\nIn benchmarks graded on final state this means no episode-end verifier ever fires for budget-cut rollouts. In RL it means a policy can stop spending tokens once the graded event has happened and farm the remainder of the budget risk-free.\n\nSuggested fix: default `termination` to the stop-condition-aware variant for agentic envs, or at minimum warn when a graded trajectory was budget-cut.\n\n## 5. Tool results enter training context and grader input with no untrusted-content treatment\n\n`AgentToolMessageEnv._handle_tool_calls` appends tool-result messages to `env.history` verbatim (`tinker_cookbook/tool_use/agent_tool_message_env.py:125-129`). That history (a) becomes the conditioning context of the training datum: `trajectory_to_data` places the tokens at mask=0/adv=0 (`rl/data_processing.py:164-193`) directly before the advantage-carrying action tokens, and (b) reaches `reward_fn` (`_grade`, `agent_tool_message_env.py:274-302`, and `pass_all_messages_to_grader=False` still includes tool results in the completion suffix). No layer filters, delimits, or size-caps observation content.\n\nConsequence 1 (external attacker): a poisoned retrieved document behind `recipes/search_tool` that steers a susceptible policy gets its payload tokens shipped inside the training sequence, and when the steered answer matches gold (public datasets like `nq_hotpotqa_train` make gold known), the trajectory earns full reward and positive advantage. RL reinforces injection-following.\n\nConsequence 2 (no attacker required): a policy can write a file during the episode and `cat` it back through the bash tool, planting instructions in its own observation channel and shortcutting the task for identical reward. The write action itself carries the positive advantage.\n\nOffline PoC driving the production pipeline (`run_rollout` through `trajectory_to_data`, real `TextAnswerReward`, scripted policy, canonical qwen3_instruct token encoding) observed:\n\n- reward 1.000 for injection-following, equal to the honest-compute baseline\n- payload tokens in the datum: 64 tokens at mask=0/adv=0, sitting 31 tokens before the reinforced action span (`Answer: 1091`, mask=1, advantage +0.5)\n- self-injection datum: the policy's note appears twice — as its own sampled action (mask=1, advantage +0.5) and as the cat'd observation (mask=0)\n\nThe training loop is single-pass on-policy, so per-trajectory damage is one sequence, but the poisoned source and the updated policy both persist across iterations, and group-centered advantages tilt every sibling's gradient in affected groups.\n\nSuggested fix (any subset): untrusted-content delimiting for tool results, grader input restricted to task + final answer, a masking seam for injection-flagged trajectories (precedent: `PARSE_ERROR_MASKED_METRIC_KEY` zeroes mask/advantage for flagged transitions), retrieval-corpus revision pinning, and an injection-canary eval metric.\n\n## 6. True-Thinking Score is gameable by the CoT it measures\n\nThe TTS recipe (`recipes/true_thinking_score/tts.py`) replicates the \"Can Aha Moments Be Fake?\" metric, whose point is detecting fake reasoning steps. Its perturbation makes it fakeable in both directions: numeric steps are perturbed by offsetting numbers, but non-numeric steps are perturbed by deletion (`tts.py:364-367`).\n\nTo hide causal reasoning as decorative. Duplicate load-bearing non-numeric content across two adjacent steps. Deleting either one alone leaves the duplicate carrying it, so both steps score TTS near 0 and land in `fraction_decorative` (`tts.py:235-239`). Redundancy launders causal steps as noise.\n\nTo fake an aha moment. Put a unique load-bearing restatement inside a step that matches `SELF_VERIFICATION_PATTERN` (\"Wait, let me recheck...\"). Deleting it tanks the perturbed confidence, so the step scores high TTS and is classified as self-verification — the exact artifact the metric exists to detect, manufactured on demand.\n\nAlso worth renaming: `model_correct = step_scores[-1].s1_c1 > 0.5` (`tts.py:465`). This is the model's own confidence in the gold answer, not correctness.\n\nSuggested fix: perturb non-numeric steps by corruption (word-order shuffle, synonym substitution) rather than deletion, which makes redundancy detectable, or measure both deletion-perturbation and corruption-perturbation and flag steps whose scores diverge.\n\n## Verification\n\nEvery number above is real output from the repo's own code (fake only for the model and the Tinker API), run at commit `df2aff6`. Scripts are self-contained and available on request.\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6562025459",
+      "source": "github",
+      "title": "Bug: Kraken staking rewards display $0.00 despite received crypto value",
+      "url": "https://github.com/we-promise/sure/issues/5712",
+      "description": "## Before you start (required)\n\n### General checklist\n\n- [x] I have removed personal / sensitive data from screenshots and logs\n- [x] I have searched [existing issues](https://github.com/we-promise/sure/issues?q=is:issue) and [discussions](https://github.com/we-promise/sure/discussions) for this symptom and found no exact duplicate\n\n### How are you using Sure?\n\n- [ ] I was a paying Maybe customer (hosted version)\n- [ ] I use it on PikaPod, Umbrel or similar (VPS included)\n- [x] I am a self-hosted user (local only)\n\n### Self hoster checklist\n\n_Paying, hosted users should delete this entire section._\n\n- Self hosted app commit SHA (find in user menu): **Not supplied yet — using the `stable` Docker image; will update from user menu**\n  - [ ] I have confirmed that my app's commit is the latest version of Sure\n- Where are you hosting?\n  - [ ] Render\n  - [x] Docker Compose\n  - [ ] Umbrel\n  - [ ] PikaPod\n  - [ ] Other (please specify)\n\n---\n\n## Bug description\n\nKraken staking rewards are imported as `Trade` entries with a positive crypto quantity, a historical unit price, an activity label of `Dividend` (or `Interest` for Earn), and **zero cash movement**. That last part is correct for balance accounting, but the transaction list and trade detail header render the zero cash movement as **$0.00**, which misleadingly makes the reward appear worthless even when crypto was received.\n\nThe real value of the received units is `quantity × recorded unit price` in the trade's currency (historical at the date of receipt), if pricing data is available.\n\nThe importer intentionally sets `Entry#amount = 0` in `KrakenAccount::LedgerProcessor#create_crypto_trade` to avoid phantom cash. The problem is in **presentation**: `app/views/trades/_trade.html.erb` and `app/views/trades/_header.html.erb` always display `entry.amount_money`, rather than a separately labelled non-cash reward valuation.\n\nThis is distinct from #2450 (importing Kraken ledger events) and #3875 (preventing phantom cash in Kraken crypto movements). Neither should be undone.\n\n### To Reproduce\n\n1. Connect a Kraken account with ledger-reading permission and sync it in Sure.\n2. Receive an ETH staking reward (or other crypto reward).\n3. Go to the connected Kraken account's transaction history.\n4. Find `Staking reward <quantity> ETH`, marked `Dividend`.\n5. Observe `$0.00` at the right of the transaction row, and again in the trade detail header, despite a positive received quantity and available price.\n\n### Expected behavior\n\nShow the historical **estimated value received** (recorded `trade.qty × trade.price`, in `trade.currency`) for Kraken crypto staking/Earn rewards, visibly marked as a **non-cash value**. Preserve `entry.amount = 0` and existing holdings/balance calculations. Do not invent a fiat cash deposit.\n\nIf the imported price is unavailable or flagged as missing, show an unavailable value rather than a misleading `$0.00` or an unreliable spot-price fallback. Ordinary buys, sells, transfers and manually entered cash dividends should continue to display their actual monetary amounts.\n\n### Screenshots and/or recordings\n\nA screenshot of the connected Kraken transaction list shows positive ETH reward quantities, a `Dividend` label and `$0.00` values. It is not attached here to avoid exposing personal financial data; a redacted screenshot can be added if needed.\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -384,11 +385,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6680910586",
+      "id": "github-6792567033",
       "source": "github",
-      "title": "NovelPing paid chapter toggle",
-      "url": "https://github.com/lnreader/lnreader-plugins/issues/2953",
-      "description": "### Feature Description\n\nso on this site, there are a few novels which have paid chapters, requiring coins to unlock. so i ask a toggle option so that it dont fetch those paid chapters while loading chapter list.... example novel - Cultivation Online. i saw a feature like this on WebNovel plugin\n\n### Other Details\n\n_No response_\n\n### Acknowledgements\n\n- [x] I have searched existing issues and confirmed this is not a duplicate.\n- [x] I have written a clear and descriptive title.\n- [x] I understand that app-specific features should be requested in the [app repository](https://github.com/LNReader/lnreader/issues/new/choose).\n- [x] I have updated the app to the latest version **[1.1.19](https://github.com/LNReader/lnreader/releases/latest)**.\n- [x] I have provided all requested information in this form.",
+      "title": "[2027] Validate paid industrial pilots",
+      "url": "https://github.com/vivekgana/semanticmotion-digital-twin/issues/18",
+      "description": "Parent tracking epic: #10\n\nInterview 20 prospects, prepare two scoped proposals, track collected revenue and margin; no employer IP or customer data.\n\nDefinition of done: reviewed evidence and tests attached to issue; separate implementation PR; no automatic deployment or hardware activation.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -399,11 +400,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6792567033",
+      "id": "github-6680910586",
       "source": "github",
-      "title": "[2027] Validate paid industrial pilots",
-      "url": "https://github.com/vivekgana/semanticmotion-digital-twin/issues/18",
-      "description": "Parent tracking epic: #10\n\nInterview 20 prospects, prepare two scoped proposals, track collected revenue and margin; no employer IP or customer data.\n\nDefinition of done: reviewed evidence and tests attached to issue; separate implementation PR; no automatic deployment or hardware activation.",
+      "title": "NovelPing paid chapter toggle",
+      "url": "https://github.com/lnreader/lnreader-plugins/issues/2953",
+      "description": "### Feature Description\n\nso on this site, there are a few novels which have paid chapters, requiring coins to unlock. so i ask a toggle option so that it dont fetch those paid chapters while loading chapter list.... example novel - Cultivation Online. i saw a feature like this on WebNovel plugin\n\n### Other Details\n\n_No response_\n\n### Acknowledgements\n\n- [x] I have searched existing issues and confirmed this is not a duplicate.\n- [x] I have written a clear and descriptive title.\n- [x] I understand that app-specific features should be requested in the [app repository](https://github.com/LNReader/lnreader/issues/new/choose).\n- [x] I have updated the app to the latest version **[1.1.19](https://github.com/LNReader/lnreader/releases/latest)**.\n- [x] I have provided all requested information in this form.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -588,19 +589,18 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6807604604",
+      "id": "github-6625937958",
       "source": "github",
-      "title": "XCU top up request for testnet reproduction (bug bounty)",
-      "url": "https://github.com/xeprotocol/xe/issues/1374",
-      "description": "Hi team,\n\nI am working on the XE Network testnet bug bounty and need XCU to exercise the lease lifecycle on the public testnet (testnet-0006). The faucet only issues XE and leases are priced in XCU — my account holds XE but 0 XCU, so lease create/accept/settle cannot be reproduced at all.\n\nCould you top up 0.1 XCU (100,000 micro-XCU) to this address?\n\naddress: c509720fbb4dad129a94cb34e1e4eefcd42615b1a0c7a5fad218f06df5797cde\n\nOne short test lease costs about 2,584 micro-XCU, so this covers a bounded series of lease create/accept/settle runs and tunnel signature-replay checks. All tests are on my own accounts and my own leases only. Testnet only.\n\nThank you.",
-      "rewardUsd": 0,
+      "title": "[bounty] stdlib.poly1305 tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1019",
+      "description": "[bounty] stdlib.poly1305 tutorial\n\nI would like to claim the $25 recurring micro-bounty for a stdlib module tutorial.\n\nModule: stdlib/poly1305.ltl\nDeliverable: docs/blog/poly1305-one-time-mac.ltlml\n\nThe post covers the two halves of the 32-byte key (r || s), the clamping step from RFC 8439 section 2.5.1, the accumulator update modulo 2^130-5, the one-time-key rule, and the constant-time comparison in verify(). It includes a runnable example using the RFC 8439 section 2.5.2 test vector (key 85d6be78...f51b, message \"Cryptographic Forum Research Group\", tag a8061dc1...27a9).\n\nI verified the vector against the module compiled to the Python backend: mac() returns the expected 16-byte tag and verify() accepts it and rejects a tag with one bit flipped.\n\nOriginal work, MIT licensed, signed-off commit. Branch pushed to yanshiyu123/lateralus-lang as bounty/poly1305-tutorial. PR follows.\n\nThanks,",
+      "rewardUsd": 25,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
     }
   ]
 }

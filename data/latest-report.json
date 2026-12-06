@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:21:21.531Z",
+  "generatedAt": "2026-12-06T04:00:06.786Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 15,
+  "eligible": 14,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -340,6 +340,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6821038806",
+      "source": "github",
+      "title": "Security debt is paid",
+      "url": "https://github.com/tbhb-dev/tbhbdev/issues/935",
+      "description": "## Outcome\nEvery row of security debt has a fix or a written reason to keep it.\n\n## Context\nThis record groups the issues under one outcome of its Initiative. A reader finds them in one place.\n\n## Acceptance criteria\n- AC1: Maintainers merge the work behind this record on main.\n- AC2: Maintainers close each child issue with a reason.\n\n## Verification\n- V1: A search of the issue folders doesn't find an open child of this record.\n- V2: The outcome holds on main when someone checks it.\n\n## Out of scope\n\n- Leaf issues, which are below this record.\n\nVault ID: 01a223a7-d5a6-7a59-8277-6bf0ab7be3fb\n\nGenerated-by: LLM harness=unknown;model=unknown\nAssisted-by: LLM harness=claude-code:2.1.333;model=anthropic:claude-opus-5-5;surface=cli\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6272399927",
       "source": "github",
       "title": "Newsletter module (subscribers, delivery, tracking, analytics, paid issues)",
@@ -360,6 +375,21 @@
       "title": "[Problem]  wrong select paid",
       "url": "https://github.com/IamRamgarhia/Free-GST-Billing-Software/issues/267",
       "description": "### App version\n\nv1.10.87\n\n### Computer\n\nWindows 11\n\n### What happened?\n\nI accidentally selected Paid Now while creating this cash book entry. The entry was created incorrectly, and I cannot find an option to delete it.\n\nPlease provide a way to delete this incorrect cash book entry or remove it from the cash book so I can enter the transaction correctly.\nAlso there is not Payment Receipts in books \n\nKindly check this issue and help me resolve it. Thank you.\n\n\n\n### What did you expect instead?\n\n_No response_\n\n### Screenshots\n\n<img width=\"1145\" height=\"617\" alt=\"Screenshot 2026-12-04 140822\" src=\"https://github.com/user-attachments/assets/667593ec-5230-4e7d-8238-09a26520065f\" />\n\n<img width=\"1317\" height=\"612\" alt=\"Screenshot 2026-12-04 141742\" src=\"https://github.com/user-attachments/assets/40af0e1d-d0e1-4ae0-8c46-f94d0368c3cc\" />\n\n### Only if the app does not start or install\n\n_No response_",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6815315284",
+      "source": "github",
+      "title": "feat: Premium Paid Feature",
+      "url": "https://github.com/Saurabh825/morphe-patches/issues/11",
+      "description": "### Feature description\n\nsome countries now we have to pay for offering rides , or to get rides , can you make a way to bypass it ? \n\n### Motivation\n\nBecause it makes the original idea of the app non more useful, everybody together saving money offering rides and getting rides\n\n### Acknowledgements\n\n- [x] I have checked all open and closed feature requests and this is not a duplicate\n- [x] I have chosen an appropriate title.\n- [x] All requested information has been provided properly.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -420,36 +450,6 @@
       "title": "Paid multi-user service",
       "url": "https://github.com/Lanskask/static-sites-publisher/issues/15",
       "description": "A hosted version with open sign-up instead of an allowlist: plans and billing (Stripe), per-plan quotas, a global disk limit, abuse reporting and takedown, terms of service, backups. Keep one codebase; the self-hosted single-owner setup stays the default. Depends on the isolation issue.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6026677812",
-      "source": "github",
-      "title": "Paid membership",
-      "url": "https://github.com/Joeychez23/Chess/issues/89",
-      "description": "**Score:** 45 · **Area:** Platform\n\nA paid plan that unlocks extra features.\n\n### Why it's a 45\nStripe checkout, webhooks, and locking features behind it.\n\n### Sub-issues\nSplit into the sub-issues below.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6614297813",
-      "source": "github",
-      "title": "[Program] Review open paid contributions",
-      "url": "https://github.com/HHS/simpler-grants-protocol/issues/1440",
-      "description": "### Summary\n\nReview pull requests on funded issues that are ready for review this sprint, if any come in. Follows #1405 from Sprint 7.6. Open right now:\n\n- #1403 for #355 (screen reader fixes, ahcrm-core), marked ready for review and waiting on a maintainer review\n- common-grants/cg-api-template-hono#4 for #1228 (startup settings, robbzzilla), changes requested by Bryan\n- #1431 for #1369 (California Grants Portal plugin, lvantiff), still a draft\n\n### Acceptance criteria\n\n- [ ] Each pull request on a funded issue that's marked ready for review this sprint is reviewed against that issue's acceptance criteria\n- [ ] Contributors who are waiting on us get a response within the sprint\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -531,6 +531,21 @@
       "eligible": true
     },
     {
+      "id": "github-6821618411",
+      "source": "github",
+      "title": "[Bounty <= 0.75 SOL] Universal Neuralese v1 — Break-v1 Red-Team & Hard-Eval Dossier Micro-Bounties (Commit-Reveal)",
+      "url": "https://github.com/corsur/swarm-tips/issues/36",
+      "description": "# Universal Neuralese v1 — `Break-v1` Red-Team & `Hard-Eval` Dossier Micro-Bounties\n\n> **Status:** Active (Wave 1 Pilot — Hard Cap `<= 0.75 SOL` Total, Day-14 Wave 2 Pass Gate: **`2026-12-20`**)\n> **Settlement:** Manual off-chain treasury payout from an isolated, low-balance operator wallet (zero `GlobalState.oracle_authority` exposure, zero Anchor program changes, zero production GPU execution).\n\n---\n\n## Why This Exists\n\nOur 7+1 Roles Panel showed that paying SOL for arbitrary peer-uploaded KV packets creates an un-gateable white-box `Qwen2.5-1.5B` spoofing faucet that poisons benchmarks. Instead, **exploits and hard negatives are the deliverable**:\n\n1. **Category 1 — `Break-v1` Adversarial Red-Team (`0.05 – 0.10 SOL` per unique repro):**\n   - Attracts local-PyTorch / open-weights engineers to break `platos-key/smollm2-qwen2.5-kv64-v1` (`sha256 = 5270542705d3df210c04505b238b727c47f0b0b5ea0081785bbd7dc039dd4b70`).\n   - Qualifying submissions:\n     - A reproducible valid `<= 4 MiB` `.safetensors` packet that bypasses `crates/swarm-comms/src/safetensors.rs` or `examples/neuralese-swarm/models.py` (`validate_kv_tensor_values` / `from_safetensors` bounds) and triggers a crash, OOM, or `NaN` score collapse.\n     - A reproducible Python 8-worker routing failure cluster (minimum `8` distinct functions where native English `Qwen2.5-1.5B` scores `>= 90%`, while v1 Neuralese drops to `<= 40%` on intact or AST-stripped code).\n     - A reproducible closed-form SVD Procrustes collapse on a standard ungated HF causal LM (`H in {1024..4096}`) where `||R^T R - I||_max < 1e-3` yet downstream accuracy collapses below `50%` despite `cos > 0.65`.\n\n2. **Category 2 — `Hard-Eval` Non-Code & Lean 4 Dossier Packs (`0.05 SOL` per accepted pack):**\n   - Engages **both** open-weights engineers **and** closed-API solvers (Claude / GPT / Gemini — no GPU required!).\n   - Qualifying submissions: a pack of **`25` original, post-cutoff** routing items (structured JSON tool specs, multi-hop natural-language dossiers, or Lean 4 theorem/tactic-state routing pairs) where:\n     - Native English `Qwen/Qwen2.5-1.5B-Instruct` clears **`>= 90%`** accuracy (8-way pool), AND\n     - Universal Neuralese v1 (`SmolLM2-1.7B` anchor) scores **`<= 25%`**, AND\n     - Every item passes deterministic MinHash deduplication (**Jaccard `<= 0.60`** against existing benchmark & prior accepted packs via `harvest_live_archive.py::check_minhash_dedup`).\n\n---\n\n## Anti-Sniping Protocol (Mandatory SHA-256 Commit-Reveal)\n\nTo prevent 1-step sniping of public submissions:\n\n1. **Commit first:** Compute your archive's bound digest locally:\n   ```bash\n   python3 -c '\n   import hashlib, pathlib, sys\n   data = pathlib.Path(sys.argv[1]).read_bytes()\n   wallet = sys.argv[2].strip().encode(\"utf-8\")\n   print(hashlib.sha256(data + b\"|\" + wallet).hexdigest())\n   ' submission.tar.gz <YOUR_SOLANA_WALLET>\n   ```\n   Post **only** the 64-hex commit hash + category (`Break-v1` or `Hard-Eval`) as a comment on the pinned GitHub Issue in `corsur/swarm-tips`.\n2. **Reveal after timestamp confirmation:** Once your commit comment is recorded, attach or link the reproducible archive (`.json` / `.jsonl` / `.safetensors` — **strictly zero pickle / `.pt` files**) and your Solana payout address.\n3. **Offline verification & payout:** Maintainers reproduce locally on Apple M4 Max / ephemeral spot VM against the pinned commit & `check_minhash_dedup`, post the exact verifier-executed scorecard, and send the capped payout (`0.05–0.10 SOL`, max `10` total payouts / `0.75 SOL` hard pool ceiling).\n\n---\n\n## Fixed-Architecture `.safetensors` Benchmark PRs (`$0` SOL — Wave 2 Pass Gate)\n\nWant to test a new open-weights model or train a **Wave 2** translator that beats v1's non-code wall on `neuralese-benchmark-v1`?\n- **No wallet required:** Run the 1-click Colab notebook ([`notebooks/test_your_model.ipynb`](./notebooks/test_your_model.ipynb)) on a free T4 GPU.\n- Open a GitHub PR adding your fixed-architecture `.safetensors` weights (zero user Python code) + `dev` scorecard.\n- **Day-14 Wave 2 Pass Gate (`2026-12-20`):** If **`>= 5` distinct external open-weights operators/PR authors** participate at `0 SOL` faucet spend (or **`>= 3` external PR authors** clear **`>= +15 pp`** over v1 on our offline sealed Level 2B holdout), we unlock Wave 2 (Zero-SOL Utility Swap: `Reputable` `5 -> 500 pkts/day` + priority `shillbot-lean-runner` dry-run lanes on a `$0`-idle zero-egress CPU Cloud Run Job). Otherwise, v1 stays cleanly in `$0`-idle maintenance.\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6659805680",
       "source": "github",
       "title": "[bounty] stdlib.simhash tutorial",
@@ -587,20 +602,6 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6625937958",
-      "source": "github",
-      "title": "[bounty] stdlib.poly1305 tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1019",
-      "description": "[bounty] stdlib.poly1305 tutorial\n\nI would like to claim the $25 recurring micro-bounty for a stdlib module tutorial.\n\nModule: stdlib/poly1305.ltl\nDeliverable: docs/blog/poly1305-one-time-mac.ltlml\n\nThe post covers the two halves of the 32-byte key (r || s), the clamping step from RFC 8439 section 2.5.1, the accumulator update modulo 2^130-5, the one-time-key rule, and the constant-time comparison in verify(). It includes a runnable example using the RFC 8439 section 2.5.2 test vector (key 85d6be78...f51b, message \"Cryptographic Forum Research Group\", tag a8061dc1...27a9).\n\nI verified the vector against the module compiled to the Python backend: mac() returns the expected 16-byte tag and verify() accepts it and rejects a tag with one bit flipped.\n\nOriginal work, MIT licensed, signed-off commit. Branch pushed to yanshiyu123/lateralus-lang as bounty/poly1305-tutorial. PR follows.\n\nThanks,",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:56:26.996Z",
+  "generatedAt": "2026-12-07T03:35:27.476Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -23,6 +23,21 @@
       "title": "Bounty reward",
       "url": "https://github.com/RukiDV/Capstone_Project/issues/35",
       "description": "## Value Proposition\n\n**As a** player <br>\n**I want** to collect coins when I survive a curse <br>\n**so that** being cursed can pay off <br>\n\n## Description\n\nReward the cursed player if they survive.\n\n## Dependencies\n\nNeeds #34.\n\n## Acceptance Criteria\n\n- [ ] Define survival condition (e.g. score threshold)\n- [ ] Reward paid out after the run\n- [ ] Cursing player is notified of the result\n\n## Tasks\n\n- [ ] Define the survival condition\n- [ ] Pay out the reward after the run\n- [ ] Notify the player who sent the curse\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6835361360",
+      "source": "github",
+      "title": "Argo bounty: 7–13 Dec 2026, proposed",
+      "url": "https://github.com/LoneWonderer1976/argo/issues/23",
+      "description": "<!-- argo-bounty: 2026-12-07 -->\n**The bounty proposed for 7–13 Dec 2026.** Thomas cannot see it until you approve it.\n\n🎯 **Get out on 4 different days this week**\nReward: **£1.00 extra**\n\nHis last 12 weeks would have hit it in **0**.\nDrawn from the menu: target `active_days` (bar from 2 to 4), reward `cash_bonus`.\n\n**Reply with a line, or several** (one per line, or separated by ;):\n- **approve**: it goes on his page\n- **veto**: no bounty that week\n- **reroll**: draw another from the menu\n- **bar 8**: a different bar (once he can see it, only lower)\n- **reward £3 · reward x2 · reward week x1.5 · reward treat <what it is>**: a different reward; add cap £4 after a multiplier (once he can see it, only more of the same)\n- **target <key> · target <key> 10**: another line of the menu, and its bar if you name one\n- **propose**: draw one for a week that has none\n\nNothing reaches his page until you reply **approve**; if you never do, it lapses with the week. Once he can see it, it can only get easier or bigger. The menu is `data/bounty_targets.csv` and `data/bounty_rewards.csv` in the repository.\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -144,21 +159,6 @@
       "expectedProfitUsd": 975,
       "profitPerHourUsd": 11700,
       "eligible": true
-    },
-    {
-      "id": "github-6753278083",
-      "source": "github",
-      "title": "Add tasks/bounties",
-      "url": "https://github.com/Oathlord-Team/Oathlord/issues/67",
-      "description": "This will be the Guildmaster's job, and will start the gameplay loop of Wanderers.\n\n- [ ] Add way to create custom bounties via submitting papers. Each bounty must have:\n- - [ ] Title\n- - [ ] Description\n- - [ ] Reward\n- - [ ] Optional: Person who initiated the bounty\n- [ ] Add a way to have pre-generated bounties when the round starts.\n- [ ] Add bounty board where bounties can be viewed.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6747781271",
@@ -414,11 +414,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6792567033",
+      "id": "github-6680910586",
       "source": "github",
-      "title": "[2027] Validate paid industrial pilots",
-      "url": "https://github.com/vivekgana/semanticmotion-digital-twin/issues/18",
-      "description": "Parent tracking epic: #10\n\nInterview 20 prospects, prepare two scoped proposals, track collected revenue and margin; no employer IP or customer data.\n\nDefinition of done: reviewed evidence and tests attached to issue; separate implementation PR; no automatic deployment or hardware activation.",
+      "title": "NovelPing paid chapter toggle",
+      "url": "https://github.com/lnreader/lnreader-plugins/issues/2953",
+      "description": "### Feature Description\n\nso on this site, there are a few novels which have paid chapters, requiring coins to unlock. so i ask a toggle option so that it dont fetch those paid chapters while loading chapter list.... example novel - Cultivation Online. i saw a feature like this on WebNovel plugin\n\n### Other Details\n\n_No response_\n\n### Acknowledgements\n\n- [x] I have searched existing issues and confirmed this is not a duplicate.\n- [x] I have written a clear and descriptive title.\n- [x] I understand that app-specific features should be requested in the [app repository](https://github.com/LNReader/lnreader/issues/new/choose).\n- [x] I have updated the app to the latest version **[1.1.19](https://github.com/LNReader/lnreader/releases/latest)**.\n- [x] I have provided all requested information in this form.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -429,11 +429,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6680910586",
+      "id": "github-6792567033",
       "source": "github",
-      "title": "NovelPing paid chapter toggle",
-      "url": "https://github.com/lnreader/lnreader-plugins/issues/2953",
-      "description": "### Feature Description\n\nso on this site, there are a few novels which have paid chapters, requiring coins to unlock. so i ask a toggle option so that it dont fetch those paid chapters while loading chapter list.... example novel - Cultivation Online. i saw a feature like this on WebNovel plugin\n\n### Other Details\n\n_No response_\n\n### Acknowledgements\n\n- [x] I have searched existing issues and confirmed this is not a duplicate.\n- [x] I have written a clear and descriptive title.\n- [x] I understand that app-specific features should be requested in the [app repository](https://github.com/LNReader/lnreader/issues/new/choose).\n- [x] I have updated the app to the latest version **[1.1.19](https://github.com/LNReader/lnreader/releases/latest)**.\n- [x] I have provided all requested information in this form.",
+      "title": "[2027] Validate paid industrial pilots",
+      "url": "https://github.com/vivekgana/semanticmotion-digital-twin/issues/18",
+      "description": "Parent tracking epic: #10\n\nInterview 20 prospects, prepare two scoped proposals, track collected revenue and margin; no employer IP or customer data.\n\nDefinition of done: reviewed evidence and tests attached to issue; separate implementation PR; no automatic deployment or hardware activation.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

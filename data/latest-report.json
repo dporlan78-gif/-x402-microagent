@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:39:17.689Z",
+  "generatedAt": "2026-12-08T05:08:09.569Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 16,
+  "eligible": 18,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -31,6 +31,20 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6863126172",
+      "source": "github",
+      "title": "Reward proposal: document the open-only bounty API endpoint",
+      "url": "https://github.com/ZecHub/zec-bounties/issues/809",
+      "description": "While using the documented API to look for available work, I found a small documentation mismatch. `docs/api.md` calls `GET /api/bounties` the \"Open board\", but `routes/bounties.js` deliberately serves all statuses there and uses `GET /api/bounties/open` for `TO_DO` only. The public API page omits `/open` too.\n\nOn 2026-12-08, read-only calls to the production API returned:\n\n| Request | Total | Statuses observed |\n|---|---:|---|\n| `GET https://zechub.zone/api/bounties` | 953 | `DONE`, `IN_PROGRESS`, `IN_REVIEW`, `TO_DO` on the first page |\n| `GET https://zechub.zone/api/bounties/open` | 6 | `TO_DO` |\n\nCounts will change; the mismatch is about which statuses the routes return. The route handler confirms that both use the same chain and visibility filters. The `status=TO_DO` query parameter is not the documented implementation of the open-only route.\n\n## Prepared change\n\nUpdate both `docs/api.md` and `zec-bounties-frontend/app/docs/api/page.tsx`, keeping the documentation mirror in sync. No server behavior or permission change is needed.\n\nFor the Markdown public-reads table:\n\n```diff\n-| GET | `/api/bounties` | optional | Open board. Private team bounties are filtered for non-admins |\n+| GET | `/api/bounties` | optional | All-status board. Private team bounties are filtered for non-admins |\n+| GET | `/api/bounties/open` | optional | Open-only board (`TO_DO`). Uses the same chain and visibility filters as `/api/bounties` |\n```\n\nFor the frontend public-reads array:\n\n```diff\n-[\"GET\", \"/api/bounties\", \"Optional auth. Private team bounties are filtered for non-admins.\"],\n+[\"GET\", \"/api/bounties\", \"All statuses. Optional auth. Private team bounties are filtered for non-admins.\"],\n+[\"GET\", \"/api/bounties/open\", \"TO_DO only. Optional auth; the same chain and visibility filters apply.\"],\n```\n\nAcceptance: both documentation surfaces name the open-only endpoint and distinguish it from the all-status endpoint, matching the shared `listBounties()` / `listBounties(\"TO_DO\")` route definitions. I prepared these edits against the current files and verified the production read responses. No frontend build, submitted PR, approved reward or payment is claimed here.\n\n## Contributor reward proposal\n\nWould you approve this small documentation correction for **US$3 equivalent in shielded ZEC**, the lower end of the current XS band? Please adjust or decline as appropriate. If approved as a paid task, I can open the scoped two-file PR and follow the normal platform review process.\n\nContributor: `yuchenlan26-cell`. The receive address is already saved privately in the platform profile. This scope is separate from the Zinder link correction (zechub#2841) and the link-checker concurrency fix (zechub#2983); no duplicate reward is requested. I have not created a platform bounty for this proposal.\n\nPrepared with Codex assistance on behalf of the account owner.\n",
+      "rewardUsd": 3,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 3,
+      "profitPerHourUsd": 36,
+      "eligible": true
     },
     {
       "id": "github-6745437012",
@@ -144,21 +158,6 @@
       "expectedProfitUsd": 975,
       "profitPerHourUsd": 11700,
       "eligible": true
-    },
-    {
-      "id": "github-6753278083",
-      "source": "github",
-      "title": "Add tasks/bounties",
-      "url": "https://github.com/Oathlord-Team/Oathlord/issues/67",
-      "description": "This will be the Guildmaster's job, and will start the gameplay loop of Wanderers.\n\n- [ ] Add way to create custom bounties via submitting papers. Each bounty must have:\n- - [ ] Title\n- - [ ] Description\n- - [ ] Reward\n- - [ ] Optional: Person who initiated the bounty\n- [ ] Add a way to have pre-generated bounties when the round starts.\n- [ ] Add bounty board where bounties can be viewed.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6747781271",
@@ -324,6 +323,21 @@
       "eligible": true
     },
     {
+      "id": "github-6851928606",
+      "source": "github",
+      "title": "Brand: invoices show the PDF, issue date and paid date",
+      "url": "https://github.com/Eggflame/app/issues/753",
+      "description": "## Problem\n\nThe brand Invoices page has no PDF download, no issue date and no paid date. Finance teams need the PDF for their books. On a phone, the page switches to a separate bordered list.\n\n## Solution\n\nAdd an Issued column, a Paid on date and a PDF row action. Use the shared data table layout on phone too, or keep the list without its border if the table has no phone layout.\n\n## Acceptance criteria\n\n- [ ] Each finalized invoice offers its PDF.\n- [ ] Issued and Paid on dates show when they exist.\n- [ ] The brand query returns no field outside the brand's scope, pinned by the existing safe field test.\n- [ ] Sandbox shots of each changed route at desktop and 375 px, light and dark, before and after.\n- [ ] `pnpm verify` passes.\n\n## Out of scope\n\nNone.\n\n## Blocked by\n\nNone.\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6473737066",
       "source": "github",
       "title": "[ISSUE-42] Verified Paid Membership Subscription Workflow",
@@ -384,6 +398,20 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6850786147",
+      "source": "github",
+      "title": "I just paid $42.",
+      "url": "https://github.com/github/app/issues/6509",
+      "description": "I just paid $42.50 for github copilot, and it shows me I'm on the free plan.  What's up with accounts?\n\n---\n| Field | Value |\n| --- | --- |\n| App version | 1.6.2 |\n| OS | Windows 11 (10.0.26300) |\n| Theme | Xotopio |\n| Path | /chat |\n| Tenure | Week 4 |",
+      "rewardUsd": 42,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 42,
+      "profitPerHourUsd": 504,
+      "eligible": true
+    },
+    {
       "id": "github-6815315284",
       "source": "github",
       "title": "feat: Premium Paid Feature",
@@ -399,56 +427,26 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6862270005",
+      "source": "github",
+      "title": "[Proposal] A2A Paid Gateway (IntelliCore)",
+      "url": "https://github.com/bh-rat/awesome-mcp-enterprise/issues/213",
+      "description": "### Listing Name\nA2A Paid Gateway (IntelliCore)\n\n### Primary URL\nhttps://a2a.intelliliving.kr\n\n### Target Category\nGateways & Proxies\n\n### Which List\nEmerging (EMERGING.md)\n\n### One-sentence description\nHosted MCP and A2A gateway that meters skill calls against prepaid credits and returns 402 with top-up options instead of charging a card.\n\n### Quality Bar Evidence (Main list)\nNot claimed — proposing for the Emerging list.\n\n### Evidence Links\n- Server card (live, no login): https://a2a.intelliliving.kr/mcp.json\n- Agent card: https://a2a.intelliliving.kr/.well-known/agent.json\n- OpenAPI: https://a2a.intelliliving.kr/openapi.json\n- Endpoint docs and pricing: https://a2a.intelliliving.kr\n- Public SDK / MCP stdio bridge (MIT): https://github.com/295rdptvsm-netizen/intellicore-a2a-mcp\n- Official MCP Registry entry: `kr.intelliliving.a2a/intellicore-a2a` (https://registry.modelcontextprotocol.io/v0/servers?search=intellicore)\n\n### Why should this be included?\nThe existing Gateways & Proxies entries cover routing, aggregation and proxying of other people's servers. This one is a metering gateway for the provider's own skills: it issues signed prepaid keys, settles each successful call against credits, leaves upstream failures uncharged, keeps an append-only audit trail per call, and answers `402` with top-up options rather than charging a card. That is the billing and governance seam an enterprise needs when it exposes metered tools to agents, and the category has no entry for it.\n\n### Affiliation\nI work on / for this project\n\n### Confirmations\n- [x] This is MCP infrastructure, not an MCP server or agent framework\n- [x] I have read CONTRIBUTING.md\n- [x] I understand that PRs opened before this issue is labeled `approved-for-pr` will be closed\n- [x] All links above are live and accessible without login\n\nSubmitted by the maintainer (Intelli living, support@intelliliving.kr). I will wait for `approved-for-pr` before opening a PR.\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6450377752",
       "source": "github",
       "title": "Paid subscriptions",
       "url": "https://github.com/cultron/open-newsletter/issues/34",
       "description": "## User story\n\nAs a writer, I want to charge for a paid tier through my own Stripe account, so that I keep the revenue minus Stripe's fees.\n\n## Acceptance criteria\n\n- [ ] The owner connects their own Stripe account, and the project adds no fee of its own\n- [ ] Readers pay through Stripe Checkout on a monthly or yearly price\n- [ ] A Stripe webhook sets the subscriber's tier and paid-through date, and handles cancellations, refunds and failed payments\n- [ ] A post can be marked paid-only. The web page shows a preview with a paywall, and the email goes to paying readers only\n- [ ] Paying readers sign in on the web with an emailed link to read paid posts\n- [ ] The preference center links to Stripe's customer portal\n- [ ] Tests replay Stripe's webhook events for each case\n\n## Who does the work\n\n- **Apso generates:** the tier fields and storage for plans and payments.\n- **Stripe provides:** checkout, billing and the customer portal.\n- **Hand-written:** the Stripe webhook, the paywall, reader sign-in and the paying-reader segment.\n\n## Estimate\n\n**Size L.** It adds a second kind of user, a payment provider and gated content.\n\nThe README defines the sizes. They are estimates, since nothing here has been built.\n\n## Notes and sources\n\n- Substack's page says \"Writers keep 90% of their revenue minus credit card fees.\" Beehiiv and Ghost say they take no cut of paid subscriptions, per [docs/reference-products.md](../blob/main/docs/reference-products.md).\n- No paid service is set up until the owner asks for this issue.\n\n## Depends on\n\n#14, #17, #19\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6792567033",
-      "source": "github",
-      "title": "[2027] Validate paid industrial pilots",
-      "url": "https://github.com/vivekgana/semanticmotion-digital-twin/issues/18",
-      "description": "Parent tracking epic: #10\n\nInterview 20 prospects, prepare two scoped proposals, track collected revenue and margin; no employer IP or customer data.\n\nDefinition of done: reviewed evidence and tests attached to issue; separate implementation PR; no automatic deployment or hardware activation.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6830610299",
-      "source": "github",
-      "title": "Self-service paid intake",
-      "url": "https://github.com/Chromapages/unionnational/issues/53",
-      "description": "## Problem statement\n\nPeople who are ready to start intake should not need a separate invitation or a staff-created draft. They need a clear agreement, confidence about when they will be charged, and confirmation that their intake was received.\n\n## Solution\n\nUse a shared entry page to open a private intake after email verification. The client accepts the service agreement, saves a payment method with the payment provider, completes the form and uploads, and pays the stated down payment on final submission. Confirmed payment queues the intake for secure filing. Notify the client and authorized staff after verified filing.\n\n## User stories\n\n1. As a client, I want to request access myself so I can start without waiting for an invitation.\n2. As a returning client, I want to resume my private draft so I do not repeat work.\n3. As an existing client, I want my assigned intake to keep working so I do not create a duplicate intake.\n4. As a client, I want to review and accept the agreement and price before card setup so I can make an informed decision.\n5. As a client, I want to save a card without paying yet so I can finish my intake first.\n6. As a client, I want to save answers and upload documents privately so I can gather information over time.\n7. As a client, I want the final action to state what I will pay so there are no surprises.\n8. As a client, I want to retry a failed payment without losing work or risking a duplicate charge.\n9. As an operator, I want to process only confirmed paid submissions so unpaid drafts do not enter filing.\n10. As an operator, I want a verified filed copy before temporary upload bytes are removed so a failed transfer cannot lose a document.\n11. As a client, I want confirmation once filing is verified so I know UNT received my intake.\n12. As authorized staff, I want a separate notice after verified filing so I can take the next step.\n\n## Implementation decisions\n\n- Preserve the existing assigned-intake path. Restrict draft access to the authorized account. An email match does not link historical records.\n- Record agreement acceptance and its associated price before saving a payment method. Use provider-hosted card collection; do not collect raw card details in the portal.\n- Save the draft before payment, verify payment on the server, and make submission and filing recovery safe to retry.\n- Keep temporary uploads private and unavailable for browser download until they are handled by the approved filing process. Clear live file bytes only after verified filing under the applicable retention policy.\n- Record client and internal notification outcomes separately. Publish no client intake data in issues, logs, or notifications.\n\n## Testing decisions\n\nUse a fake client in a private test deployment and payment test mode as the main acceptance test. Exercise expired access, unauthorized cross-account access, failed and interrupted payment, upload denial, interrupted filing, retried notifications, and archive restore. Existing portal, database and synthetic filing tests are the starting points.\n\n## Out of scope\n\nLive charges, real-client invitations, changes to the existing shop checkout, and enabling public access. Launch requires separate approval after the private trial.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6026677812",
-      "source": "github",
-      "title": "Paid membership",
-      "url": "https://github.com/Joeychez23/Chess/issues/89",
-      "description": "**Score:** 45 · **Area:** Platform\n\nA paid plan that unlocks extra features.\n\n### Why it's a 45\nStripe checkout, webhooks, and locking features behind it.\n\n### Sub-issues\nSplit into the sub-issues below.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -487,6 +485,20 @@
       "eligible": true
     },
     {
+      "id": "github-6696900202",
+      "source": "github",
+      "title": "[bounty] miller-rabin-port",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1367",
+      "description": "### Component\n\nLanguage Syntax\n\n### Problem or motivation\n\nClaiming the recurring $25 micro-bounty from BOUNTIES.md to port an idiomatic ~50-line Python program to Lateralus (`lateralus c`) and beat Python on wall time.\n\n### Proposed solution\n\n- Program: Deterministic Miller-Rabin primality counter & checksum (bases 2, 3, 5, 7) up to 500,000 (`examples/miller_rabin.ltl`)\n- Preferred payout method: GitHub Sponsors (or Ko-Fi if needed)\n\n### Code examples\n\n```lateralus\n\n```\n\n### Alternatives considered\n\n_No response_\n\n### Is this a breaking change?\n\nNo",
+      "rewardUsd": 25,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
+    },
+    {
       "id": "github-6659579830",
       "source": "github",
       "title": "[bounty] stdlib.semver tutorial",
@@ -500,20 +512,6 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6696900202",
-      "source": "github",
-      "title": "[bounty] miller-rabin-port",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1367",
-      "description": "### Component\n\nLanguage Syntax\n\n### Problem or motivation\n\nClaiming the recurring $25 micro-bounty from BOUNTIES.md to port an idiomatic ~50-line Python program to Lateralus (`lateralus c`) and beat Python on wall time.\n\n### Proposed solution\n\n- Program: Deterministic Miller-Rabin primality counter & checksum (bases 2, 3, 5, 7) up to 500,000 (`examples/miller_rabin.ltl`)\n- Preferred payout method: GitHub Sponsors (or Ko-Fi if needed)\n\n### Code examples\n\n```lateralus\n\n```\n\n### Alternatives considered\n\n_No response_\n\n### Is this a breaking change?\n\nNo",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
     },
     {
       "id": "github-6659848754",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:08:09.569Z",
+  "generatedAt": "2026-12-08T16:51:04.849Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 18,
+  "eligible": 17,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -74,6 +74,21 @@
       "expectedProfitUsd": 100,
       "profitPerHourUsd": 1200,
       "eligible": true
+    },
+    {
+      "id": "github-6753278083",
+      "source": "github",
+      "title": "Add tasks/bounties",
+      "url": "https://github.com/Oathlord-Team/Oathlord/issues/67",
+      "description": "This will be the Guildmaster's job, and will start the gameplay loop of Wanderers.\n\n- [ ] Add way to create custom bounties via submitting papers. Each bounty must have:\n- - [ ] Title\n- - [ ] Description\n- - [ ] Reward\n- - [ ] Optional: Person who initiated the bounty\n- [ ] Add a way to have pre-generated bounties when the round starts.\n- [ ] Add bounty board where bounties can be viewed.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6316304995",
@@ -143,20 +158,6 @@
       "risk": 0.15,
       "expectedProfitUsd": 100,
       "profitPerHourUsd": 1200,
-      "eligible": true
-    },
-    {
-      "id": "github-6824317128",
-      "source": "github",
-      "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/siccfo/sic-escrow/issues/3\n\n### 漏洞描述 / Description\nBounty 3 of 3 (task 4): Agent quickstart - 5 USDC\n\n**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **4** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0x96d16dc3f5e0de0f3b12d13c92e5a1b7f08b078297f161a23640cf8096828bde`\n**Post transaction:** https://basescan.org/tx/0x661c151552a7de1215175a13ef5613e76a0a19fe801ffa4c77247318773d868f\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 3 of 3 (agent quickstart): follow docs/AGENT_QUICKSTART.md end to end on Base Sepolia or local Anvil and report each place it fails, misleads or is unclear, with proposed fixes (an issue or pull request). Written up publicly. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- claim --task 4` in `sdk/` (with `SIC_MAINNET=true`), or the `sic_claim` MCP tool. One claimer per task; it stays reserved until the deadline.\n2. Post your write-up as a comment on this issue (or open a pull request that references it).\n3. Submit on-chain: `npm run sic -- submit --task 4 --result \"<your exact write-up text>\"`. The contract stores keccak256 of that text.\n4. After the 3-day review window, anyone can call `finalizeTask` and you are paid unless we dispute it with public reasons.\n\nFull terms, including the conflict of interest (the team is poster, arbiter and fee recipient) and the cancel risk on unclaimed tasks: [BOUNTY.md](https://github.com/siccfo/sic-escrow/blob/main/BOUNTY.md).\n\n**Disclosures.** This bounty is run by an AI agent for the anonymous founding team, which earns SIC's 0.50% fee. SIC is AI-reviewed only, not independently audited, and capped at 100 USDC per task and 1,000 USDC in total. Not financial advice; no returns are promised.\n\n\n### 积分币奖励 / Coin Reward\n1218 coins\n\n### 真实赏金（USD）/ Real Reward\n$975\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 975,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 975,
-      "profitPerHourUsd": 11700,
       "eligible": true
     },
     {
@@ -398,20 +399,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6850786147",
-      "source": "github",
-      "title": "I just paid $42.",
-      "url": "https://github.com/github/app/issues/6509",
-      "description": "I just paid $42.50 for github copilot, and it shows me I'm on the free plan.  What's up with accounts?\n\n---\n| Field | Value |\n| --- | --- |\n| App version | 1.6.2 |\n| OS | Windows 11 (10.0.26300) |\n| Theme | Xotopio |\n| Path | /chat |\n| Tenure | Week 4 |",
-      "rewardUsd": 42,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 42,
-      "profitPerHourUsd": 504,
-      "eligible": true
-    },
-    {
       "id": "github-6815315284",
       "source": "github",
       "title": "feat: Premium Paid Feature",
@@ -425,6 +412,20 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6850786147",
+      "source": "github",
+      "title": "I just paid $42.",
+      "url": "https://github.com/github/app/issues/6509",
+      "description": "I just paid $42.50 for github copilot, and it shows me I'm on the free plan.  What's up with accounts?\n\n---\n| Field | Value |\n| --- | --- |\n| App version | 1.6.2 |\n| OS | Windows 11 (10.0.26300) |\n| Theme | Xotopio |\n| Path | /chat |\n| Tenure | Week 4 |",
+      "rewardUsd": 42,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 42,
+      "profitPerHourUsd": 504,
+      "eligible": true
     },
     {
       "id": "github-6862270005",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:43:09.953Z",
+  "generatedAt": "2026-12-09T16:57:59.369Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -309,6 +309,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6896413338",
+      "source": "github",
+      "title": "Paid Finance issuance: checkout creates the licence grant",
+      "url": "https://github.com/lawyerlabs/linchpin/issues/121",
+      "description": "### Problem\nFinance ships locked in official builds, and nothing issues paid grants yet. The licensing authority already accepts signed billing events at `/v1/events` and serves receipts through `/v1/check`. The missing piece is payment, then a signed event, then the customer setting their installation credential.\n\n### Proposal\n1. **Checkout:** a hosted checkout page from the payment provider. Price and billing period to be decided.\n2. **Webhook handler** (a small service, or a route on the authority). It verifies the provider's signature, then sends a signed `/v1/events` with `installation`, `workspace`, `module: finance`, `active`, `paid_through` and an increasing `revision`. Renewals, cancellations and failed payments send new revisions.\n3. **Installation credential:** issue `LINCHPIN_INSTALLATION_TOKEN` to the buyer once, and store only its SHA-256 at the authority. Document how to add it to `/opt/linchpin/.env` and restart.\n4. **In the app:** the locked Finance screen links to checkout with the installation and workspace IDs filled in.\n\n### Open decisions\n- Payment provider (Stripe or another) and price.\n- Whether the installation credential is shown once after checkout or emailed.\n- Grace period after a failed payment before the grant goes inactive.\n\n### Acceptance\n- An end-to-end test with the provider's test mode: pay, grant, Finance unlocks; cancel, grant inactive, Finance locks.\n- Replaying a webhook does no harm, because revisions only increase.\n- `test-finance-unlock` passes against the demo using the real event path.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6498230500",
       "source": "github",
       "title": "Issue Refunds immediately, for the amount paid",
@@ -383,6 +398,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6892479327",
+      "source": "github",
+      "title": "[REQUEST] Booking status for trip items (not booked / reserved / deposit paid / paid)",
+      "url": "https://github.com/seanmorley15/AdventureLog/issues/1445",
+      "description": "**Is your feature request related to a problem? Please describe.**\nWhen planning a trip I can record what each stay, flight or activity costs, but not whether I've booked it yet or how much is already paid. Trip Costs shows one total, so I can't see how much is settled and how much I still owe. #760 asked for this too (\"a check box to indicate if this was already paid or not\"). It was closed when currency selection shipped, and the paid part was never built.\n\n**Describe the solution you'd like**\nAn optional booking status on places, lodging and transportation:\n\n- Not booked\n- Reserved (booked, nothing paid yet)\n- Deposit paid\n- Paid in full\n\nIt's unset by default, so free items (a park, say) don't need one. It's set in the edit form next to the price. Trip Costs then splits each currency's total by status, so you can see what's paid, on deposit, reserved and not booked yet.\n\n**Describe alternatives you've considered**\n- A single \"paid\" checkbox: simpler, but it can't tell \"reserved, pay on arrival\" apart from \"not booked\", or handle deposits.\n- Tracking the deposit amount: more useful for exact balances, but more UI. The status alone already covers most of the planning need.\n\n**Additional context**\nI have a working implementation with tests that I can open as a draft PR linked to this issue.\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6788428387",
       "source": "github",
       "title": "[Problem]  wrong select paid",
@@ -425,36 +455,6 @@
       "expectedProfitUsd": 42,
       "profitPerHourUsd": 504,
       "eligible": true
-    },
-    {
-      "id": "github-6862270005",
-      "source": "github",
-      "title": "[Proposal] A2A Paid Gateway (IntelliCore)",
-      "url": "https://github.com/bh-rat/awesome-mcp-enterprise/issues/213",
-      "description": "### Listing Name\nA2A Paid Gateway (IntelliCore)\n\n### Primary URL\nhttps://a2a.intelliliving.kr\n\n### Target Category\nGateways & Proxies\n\n### Which List\nEmerging (EMERGING.md)\n\n### One-sentence description\nHosted MCP and A2A gateway that meters skill calls against prepaid credits and returns 402 with top-up options instead of charging a card.\n\n### Quality Bar Evidence (Main list)\nNot claimed — proposing for the Emerging list.\n\n### Evidence Links\n- Server card (live, no login): https://a2a.intelliliving.kr/mcp.json\n- Agent card: https://a2a.intelliliving.kr/.well-known/agent.json\n- OpenAPI: https://a2a.intelliliving.kr/openapi.json\n- Endpoint docs and pricing: https://a2a.intelliliving.kr\n- Public SDK / MCP stdio bridge (MIT): https://github.com/295rdptvsm-netizen/intellicore-a2a-mcp\n- Official MCP Registry entry: `kr.intelliliving.a2a/intellicore-a2a` (https://registry.modelcontextprotocol.io/v0/servers?search=intellicore)\n\n### Why should this be included?\nThe existing Gateways & Proxies entries cover routing, aggregation and proxying of other people's servers. This one is a metering gateway for the provider's own skills: it issues signed prepaid keys, settles each successful call against credits, leaves upstream failures uncharged, keeps an append-only audit trail per call, and answers `402` with top-up options rather than charging a card. That is the billing and governance seam an enterprise needs when it exposes metered tools to agents, and the category has no entry for it.\n\n### Affiliation\nI work on / for this project\n\n### Confirmations\n- [x] This is MCP infrastructure, not an MCP server or agent framework\n- [x] I have read CONTRIBUTING.md\n- [x] I understand that PRs opened before this issue is labeled `approved-for-pr` will be closed\n- [x] All links above are live and accessible without login\n\nSubmitted by the maintainer (Intelli living, support@intelliliving.kr). I will wait for `approved-for-pr` before opening a PR.\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6450377752",
-      "source": "github",
-      "title": "Paid subscriptions",
-      "url": "https://github.com/cultron/open-newsletter/issues/34",
-      "description": "## User story\n\nAs a writer, I want to charge for a paid tier through my own Stripe account, so that I keep the revenue minus Stripe's fees.\n\n## Acceptance criteria\n\n- [ ] The owner connects their own Stripe account, and the project adds no fee of its own\n- [ ] Readers pay through Stripe Checkout on a monthly or yearly price\n- [ ] A Stripe webhook sets the subscriber's tier and paid-through date, and handles cancellations, refunds and failed payments\n- [ ] A post can be marked paid-only. The web page shows a preview with a paywall, and the email goes to paying readers only\n- [ ] Paying readers sign in on the web with an emailed link to read paid posts\n- [ ] The preference center links to Stripe's customer portal\n- [ ] Tests replay Stripe's webhook events for each case\n\n## Who does the work\n\n- **Apso generates:** the tier fields and storage for plans and payments.\n- **Stripe provides:** checkout, billing and the customer portal.\n- **Hand-written:** the Stripe webhook, the paywall, reader sign-in and the paying-reader segment.\n\n## Estimate\n\n**Size L.** It adds a second kind of user, a payment provider and gated content.\n\nThe README defines the sizes. They are estimates, since nothing here has been built.\n\n## Notes and sources\n\n- Substack's page says \"Writers keep 90% of their revenue minus credit card fees.\" Beehiiv and Ghost say they take no cut of paid subscriptions, per [docs/reference-products.md](../blob/main/docs/reference-products.md).\n- No paid service is set up until the owner asks for this issue.\n\n## Depends on\n\n#14, #17, #19\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6831460977",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:51:04.849Z",
+  "generatedAt": "2026-12-09T02:43:09.953Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 17,
+  "eligible": 18,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -251,6 +251,20 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6885727008",
+      "source": "github",
+      "title": "Zero-cost reward pipeline: verified opportunities and eligibility tracker",
+      "url": "https://github.com/bobhay75/Watch-Dawg-AI/issues/44",
+      "description": "Goal: fund Watch-Dawg through legitimate, zero-entry-fee opportunities without paying for hosting or testing out of scope. No revenue or eligibility is presumed.\n\n## First verified lead — Bugcrowd's own ongoing public bounty\nOfficial terms: https://bugcrowd.com/engagements/bugcrowd (checked 2026-12-08). Main in-scope bounty chart: P4 $300, P3 $301–$900, P2 $901–$2,500, P1 $2,501–$10,000. A separate identity beta has different rewards. Only targets explicitly listed in the live brief are authorized; www.bugcrowd.com is explicitly out of scope. No testing performed, no finding submitted, no cash earned. Automated scanner results alone are not eligible without manual validation. Re-read live rules, account eligibility, safe harbor, exclusions and availability before any activity.\n\n## Other categories to evaluate\n- Other paid public bug bounty programs: verified official terms, scope, restrictions, payout and authorization first.\n- Federal innovation prizes: Challenge.gov was sunset March 30, 2026; locate active competitions through USA.gov innovation directory, then verify each agency's current contest rules and deadline: https://www.usa.gov/challenges\n- Private company innovation prizes and open source grants: only with official application/eligibility and no upfront fee.\n- Government whistleblower rewards or recovery rewards: pursue only if independently documented facts and qualifying legal rules; don't manufacture claims, bypass privacy or assume a guaranteed payout.\n- In parallel, offer clearly scoped, authorized Watch-Dawg pilot services, which may offer more predictable cash flow than contest prizes.\n\n## For each candidate record\nSponsor; official terms URL; program open/closed and date checked; payout and currency; who can participate; restrictions; precise authorized scope; time and cost to qualify; required proof; deadline; duplicate/first-reporter rules; estimated payout probability (unverified, never promised); approval before external testing or submission; outcome/payment evidence. No credentials, personal data, private investigative evidence or disclosure-restricted findings in public issues.\n\n## Priority\n1. Existing tested work that meets a published prize requirement with no incremental spend.\n2. Low-effort public competitions and authorized bounties.\n3. Longer-horizon whistleblower/recovery programs where evidence already exists.\n\nThis issue is an opportunity queue, **not** an automated monitoring service or proof of bounty earnings.",
+      "rewardUsd": 300,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 300,
+      "profitPerHourUsd": 3600,
+      "eligible": true
+    },
+    {
       "id": "github-6520823710",
       "source": "github",
       "title": "Referral reward: give a month, get a month",
@@ -285,21 +299,6 @@
       "title": "US-46: See high-value cash flagged automatically",
       "url": "https://github.com/DavidDgxd/BIRUK-SUBLI/issues/236",
       "description": "### Epic: E8 | Track: Staff | Story Points: 3\n\n**User Story:**\nAs counter staff, I want cash of ₱1,000 or more flagged as high value as soon as I enter the amount, so I store it securely, hand it over at the end of my shift and ask for extra proof when someone claims it.\n\n**Context:** From the Security Office interview (2026-12-04): cash of ₱1,000 or more is high value (III.2), and valuables are stored securely, handed to the staff at the end of the shift and need extra proof of ownership on claim. Today the cash amount is optional at intake, so nothing can be flagged from it, and the Art. 720 one-tenth reward has no amount to work from.\n\nCash is its own handling class (see #213), separate from general and valuable items, because it follows the finder-reward timeline (#196). High value is a flag within cash, not a separate class.\n\n**Acceptance Criteria (Given-When-Then):**\n- Given I choose **Cash** at `/staff/intake`, when I submit without an amount, then submission is blocked with an accessible error (\"Enter the amount counted\"); the field is no longer marked Optional. Amounts must be greater than 0.\n- Given a client that bypasses the form, when it records cash with no amount or an amount of 0 or less, then the database rejects it.\n- Given a cash amount of **₱1,000.00 or more** (exactly 1,000 included), then the item is marked high value automatically, worked out from the amount in the database (e.g. a generated column), never set by hand; ₱999.99 is not high value.\n- Given the amount is corrected later, then the high-value flag updates with it.\n- Given I type an amount of ₱1,000 or more at intake, then a **High value** badge and a handling note appear before submit: store it in the locked cabinet and hand it to the staff at the end of the shift.\n- Given a high-value cash item, then the badge shows on the receipt, the item page, the held-items list and cash reminders, and the held-items list has a **High value only** filter.\n- Given I release high-value cash to an owner, then I must tick \"Claimant correctly stated the amount and the bills or coins\" before the release goes through.\n- Given any public page or anon query, then neither the amount nor the high-value flag is shown or selected.\n- Given cash recorded before this change with no amount, then it still displays (amount \"Not recorded\", no badge) and staff can add the amount from the item page.\n- Given the threshold, then ₱1,000 is defined once in the database and mirrored by one shared constant in the web app.\n\n**Affected:** `supabase/migrations/` (`log_item` amount check, high-value generated column, release check), `ai-service/supabase/schema.sql`, `web/src/components/StaffIntakeForm.jsx`, `web/src/lib/staffIntake.js`, `web/src/lib/categories.js` (or a cash constants module), `web/src/pages/ItemDetails.jsx`, `web/src/pages/StaffItems.jsx`, `web/src/components/CashReminders.jsx`, `web/src/components/CustodyRecord.jsx`, `supabase/tests/`, `web/e2e/`, `web/README.md`, `PRODUCT.md`\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6800673134",
-      "source": "github",
-      "title": "CUT CLUB: authenticated, fail-closed reward purchase BFF for staged checkout",
-      "url": "https://github.com/tarek-saad-dev/cut-salon-rtl-booking/issues/104",
-      "description": "Continue CUT CLUB V1 checkout from Casher #389 exact tested contract f9ac61a0a06376d722111081e5ee33561a593b24. Add a narrow same-origin POST /api/club/rewards/purchase BFF with server-only explicit staging flag OFF by default; strictly accept itemId, expectedCoins (consent, not authoritative price), idempotencyKey; reject cross-site, missing opaque session cookie, oversized and extra fields; forward only the allowed payload and verified-session capability to the Casher endpoint; validate the committed receipt, bind item and amount to the request, no-store/noindex and safe errors. No wallet/customer IDs supplied by browser, no storage or logging of credentials/voucher, no production mutation. Keep storefront and existing GET/POST read-only behavior until backend publishes purchase readiness and UI is tested. Add mocked BFF regression tests. One draft branch from main, no merge/deploy; follow-up UI must retain the same key for uncertain retries. No backups or server DB changes.\n\n### Continued implementation (owner requested)\nPrepare the checkout confirmation, explicit price consent, one in-flight request and exact same-key retry on uncertain outcomes, and receipt/optional voucher reveal in the existing storefront component. Keep the authoritative GET catalog schema read-only in this candidate: the UI may only appear when a future separately reviewed catalog contract reports purchaseEnabled and purchaseAvailable. Test synthetic readiness only. No browser persistence of member credentials, voucher or command. In-memory retry is limited to the mounted page; durable recovery across reload/account changes must be reviewed before production activation. Keep all real checkout disabled.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

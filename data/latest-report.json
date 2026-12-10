@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:57:59.369Z",
+  "generatedAt": "2026-12-10T06:55:54.494Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -13,7 +13,7 @@
       "micro bounty"
     ]
   },
-  "discovered": 40,
+  "discovered": 39,
   "eligible": 18,
   "realMoneySpentUsd": 0,
   "opportunities": [
@@ -33,6 +33,20 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6904987657",
+      "source": "github",
+      "title": "Bug bounty reward confirmation",
+      "url": "https://github.com/FinesseStudioLab/Trivela/issues/1702",
+      "description": "Hello, SECURITY.md lists a bug bounty program with Critical rewards of $2,500-$5,000+. Could you please confirm that this program is currently active and funded, and that validated Critical/High reports submitted privately via GitHub Security Advisory are eligible for the published cash/crypto rewards? Please also confirm the payout asset and process. No vulnerability details are included here. Thank you. — R.A.",
+      "rewardUsd": 2,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 2,
+      "profitPerHourUsd": 24,
+      "eligible": true
+    },
+    {
       "id": "github-6863126172",
       "source": "github",
       "title": "Reward proposal: document the open-only bounty API endpoint",
@@ -45,21 +59,6 @@
       "expectedProfitUsd": 3,
       "profitPerHourUsd": 36,
       "eligible": true
-    },
-    {
-      "id": "github-6745437012",
-      "source": "github",
-      "title": "Feature Suggestion: Bounty rotation tracking",
-      "url": "https://github.com/akshualy/Merframe/issues/235",
-      "description": "It would be useful to have a dedicated bounty tracking interface that displays currently active reward rotations and their associated reward pools. Currently, farming specific bounty-exclusive mods or equipment requires checking websites or visiting the respective bounty vendor in-game (and sitting through multiple load screens) to determine whether the desired reward is available.\n\nFor example, I was looking to acquire Augur Reach. It would be amazing if I could quickly determine whether the appropriate Cetus bounty reward pool is currently active, or how long I'd need to wait for it to become available.\n\nThis would be particularly useful for players progressing through the game and filling gaps in their mod collections.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6316305119",
@@ -294,21 +293,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6844773802",
-      "source": "github",
-      "title": "US-46: See high-value cash flagged automatically",
-      "url": "https://github.com/DavidDgxd/BIRUK-SUBLI/issues/236",
-      "description": "### Epic: E8 | Track: Staff | Story Points: 3\n\n**User Story:**\nAs counter staff, I want cash of ₱1,000 or more flagged as high value as soon as I enter the amount, so I store it securely, hand it over at the end of my shift and ask for extra proof when someone claims it.\n\n**Context:** From the Security Office interview (2026-12-04): cash of ₱1,000 or more is high value (III.2), and valuables are stored securely, handed to the staff at the end of the shift and need extra proof of ownership on claim. Today the cash amount is optional at intake, so nothing can be flagged from it, and the Art. 720 one-tenth reward has no amount to work from.\n\nCash is its own handling class (see #213), separate from general and valuable items, because it follows the finder-reward timeline (#196). High value is a flag within cash, not a separate class.\n\n**Acceptance Criteria (Given-When-Then):**\n- Given I choose **Cash** at `/staff/intake`, when I submit without an amount, then submission is blocked with an accessible error (\"Enter the amount counted\"); the field is no longer marked Optional. Amounts must be greater than 0.\n- Given a client that bypasses the form, when it records cash with no amount or an amount of 0 or less, then the database rejects it.\n- Given a cash amount of **₱1,000.00 or more** (exactly 1,000 included), then the item is marked high value automatically, worked out from the amount in the database (e.g. a generated column), never set by hand; ₱999.99 is not high value.\n- Given the amount is corrected later, then the high-value flag updates with it.\n- Given I type an amount of ₱1,000 or more at intake, then a **High value** badge and a handling note appear before submit: store it in the locked cabinet and hand it to the staff at the end of the shift.\n- Given a high-value cash item, then the badge shows on the receipt, the item page, the held-items list and cash reminders, and the held-items list has a **High value only** filter.\n- Given I release high-value cash to an owner, then I must tick \"Claimant correctly stated the amount and the bills or coins\" before the release goes through.\n- Given any public page or anon query, then neither the amount nor the high-value flag is shown or selected.\n- Given cash recorded before this change with no amount, then it still displays (amount \"Not recorded\", no badge) and staff can add the amount from the item page.\n- Given the threshold, then ₱1,000 is defined once in the database and mirrored by one shared constant in the web app.\n\n**Affected:** `supabase/migrations/` (`log_item` amount check, high-value generated column, release check), `ai-service/supabase/schema.sql`, `web/src/components/StaffIntakeForm.jsx`, `web/src/lib/staffIntake.js`, `web/src/lib/categories.js` (or a cash constants module), `web/src/pages/ItemDetails.jsx`, `web/src/pages/StaffItems.jsx`, `web/src/components/CashReminders.jsx`, `web/src/components/CustodyRecord.jsx`, `supabase/tests/`, `web/e2e/`, `web/README.md`, `PRODUCT.md`\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-6896413338",
       "source": "github",
       "title": "Paid Finance issuance: checkout creates the licence grant",
@@ -383,6 +367,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6908022300",
+      "source": "github",
+      "title": "[Program] Review open paid contributions",
+      "url": "https://github.com/HHS/simpler-grants-protocol/issues/1504",
+      "description": "### Summary\n\nReview pull requests on funded issues that are ready for review this sprint, if any come in. Follows #1440 from Sprint 7.7. Open right now:\n\n- #1403 for #355 (screen reader fixes)\n- #1431 for #1369 (California Grants Portal plugin), now out of draft\n\n### Acceptance criteria\n\n- [ ] Each pull request on a funded issue that's marked ready for review this sprint is reviewed against that issue's acceptance criteria\n- [ ] Contributors who are waiting on us get a response within the sprint\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6272399927",
       "source": "github",
       "title": "Newsletter module (subscribers, delivery, tracking, analytics, paid issues)",
@@ -441,20 +440,6 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6850786147",
-      "source": "github",
-      "title": "I just paid $42.",
-      "url": "https://github.com/github/app/issues/6509",
-      "description": "I just paid $42.50 for github copilot, and it shows me I'm on the free plan.  What's up with accounts?\n\n---\n| Field | Value |\n| --- | --- |\n| App version | 1.6.2 |\n| OS | Windows 11 (10.0.26300) |\n| Theme | Xotopio |\n| Path | /chat |\n| Tenure | Week 4 |",
-      "rewardUsd": 42,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 42,
-      "profitPerHourUsd": 504,
-      "eligible": true
     },
     {
       "id": "github-6831460977",

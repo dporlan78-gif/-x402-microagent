@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:19:40.222Z",
+  "generatedAt": "2026-12-11T16:30:51.338Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -61,20 +61,6 @@
       "eligible": true
     },
     {
-      "id": "github-6930616486",
-      "source": "github",
-      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/alfrexo95/bounty-bot/issues/132\n\n### 漏洞描述 / Description\n🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo\n\n🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights\n- **Monto:** $3000\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/issues/69167)\n\n---\n\n### 💰 Payment Details\n- BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00\n- ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED\n- LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne\n- Lightning: chieftrait089@walletofsatoshi.com\n\n**Note:** I am a developer from Cuba. Due to the economic blockade, traditional payment methods are often blocked. Cryptocurrency is the most stable and free way for me to receive payments. I would appreciate it if the bounty could be paid in crypto. Thank you!\n\n\n\n### 积分币奖励 / Coin Reward\n3750 coins\n\n### 真实赏金（USD）/ Real Reward\n$3,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 3000,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 3000,
-      "profitPerHourUsd": 36000,
-      "eligible": true
-    },
-    {
       "id": "github-6316305119",
       "source": "github",
       "title": "[Bounty] 🪙 Bounty: Improve project documentation",
@@ -86,6 +72,20 @@
       "risk": 0.15,
       "expectedProfitUsd": 100,
       "profitPerHourUsd": 1200,
+      "eligible": true
+    },
+    {
+      "id": "github-6930616486",
+      "source": "github",
+      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/alfrexo95/bounty-bot/issues/132\n\n### 漏洞描述 / Description\n🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo\n\n🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights\n- **Monto:** $3000\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/issues/69167)\n\n---\n\n### 💰 Payment Details\n- BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00\n- ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED\n- LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne\n- Lightning: chieftrait089@walletofsatoshi.com\n\n**Note:** I am a developer from Cuba. Due to the economic blockade, traditional payment methods are often blocked. Cryptocurrency is the most stable and free way for me to receive payments. I would appreciate it if the bounty could be paid in crypto. Thank you!\n\n\n\n### 积分币奖励 / Coin Reward\n3750 coins\n\n### 真实赏金（USD）/ Real Reward\n$3,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 3000,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 3000,
+      "profitPerHourUsd": 36000,
       "eligible": true
     },
     {
@@ -337,6 +337,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6939391700",
+      "source": "github",
+      "title": "v4: paid peering invoice delivery and paid-feed gating",
+      "url": "https://github.com/cameri/nostream/issues/1495",
+      "description": "Part of #1369. Target: **v4**.\n\nDeliver a seller's invoice over the authenticated peer connection and gate a paid feed on access. This is the bridge between the seller ledger and the peer sync worker.\n\n## v3 source\n\n- PR #1088 — deliver paid peering invoices, gate feeds on payment.\n- `src/services/peering-billing-service.ts`\n- `src/app/peering-sync-worker.ts`\n- `test/integration/features/peering/peering-sync.feature`\n\n## v4 scope\n\n- Issue the invoice as a kind-402 event over the authenticated connection.\n- Gate the paid feed on `active` access: an unpaid or lapsed peer receives the invoice or a gated response, not events.\n- Keep the free/paid distinction: exactly one positive term means paid.\n- Reuse the seller ledger from the previous slice.\n\n## Acceptance\n\n- A peer with no access gets no feed and receives the invoice.\n- A peer with active access receives the feed.\n- A peer whose access lapsed stops receiving the feed and gets a reason.\n- The v3 `peering-sync` behaviour has a Rust counterpart.\n\n## Dependencies\n\n- Needs the seller ledger.\n- Blocks the access-state slice.\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6851928606",
       "source": "github",
       "title": "Brand: invoices show the PDF, issue date and paid date",
@@ -416,21 +431,6 @@
       "title": "Newsletter module (subscribers, delivery, tracking, analytics, paid issues)",
       "url": "https://github.com/genfeedai/genfeed.ai/issues/9722",
       "description": "## Goal\n\nA creator, and Genfeed itself, runs a full newsletter from app.genfeed.ai: write or generate an issue, send it to subscribers in the brand's own look, see who opened and clicked, and charge for it in GEN credits. One module, one place in the app, no outside newsletter tool.\n\nDocument only. The week of 11-09 is a coding lock; nothing here starts until Vincent gives the go.\n\n## Today (verified in code at master `e39a197c`)\n\n- Authoring exists: `Newsletter` model with generation, approval, schedule (`packages/prisma/prisma/schema.prisma`), API at `collections/newsletters`, editor under `apps/web/app/(protected)/[orgSlug]/[brandSlug]/edit/newsletter`.\n- Delivery today is only to a connected third-party publication (`long-form-deliveries.service.ts`). Genfeed never emails an issue itself.\n- `renderNewsletterHtml` turns Markdown into sanitized HTML. There is **no email layout**: no brand logo, banner, colors, footer or plain-text part.\n- Resend sends our own mail one message at a time (`apps/server/notifications/src/services/resend/resend.service.ts`). No batch, no audience.\n- Delivery analytics exist for system mail: `EmailMessage` (accepted, delivered, opened, clicked, bounced, complained), first-party `EmailClick`, signed Resend webhook, suppression list (`email-performance.service.ts`). They are tied to a registered `userId`, so they cannot yet cover outside subscribers.\n- No subscriber model, no subscribe endpoint, no CSV import. The marketing footer's newsletter block links to a third-party sign-up page.\n- Brand has colors, font, watermark logo ids and an end card; `BANNER` exists as an asset category (`asset.enum.ts`). No dedicated newsletter header fields.\n\n## Recommendation\n\nYes, make it a module. The pieces share one subscriber table, one send pipeline and one analytics store, and splitting them across the article, profile and credits work would duplicate all three. The module is one app section (Issues, Subscribers, Analytics, Settings) over three API modules: subscribers, sends, analytics.\n\n## Scope and existing issues\n\n| Area | Issue |\n| --- | --- |\n| Creator profile URLs and showcase | #9662, #9661 (under #9666) |\n| Public subscribe, subscriber model, double opt-in, first send | #9665 (under #9666) |\n| Credits ledger, tips, paid subscriptions, paid issues, earnings, cash-out decision | #9715 to #9720 (under #9714) |\n| App section and module boundaries | new, linked below |\n| Subscriber management: add by email, CSV import and export | new |\n| Email template and brand identity | new |\n| Bulk delivery engine | new (carves the engine out of #9665) |\n| Tracking and analytics | new |\n| Genfeed's own newsletter: homepage, footer, archive | new |\n| Remove third-party newsletter platform references | new |\n\n## Order\n\n1. Decisions below.\n2. #9662 URLs, then subscriber model and subscribe flow (#9665 first half).\n3. Subscriber management in the app (add, CSV).\n4. Email template and brand identity.\n5. Bulk delivery engine, then tracking and analytics.\n6. Genfeed's own newsletter on the homepage, then the reference cleanup (needs a working sign-up before the old link goes).\n7. Credits: #9715, #9716, #9717, #9718, #9719. #9720 is a decision, not a build.\n\n## Decisions needed before building\n\n- Sending domain: shared Genfeed domain first, or each brand verifies its own.\n- Plan limits: subscribers and sends per month per plan (Cloud runtime gate).\n- Platform fee on paid issues (from #9714).\n- Whether the existing connected-publication delivery stays as an optional target.\n- Whether CSV import needs a per-import consent confirmation (recommended: yes).\n\n## Done when\n\nA visitor subscribes on Genfeed's homepage, confirms by email, and receives the next issue in Genfeed's look; the owner imports a CSV in the app; the issue shows opens and clicks; a paid issue is unlocked with credits. Each sub-issue has its own finish condition and evidence.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6918630254",
-      "source": "github",
-      "title": "15 - Release Pass Issuance and Collection",
-      "url": "https://github.com/esthermichelle/auction-portal/issues/39",
-      "description": "## Goal\nAllow Sellers to issue Release Passes for paid items.\n\n## Tasks\n- Issue a pass only when `win_status = 'paid'`.\n- Generate unique `release_pass_code`.\n- Associate the pass with the session Seller.\n- Support statuses: `pending`, `approved`, `collected`, and `revoked`.\n- Allow bidders to view their passes.\n- Preserve passes for paid items even if the bidder defaults on another item.\n\n## Acceptance Criteria\n- [ ] Unpaid wins cannot receive Release Passes.\n- [ ] Paid items retain their Release Pass after partial default.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

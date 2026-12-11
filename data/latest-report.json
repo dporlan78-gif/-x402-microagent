@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:55:54.494Z",
+  "generatedAt": "2026-12-11T00:19:40.222Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 39,
-  "eligible": 18,
+  "eligible": 19,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -58,6 +58,20 @@
       "risk": 0.15,
       "expectedProfitUsd": 3,
       "profitPerHourUsd": 36,
+      "eligible": true
+    },
+    {
+      "id": "github-6930616486",
+      "source": "github",
+      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/alfrexo95/bounty-bot/issues/132\n\n### 漏洞描述 / Description\n🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo\n\n🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights\n- **Monto:** $3000\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/issues/69167)\n\n---\n\n### 💰 Payment Details\n- BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00\n- ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED\n- LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne\n- Lightning: chieftrait089@walletofsatoshi.com\n\n**Note:** I am a developer from Cuba. Due to the economic blockade, traditional payment methods are often blocked. Cryptocurrency is the most stable and free way for me to receive payments. I would appreciate it if the bounty could be paid in crypto. Thank you!\n\n\n\n### 积分币奖励 / Coin Reward\n3750 coins\n\n### 真实赏金（USD）/ Real Reward\n$3,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 3000,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 3000,
+      "profitPerHourUsd": 36000,
       "eligible": true
     },
     {
@@ -137,20 +151,6 @@
       "title": "[Bounty] 🪙 Bounty: Improve project documentation",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4299",
       "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/the3kingleo-cmyk/ruth/issues/9\n\n### 漏洞描述 / Description\n🪙 Bounty: Improve project documentation\n\n**Reward:** 💰 $100 USD\\n\\n**Description:** Provide a comprehensive README, usage examples, contribution guidelines, and a FAQ section.\\n\\n---\\n*Automated bounty created by Antigravity.*\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 100,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 100,
-      "profitPerHourUsd": 1200,
-      "eligible": true
-    },
-    {
-      "id": "github-6316305276",
-      "source": "github",
-      "title": "[Bounty] 🪙 Bounty: Improve project documentation",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4302",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/the3kingleo-cmyk/ruth/issues/6\n\n### 漏洞描述 / Description\n🪙 Bounty: Improve project documentation\n\n**Reward:** 💰 $100 USD\\n\\n**Description:** Provide a comprehensive README, usage examples, contribution guidelines, and a FAQ section.\\n\\n---\\n*Automated bounty created by Antigravity.*\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 100,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -264,6 +264,21 @@
       "eligible": true
     },
     {
+      "id": "github-6917752795",
+      "source": "github",
+      "title": "RL: personality reward profiles and behaviour metrics",
+      "url": "https://github.com/resteqs/Slopoly/issues/47",
+      "description": "## Goal\nThree or four named reward profiles (e.g. aggressive builder, cautious saver, property collector) plus behaviour metrics that show whether a trained agent actually plays like its profile.\n\n## Concept\nShaping behaviour through the reward signal: how small reward terms change what the agent learns, and how to measure behaviour instead of only win rate.\n\n## Read first\n- Sutton & Barto (2018): section 17.4 *Designing Reward Signals* (reward hacking)\n- Ng, Harada & Russell (1999): section 3 again; which profile terms are potential-based and which are not?\n- `notes_material/meeting_notes_10_11_2026.md`: the first meeting's *Persönlichkeiten modellieren* (approach 1)\n\n## Guiding questions\nAnswer these in your PR description.\n1. For each profile, which reward term expresses it, and how large may it be before the agent stops trying to win?\n2. Which behaviour metrics show the difference (buy rate, houses built per game, average cash, bankruptcies caused)? Which can the engine events give you directly?\n3. Should a personality still get the rank reward? What happens to the profile if it does not?\n4. How do you check that a profile changes behaviour and not just luck? (seeds, number of games)\n\n## Suggested steps\n1. Define the profiles in the config as weights on reward terms.\n2. Compute behaviour metrics from the event log of evaluation games.\n3. Sanity-check one profile with a short run before handing over to the personality experiment.\n\n## Interface\nExtends **Reward**; adds behaviour metrics to evaluation.\n\n## Pair partner\nresteqs (personality experiment)\n\n## Done when\n- [ ] Known-answer tests pass (Claude writes them; you check one by hand and name it in the PR)\n- [ ] Guiding questions answered in the PR description\n- [ ] Reviewed by the pair partner\n- [ ] Behaviour metrics shown for random and the scripted bots as a baseline\n\n## Blocked by\n#44\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6520823710",
       "source": "github",
       "title": "Referral reward: give a month, get a month",
@@ -276,21 +291,6 @@
       "expectedProfitUsd": 20,
       "profitPerHourUsd": 240,
       "eligible": true
-    },
-    {
-      "id": "github-6338080613",
-      "source": "github",
-      "title": "Opponent suggests giving a mechanics-related book instead of cash reward",
-      "url": "https://github.com/StreetRod3/StreetRod3/issues/122",
-      "description": "Once per a while the opponent can suggest that they can give you a book about mechanics, for example about some specific engine types. If user has this book in their inventory, then cars equipped with it are having few additional horsepower (if it's about enignes) or grip (if it's suspension) for cars equipped with this particular gear.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6896413338",
@@ -320,6 +320,21 @@
       "expectedProfitUsd": 79,
       "profitPerHourUsd": 948,
       "eligible": true
+    },
+    {
+      "id": "github-6919733690",
+      "source": "github",
+      "title": "feat: Partial Paid Leave (Annual Paid) based on salary component",
+      "url": "https://github.com/Mobioos/hrms/issues/234",
+      "description": "> Issue d'origine : `https://github.com/frappe/hrms/issues/234`\n> Ouverte par `mujeerhashmi` le 2022-12-18\n\n---\n\nIn the gulf, employees have annual paid leave which is the basic salary of the employee.\r\nThe paid leave currently supports only a fraction of the total salary and is not based on salary components.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6851928606",
@@ -367,6 +382,20 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6915147290",
+      "source": "github",
+      "title": "Signup: paid trial",
+      "url": "https://github.com/genfeedai/genfeed.ai/issues/12715",
+      "description": "Signup becomes a paid trial (Vincent, 2026-12-09). No free signup credits. One payment of $5 or more (the $5 start buys $10 of credits, 1,000 credits) is required while the brand kit is read. Those credits pay for a fixed first run: one X, one Instagram and one LinkedIn post about the brand, each with an image, no video. No new workspace gate: every generation already refuses an empty wallet.\n\nPlan: https://claude.ai/artifact/CPhw3a8Ucj6XiCGXz7Ve57\nVault: genfeedai/vault PR 105 (pricing note and decisions log, merged).\n\nDecisions taken: rewards (answer cards, journey missions) are paid only after the first payment; payment step tiles are $5 start, Creator, Pro, Scale; the fixed run stays in the first-run service; accounts that already hold free credits keep them until they expire; the invite-only switch is untouched.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+      "rewardUsd": 5,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 5,
+      "profitPerHourUsd": 60,
+      "eligible": true
+    },
+    {
       "id": "github-6908022300",
       "source": "github",
       "title": "[Program] Review open paid contributions",
@@ -397,41 +426,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6892479327",
+      "id": "github-6918630254",
       "source": "github",
-      "title": "[REQUEST] Booking status for trip items (not booked / reserved / deposit paid / paid)",
-      "url": "https://github.com/seanmorley15/AdventureLog/issues/1445",
-      "description": "**Is your feature request related to a problem? Please describe.**\nWhen planning a trip I can record what each stay, flight or activity costs, but not whether I've booked it yet or how much is already paid. Trip Costs shows one total, so I can't see how much is settled and how much I still owe. #760 asked for this too (\"a check box to indicate if this was already paid or not\"). It was closed when currency selection shipped, and the paid part was never built.\n\n**Describe the solution you'd like**\nAn optional booking status on places, lodging and transportation:\n\n- Not booked\n- Reserved (booked, nothing paid yet)\n- Deposit paid\n- Paid in full\n\nIt's unset by default, so free items (a park, say) don't need one. It's set in the edit form next to the price. Trip Costs then splits each currency's total by status, so you can see what's paid, on deposit, reserved and not booked yet.\n\n**Describe alternatives you've considered**\n- A single \"paid\" checkbox: simpler, but it can't tell \"reserved, pay on arrival\" apart from \"not booked\", or handle deposits.\n- Tracking the deposit amount: more useful for exact balances, but more UI. The status alone already covers most of the planning need.\n\n**Additional context**\nI have a working implementation with tests that I can open as a draft PR linked to this issue.\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6788428387",
-      "source": "github",
-      "title": "[Problem]  wrong select paid",
-      "url": "https://github.com/IamRamgarhia/Free-GST-Billing-Software/issues/267",
-      "description": "### App version\n\nv1.10.87\n\n### Computer\n\nWindows 11\n\n### What happened?\n\nI accidentally selected Paid Now while creating this cash book entry. The entry was created incorrectly, and I cannot find an option to delete it.\n\nPlease provide a way to delete this incorrect cash book entry or remove it from the cash book so I can enter the transaction correctly.\nAlso there is not Payment Receipts in books \n\nKindly check this issue and help me resolve it. Thank you.\n\n\n\n### What did you expect instead?\n\n_No response_\n\n### Screenshots\n\n<img width=\"1145\" height=\"617\" alt=\"Screenshot 2026-12-04 140822\" src=\"https://github.com/user-attachments/assets/667593ec-5230-4e7d-8238-09a26520065f\" />\n\n<img width=\"1317\" height=\"612\" alt=\"Screenshot 2026-12-04 141742\" src=\"https://github.com/user-attachments/assets/40af0e1d-d0e1-4ae0-8c46-f94d0368c3cc\" />\n\n### Only if the app does not start or install\n\n_No response_",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6815315284",
-      "source": "github",
-      "title": "feat: Premium Paid Feature",
-      "url": "https://github.com/Saurabh825/morphe-patches/issues/11",
-      "description": "### Feature description\n\nsome countries now we have to pay for offering rides , or to get rides , can you make a way to bypass it ? \n\n### Motivation\n\nBecause it makes the original idea of the app non more useful, everybody together saving money offering rides and getting rides\n\n### Acknowledgements\n\n- [x] I have checked all open and closed feature requests and this is not a duplicate\n- [x] I have chosen an appropriate title.\n- [x] All requested information has been provided properly.",
+      "title": "15 - Release Pass Issuance and Collection",
+      "url": "https://github.com/esthermichelle/auction-portal/issues/39",
+      "description": "## Goal\nAllow Sellers to issue Release Passes for paid items.\n\n## Tasks\n- Issue a pass only when `win_status = 'paid'`.\n- Generate unique `release_pass_code`.\n- Associate the pass with the session Seller.\n- Support statuses: `pending`, `approved`, `collected`, and `revoked`.\n- Allow bidders to view their passes.\n- Preserve passes for paid items even if the bidder defaults on another item.\n\n## Acceptance Criteria\n- [ ] Unpaid wins cannot receive Release Passes.\n- [ ] Paid items retain their Release Pass after partial default.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

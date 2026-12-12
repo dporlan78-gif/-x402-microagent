@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:30:51.338Z",
+  "generatedAt": "2026-12-12T08:48:40.053Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 39,
-  "eligible": 19,
+  "eligible": 20,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -61,20 +61,6 @@
       "eligible": true
     },
     {
-      "id": "github-6316305119",
-      "source": "github",
-      "title": "[Bounty] 🪙 Bounty: Improve project documentation",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4301",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/the3kingleo-cmyk/ruth/issues/7\n\n### 漏洞描述 / Description\n🪙 Bounty: Improve project documentation\n\n**Reward:** 💰 $100 USD\\n\\n**Description:** Provide a comprehensive README, usage examples, contribution guidelines, and a FAQ section.\\n\\n---\\n*Automated bounty created by Antigravity.*\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 100,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 100,
-      "profitPerHourUsd": 1200,
-      "eligible": true
-    },
-    {
       "id": "github-6930616486",
       "source": "github",
       "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
@@ -86,6 +72,20 @@
       "risk": 0.15,
       "expectedProfitUsd": 3000,
       "profitPerHourUsd": 36000,
+      "eligible": true
+    },
+    {
+      "id": "github-6316305119",
+      "source": "github",
+      "title": "[Bounty] 🪙 Bounty: Improve project documentation",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4301",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/the3kingleo-cmyk/ruth/issues/7\n\n### 漏洞描述 / Description\n🪙 Bounty: Improve project documentation\n\n**Reward:** 💰 $100 USD\\n\\n**Description:** Provide a comprehensive README, usage examples, contribution guidelines, and a FAQ section.\\n\\n---\\n*Automated bounty created by Antigravity.*\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 100,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 100,
+      "profitPerHourUsd": 1200,
       "eligible": true
     },
     {
@@ -264,19 +264,18 @@
       "eligible": true
     },
     {
-      "id": "github-6917752795",
+      "id": "github-6960244926",
       "source": "github",
-      "title": "RL: personality reward profiles and behaviour metrics",
-      "url": "https://github.com/resteqs/Slopoly/issues/47",
-      "description": "## Goal\nThree or four named reward profiles (e.g. aggressive builder, cautious saver, property collector) plus behaviour metrics that show whether a trained agent actually plays like its profile.\n\n## Concept\nShaping behaviour through the reward signal: how small reward terms change what the agent learns, and how to measure behaviour instead of only win rate.\n\n## Read first\n- Sutton & Barto (2018): section 17.4 *Designing Reward Signals* (reward hacking)\n- Ng, Harada & Russell (1999): section 3 again; which profile terms are potential-based and which are not?\n- `notes_material/meeting_notes_10_11_2026.md`: the first meeting's *Persönlichkeiten modellieren* (approach 1)\n\n## Guiding questions\nAnswer these in your PR description.\n1. For each profile, which reward term expresses it, and how large may it be before the agent stops trying to win?\n2. Which behaviour metrics show the difference (buy rate, houses built per game, average cash, bankruptcies caused)? Which can the engine events give you directly?\n3. Should a personality still get the rank reward? What happens to the profile if it does not?\n4. How do you check that a profile changes behaviour and not just luck? (seeds, number of games)\n\n## Suggested steps\n1. Define the profiles in the config as weights on reward terms.\n2. Compute behaviour metrics from the event log of evaluation games.\n3. Sanity-check one profile with a short run before handing over to the personality experiment.\n\n## Interface\nExtends **Reward**; adds behaviour metrics to evaluation.\n\n## Pair partner\nresteqs (personality experiment)\n\n## Done when\n- [ ] Known-answer tests pass (Claude writes them; you check one by hand and name it in the PR)\n- [ ] Guiding questions answered in the PR description\n- [ ] Reviewed by the pair partner\n- [ ] Behaviour metrics shown for random and the scripted bots as a baseline\n\n## Blocked by\n#44\n",
-      "rewardUsd": 0,
+      "title": "Broken Animals on Goodnight Ranch",
+      "url": "https://github.com/RyMaxim/cotw-mod-builder/issues/23",
+      "description": "The new species for Goodnight Ranch (Wild Hog, Watusi, Pere David's Deer, and Horned Oryx), both males and females, are bugged and are the smallest animals possible. Level 1 and minimum weight estimate. When killed, the harvest screen shows 0.00 kg, and you get a normal cash reward from it. From what I saw, it was just these 5; the other animals in the reserve behaved correctly. The mods in use are pasted below. Thanks for all the work you guys do!\n\nIncrease Cash Reward (3x)\nIncrease Diamond Spawns (0.025 weight bias)\nIncrease Rare Furs (1.5%)\nIncrease Render Distance (600m, 650m)\nIncrease Reserve Population (1.5x)\nIncrease XP Reward (3x XP, 3x Weapon Score)\nModify Binoculars: Apexview 7x42 Rangefinder Binoculars (1.5, 3.2, 6.1, 9.0, 12.0)\nModify Resting Cost ($1, 1x, 1x, 1s)",
+      "rewardUsd": 1,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
+      "expectedProfitUsd": 1,
+      "profitPerHourUsd": 12,
+      "eligible": true
     },
     {
       "id": "github-6520823710",
@@ -382,6 +381,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6961642752",
+      "source": "github",
+      "title": "feat(integrations): publish issues and PRs through project-scoped Paid tokens",
+      "url": "https://github.com/viamin/paid/issues/6310",
+      "description": "## Problem and agreed direction\n\nRepository workflows currently create issues/PRs as github-actions[bot] using GITHUB_TOKEN. Their self-applied activation labels do not establish trusted owner authorization in Paid, and generated PRs may have no exact-head CI. The owner selected a simpler integration: generate a per-project Paid token, store it in Actions secrets, and call Paid to publish through its existing GitHub integration. No additional GitHub App installation is required where Paid already has sufficient repository access.\n\nConsumer: viamin/agent-harness#621. Related coordinated-upgrades work: #6282; this publication capability must not require delivering that entire feature first.\n\n## Required behavior\n\n- Authorized project owners/admins can issue explicitly scoped tokens for creating issues and/or publishing PR proposals, with lifecycle management available through the normal authorized product/API/agent interfaces. Show the secret once; persist a secure digest, not a recoverable bearer secret. Support expiration, revocation, rotation and non-secret identification/audit history.\n- Bind each token to its tenant, project and approved repository on the server. Caller-supplied project/repository IDs cannot broaden access. A project repository change must not silently repoint an existing token's authority.\n- A workflow sends its proposal to Paid using that token. Paid validates the request, applies current project policy and publishes through existing GitHub App/credential and issue/PR publication capabilities. Return publication status and canonical links; never return GitHub credentials or App private keys to the workflow.\n- Token scopes authorize only the selected publication actions. They do not grant merge, arbitrary branch mutation, settings/secret access, other-project actions, or bypass phase policy, CI, review, holds, budgets or tenant isolation. Preserve origin attribution to the requesting project token without adding generic github-actions[bot] to a global trusted-user list.\n- Repeated/retried requests are idempotent within their authorized scope. Conflicting reuse of a request key must not overwrite newer work. Define safe creation/update of the producer's own PR proposal/branch; reject direct protected-branch writes, force pushes and mutation of unrelated work.\n- Validate and bound untrusted titles, bodies, refs and proposed changes. Do not execute submitted code on Paid's host. Apply rate/resource limits, redact credentials from logs/errors, and record safe token/action/result attribution. A copied token remains a bearer credential: project binding limits its reach but does not prove which workflow holds it.\n- The integration must produce normal CI on the exact published/updated PR head. Do not substitute scheduler tests on main, a label, or a successful API call for head-bound checks. Preserve GitHub's normal execution protections for untrusted PRs.\n\n## Design and acceptance\n\nFollow Full LID 1.3.0: reconcile the owning GitHub/auth/publication intent and HLD, record the API/token contract and security decisions, update EARS, then write failing-first tests before implementation. Prefer existing services and credentials over a parallel publisher or generic trust engine.\n\nProve cross-project/account/repository denial (including tampered parameters and repointed projects), scope denial, expiry/revocation, safe rotation, token secrecy, bounded/idempotent publication and exact-head provenance. Verify ordinary authorized automation can consume created work without weakening trust gates. Exercise create/update/retry through a representative workflow client and existing GitHub integration.\n\nDocument a minimal Actions example with PAID_TOKEN and configured Paid URL, credential management, and actual network reachability requirements. The devcontainer is the only operating environment; a GitHub-hosted runner cannot reach its localhost directly. Record tested revision/environment and missing live capabilities honestly.\n\n## Scope\n\nThis issue owns the Paid capability. viamin/agent-harness#621 owns adapting its producer workflows after this contract ships. OIDC can later authenticate to the same API; it is not a first-version prerequisite. Existing project installation/permissions are reused; no dedicated producer App or broad App-key distribution is required. Deployment, token provisioning and workflow enrollment remain explicit owner actions.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6821038806",
       "source": "github",
       "title": "Security debt is paid",
@@ -426,19 +440,18 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6272399927",
+      "id": "github-6962021437",
       "source": "github",
-      "title": "Newsletter module (subscribers, delivery, tracking, analytics, paid issues)",
-      "url": "https://github.com/genfeedai/genfeed.ai/issues/9722",
-      "description": "## Goal\n\nA creator, and Genfeed itself, runs a full newsletter from app.genfeed.ai: write or generate an issue, send it to subscribers in the brand's own look, see who opened and clicked, and charge for it in GEN credits. One module, one place in the app, no outside newsletter tool.\n\nDocument only. The week of 11-09 is a coding lock; nothing here starts until Vincent gives the go.\n\n## Today (verified in code at master `e39a197c`)\n\n- Authoring exists: `Newsletter` model with generation, approval, schedule (`packages/prisma/prisma/schema.prisma`), API at `collections/newsletters`, editor under `apps/web/app/(protected)/[orgSlug]/[brandSlug]/edit/newsletter`.\n- Delivery today is only to a connected third-party publication (`long-form-deliveries.service.ts`). Genfeed never emails an issue itself.\n- `renderNewsletterHtml` turns Markdown into sanitized HTML. There is **no email layout**: no brand logo, banner, colors, footer or plain-text part.\n- Resend sends our own mail one message at a time (`apps/server/notifications/src/services/resend/resend.service.ts`). No batch, no audience.\n- Delivery analytics exist for system mail: `EmailMessage` (accepted, delivered, opened, clicked, bounced, complained), first-party `EmailClick`, signed Resend webhook, suppression list (`email-performance.service.ts`). They are tied to a registered `userId`, so they cannot yet cover outside subscribers.\n- No subscriber model, no subscribe endpoint, no CSV import. The marketing footer's newsletter block links to a third-party sign-up page.\n- Brand has colors, font, watermark logo ids and an end card; `BANNER` exists as an asset category (`asset.enum.ts`). No dedicated newsletter header fields.\n\n## Recommendation\n\nYes, make it a module. The pieces share one subscriber table, one send pipeline and one analytics store, and splitting them across the article, profile and credits work would duplicate all three. The module is one app section (Issues, Subscribers, Analytics, Settings) over three API modules: subscribers, sends, analytics.\n\n## Scope and existing issues\n\n| Area | Issue |\n| --- | --- |\n| Creator profile URLs and showcase | #9662, #9661 (under #9666) |\n| Public subscribe, subscriber model, double opt-in, first send | #9665 (under #9666) |\n| Credits ledger, tips, paid subscriptions, paid issues, earnings, cash-out decision | #9715 to #9720 (under #9714) |\n| App section and module boundaries | new, linked below |\n| Subscriber management: add by email, CSV import and export | new |\n| Email template and brand identity | new |\n| Bulk delivery engine | new (carves the engine out of #9665) |\n| Tracking and analytics | new |\n| Genfeed's own newsletter: homepage, footer, archive | new |\n| Remove third-party newsletter platform references | new |\n\n## Order\n\n1. Decisions below.\n2. #9662 URLs, then subscriber model and subscribe flow (#9665 first half).\n3. Subscriber management in the app (add, CSV).\n4. Email template and brand identity.\n5. Bulk delivery engine, then tracking and analytics.\n6. Genfeed's own newsletter on the homepage, then the reference cleanup (needs a working sign-up before the old link goes).\n7. Credits: #9715, #9716, #9717, #9718, #9719. #9720 is a decision, not a build.\n\n## Decisions needed before building\n\n- Sending domain: shared Genfeed domain first, or each brand verifies its own.\n- Plan limits: subscribers and sends per month per plan (Cloud runtime gate).\n- Platform fee on paid issues (from #9714).\n- Whether the existing connected-publication delivery stays as an optional target.\n- Whether CSV import needs a per-import consent confirmation (recommended: yes).\n\n## Done when\n\nA visitor subscribes on Genfeed's homepage, confirms by email, and receives the next issue in Genfeed's look; the owner imports a CSV in the app; the issue shows opens and clicks; a paid issue is unlocked with credits. Each sub-issue has its own finish condition and evidence.",
-      "rewardUsd": 0,
+      "title": "[bounty] benchmark-ingest",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1843",
+      "description": "I would like to claim the benchmark-ingest bounty ($250).\n\n**Plan:**\n1. Extend `benchmarks/run_benchmarks.py` to drop `import xxhash` / `import lz4` / `import chacha20` / `import aho_corasick` modules into a combined source file\n2. Run five new micro-benchmarks:\n   - xxhash64 over 2 MB of data\n   - lz4 compress + decompress round-trip of 4 MB\n   - chacha20 encrypt 1 MB\n   - aho_corasick search of 1,000 patterns in 1 MB of text\n   - radix_sort_u32 on 100,000 keys\n3. Create matching Python + Node reference implementations\n4. Commit results as `benchmarks/results/stdlib_results.md`\n\n**Payment:** BTC (address: 1DiQzvdZFrPkkNDPuWzLXx9ocPVswdNChZ)\n\nI will start working on this immediately and submit a PR for review.",
+      "rewardUsd": 250,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
+      "expectedProfitUsd": 250,
+      "profitPerHourUsd": 3000,
+      "eligible": true
     },
     {
       "id": "github-6831460977",
@@ -561,20 +574,6 @@
       "title": "[bounty] prime-count-port",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/814",
       "description": "Claiming the $25 port micro-bounty: I ported an idiomatic 50-line Python program (trial-division prime counting, `examples/prime_count/prime_count.py`) to Lateralus (`examples/prime_count/prime_count.ltl`).\n\nVerification: both programs print 78,498 primes below 1,000,000. The port compiles with `lateralus c` + `gcc -O2`, and the benchmark (median of 5 runs) is Python 5.31s vs Lateralus 0.253s — 21.0x faster on wall time. Details in `examples/prime_count/README.md`.\n\nPayment: BTC/LN `pencil@coinos.io`\n\nPR: https://github.com/bad-antics/lateralus-lang/pull/815",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
-    },
-    {
-      "id": "github-6746308521",
-      "source": "github",
-      "title": "[bounty] Native Hilbert grid indexing benchmark",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1476",
-      "description": "I would like to take the $25 native-port micro-bounty for an original Python program that indexes a square raster in Hilbert order. The port will use the same orientation, visit the same coordinates, and emit the same result. I plan to check a small hand-verifiable grid and the full benchmark checksum, then time alternating runs of Python and the native executable built from `lateralus c`. This contribution is AI-assisted.\n",
       "rewardUsd": 25,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

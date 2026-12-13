@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:48:40.053Z",
+  "generatedAt": "2026-12-13T01:17:00.338Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -61,6 +61,20 @@
       "eligible": true
     },
     {
+      "id": "github-6316305119",
+      "source": "github",
+      "title": "[Bounty] 🪙 Bounty: Improve project documentation",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4301",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/the3kingleo-cmyk/ruth/issues/7\n\n### 漏洞描述 / Description\n🪙 Bounty: Improve project documentation\n\n**Reward:** 💰 $100 USD\\n\\n**Description:** Provide a comprehensive README, usage examples, contribution guidelines, and a FAQ section.\\n\\n---\\n*Automated bounty created by Antigravity.*\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 100,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 100,
+      "profitPerHourUsd": 1200,
+      "eligible": true
+    },
+    {
       "id": "github-6930616486",
       "source": "github",
       "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
@@ -75,17 +89,17 @@
       "eligible": true
     },
     {
-      "id": "github-6316305119",
+      "id": "github-6969895404",
       "source": "github",
-      "title": "[Bounty] 🪙 Bounty: Improve project documentation",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4301",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/the3kingleo-cmyk/ruth/issues/7\n\n### 漏洞描述 / Description\n🪙 Bounty: Improve project documentation\n\n**Reward:** 💰 $100 USD\\n\\n**Description:** Provide a comprehensive README, usage examples, contribution guidelines, and a FAQ section.\\n\\n---\\n*Automated bounty created by Antigravity.*\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 100,
+      "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/siccfo/sic-escrow/issues/24\n\n### 漏洞描述 / Description\nBounty W1-1 (15 USDC): Read-only SIC task board\n\n**Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee)\n\n## Goal\n\nA read-only web page that shows SIC tasks straight from Base mainnet, so anyone can see what is open, what is in progress and what has been paid, without reading raw contract calls.\n\n## Acceptance criteria\n\n- Static site (plain HTML/JS or a small build) in a new folder `examples/task-board/` that can be hosted on GitHub Pages as-is.\n- Reads from the SICEscrow contract `0x6a156bb17046cb941b79ac7691b242163f98a472` on Base mainnet through a public RPC (configurable, with a sane default and a fallback). **No wallet connect, no keys, no backend.**\n- Lists tasks (`nextTaskId` and `getTask`) with: task id, status name, amount in USDC, deadline (UTC and relative), poster, worker, and specHash. Open and completed tasks are both visible, and open tasks are visually distinct. Filter by status.\n- Handles RPC errors and rate limits gracefully (retry or clear message), and does not hammer the RPC (batching or multicall).\n- Links each task to BaseScan and shows the contract address and version.\n- A README in the folder with run and deploy instructions, and a live preview URL (GitHub Pages on your fork is fine) in your PR.\n- A small test or documented manual check against the live contract (tasks 1 to 4 exist today).\n- MIT licensed, no tracking, no third-party scripts that need an API key.\n\nSubmit as a pull request to this repository that references this issue.\n\n\n## How this bounty works: proposal first\n\nThis bounty is **not** claimed on-chain. v0.3 lets anyone who claims first lock a task regardless of quality, so we use a proposal-first flow:\n\n1. **Comment on this issue** with a short plan (what you will build, how you will test it, how long it will take) and your **Base mainnet wallet address** for payout.\n2. **Do not self-claim** the task on-chain and do not post anything on-chain yourself. No ETH or USDC is needed from you to propose.\n3. We pick one builder from the proposals (quality of plan, trac\n\n### 积分币奖励 / Coin Reward\n1156 coins\n\n### 真实赏金（USD）/ Real Reward\n$925\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 925,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 100,
-      "profitPerHourUsd": 1200,
+      "expectedProfitUsd": 925,
+      "profitPerHourUsd": 11100,
       "eligible": true
     },
     {
@@ -137,20 +151,6 @@
       "title": "[Bounty] 🪙 Bounty: Improve project documentation",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4304",
       "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/the3kingleo-cmyk/ruth/issues/3\n\n### 漏洞描述 / Description\n🪙 Bounty: Improve project documentation\n\n**Reward:** 💰 $100 USD\\n\\n**Description:** Provide a comprehensive README, usage examples, contribution guidelines, and a FAQ section.\\n\\n---\\n*Automated bounty created by Antigravity.*\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 100,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 100,
-      "profitPerHourUsd": 1200,
-      "eligible": true
-    },
-    {
-      "id": "github-6316304863",
-      "source": "github",
-      "title": "[Bounty] 🪙 Bounty: Improve project documentation",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4299",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/the3kingleo-cmyk/ruth/issues/9\n\n### 漏洞描述 / Description\n🪙 Bounty: Improve project documentation\n\n**Reward:** 💰 $100 USD\\n\\n**Description:** Provide a comprehensive README, usage examples, contribution guidelines, and a FAQ section.\\n\\n---\\n*Automated bounty created by Antigravity.*\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 100,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -292,6 +292,21 @@
       "eligible": true
     },
     {
+      "id": "github-6966923240",
+      "source": "github",
+      "title": "com.Phosphor.Horn.Paid - Horn Paid",
+      "url": "https://github.com/dima-xd/armbat/issues/304",
+      "description": "### Before submitting\n\n- [x] I looked through the existing issues and there is no open report for this app.\n\n### Application\n\nHorn\n\n### Package name\n\ncom.Phosphor.Horn.Paid\n\n### App version\n\n1.3.2.7\n\n### Armbat build\n\n0.2.1 Nightly\n\n### Device\n\nXiaomi 15 5G, Android 16\n\n### Current status\n\nNothing\n\n### Description\n\nThe Game Has Crash\n\n### Screenshots\n\n_No response_\n\n### Log file\n\n_No response_",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6896413338",
       "source": "github",
       "title": "Paid Finance issuance: checkout creates the licence grant",
@@ -381,11 +396,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6961642752",
+      "id": "github-6968231990",
       "source": "github",
-      "title": "feat(integrations): publish issues and PRs through project-scoped Paid tokens",
-      "url": "https://github.com/viamin/paid/issues/6310",
-      "description": "## Problem and agreed direction\n\nRepository workflows currently create issues/PRs as github-actions[bot] using GITHUB_TOKEN. Their self-applied activation labels do not establish trusted owner authorization in Paid, and generated PRs may have no exact-head CI. The owner selected a simpler integration: generate a per-project Paid token, store it in Actions secrets, and call Paid to publish through its existing GitHub integration. No additional GitHub App installation is required where Paid already has sufficient repository access.\n\nConsumer: viamin/agent-harness#621. Related coordinated-upgrades work: #6282; this publication capability must not require delivering that entire feature first.\n\n## Required behavior\n\n- Authorized project owners/admins can issue explicitly scoped tokens for creating issues and/or publishing PR proposals, with lifecycle management available through the normal authorized product/API/agent interfaces. Show the secret once; persist a secure digest, not a recoverable bearer secret. Support expiration, revocation, rotation and non-secret identification/audit history.\n- Bind each token to its tenant, project and approved repository on the server. Caller-supplied project/repository IDs cannot broaden access. A project repository change must not silently repoint an existing token's authority.\n- A workflow sends its proposal to Paid using that token. Paid validates the request, applies current project policy and publishes through existing GitHub App/credential and issue/PR publication capabilities. Return publication status and canonical links; never return GitHub credentials or App private keys to the workflow.\n- Token scopes authorize only the selected publication actions. They do not grant merge, arbitrary branch mutation, settings/secret access, other-project actions, or bypass phase policy, CI, review, holds, budgets or tenant isolation. Preserve origin attribution to the requesting project token without adding generic github-actions[bot] to a global trusted-user list.\n- Repeated/retried requests are idempotent within their authorized scope. Conflicting reuse of a request key must not overwrite newer work. Define safe creation/update of the producer's own PR proposal/branch; reject direct protected-branch writes, force pushes and mutation of unrelated work.\n- Validate and bound untrusted titles, bodies, refs and proposed changes. Do not execute submitted code on Paid's host. Apply rate/resource limits, redact credentials from logs/errors, and record safe token/action/result attribution. A copied token remains a bearer credential: project binding limits its reach but does not prove which workflow holds it.\n- The integration must produce normal CI on the exact published/updated PR head. Do not substitute scheduler tests on main, a label, or a successful API call for head-bound checks. Preserve GitHub's normal execution protections for untrusted PRs.\n\n## Design and acceptance\n\nFollow Full LID 1.3.0: reconcile the owning GitHub/auth/publication intent and HLD, record the API/token contract and security decisions, update EARS, then write failing-first tests before implementation. Prefer existing services and credentials over a parallel publisher or generic trust engine.\n\nProve cross-project/account/repository denial (including tampered parameters and repointed projects), scope denial, expiry/revocation, safe rotation, token secrecy, bounded/idempotent publication and exact-head provenance. Verify ordinary authorized automation can consume created work without weakening trust gates. Exercise create/update/retry through a representative workflow client and existing GitHub integration.\n\nDocument a minimal Actions example with PAID_TOKEN and configured Paid URL, credential management, and actual network reachability requirements. The devcontainer is the only operating environment; a GitHub-hosted runner cannot reach its localhost directly. Record tested revision/environment and missing live capabilities honestly.\n\n## Scope\n\nThis issue owns the Paid capability. viamin/agent-harness#621 owns adapting its producer workflows after this contract ships. OIDC can later authenticate to the same API; it is not a first-version prerequisite. Existing project installation/permissions are reused; no dedicated producer App or broad App-key distribution is required. Deployment, token provisioning and workflow enrollment remain explicit owner actions.",
+      "title": "Paid Ads MVP テスト",
+      "url": "https://github.com/kanta13jp1/my_web_app/issues/6672",
+      "description": "## WBSタスク連携用 Issue\n\nこの Issue は、開発ロードマップ & WBS のタスクと GitHub Issue を連動させるため、2026-12-13 に自動で起票されました。\n\n| 項目 | 内容 |\n|---|---|\n| WBS task id | b1f5e55d-f7ab-49da-9a75-15295abb5b82 |\n| カテゴリ | business-marketing |\n| 担当 (owner) | codex |\n| instance | vscode |\n| 状態 | pending |\n| 進捗 | 0% |\n| 開始予定 | 2027-03-18 |\n| 完了予定 | 2027-03-25 |\n| マイルストーン | paying-100 |\n| 優先度 | medium |\n\n### 次にやること\n（未設定）\n\n### 状態 / 対処\n2026-05-16 realistic WBS rebalance: estimated 2 effort point(s), planned 2027-01-26 to 2027-01-27. Active work is scheduled by lane capacity so one day only contains feasible work.\n2026-05-16 asset AI/model WBS rebalance: estimated 2 effort point(s), planned 2027-03-24 to 2027-03-24. Uses 2-instance routing and keeps one day within realistic capacity.\n\n### 説明\nGoogle Ads + Meta Ads ¥100K で CPA 測定\n\n<!-- wbs-task:b1f5e55d-f7ab-49da-9a75-15295abb5b82 -->\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -396,11 +411,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6821038806",
+      "id": "github-6961642752",
       "source": "github",
-      "title": "Security debt is paid",
-      "url": "https://github.com/tbhb-dev/tbhbdev/issues/935",
-      "description": "## Outcome\nEvery row of security debt has a fix or a written reason to keep it.\n\n## Context\nThis record groups the issues under one outcome of its Initiative. A reader finds them in one place.\n\n## Acceptance criteria\n- AC1: Maintainers merge the work behind this record on main.\n- AC2: Maintainers close each child issue with a reason.\n\n## Verification\n- V1: A search of the issue folders doesn't find an open child of this record.\n- V2: The outcome holds on main when someone checks it.\n\n## Out of scope\n\n- Leaf issues, which are below this record.\n\nGenerated-by: LLM harness=unknown;model=unknown\nAssisted-by: LLM harness=claude-code:2.1.333;model=anthropic:claude-opus-5-5;surface=cli\n",
+      "title": "feat(integrations): publish issues and PRs through project-scoped Paid tokens",
+      "url": "https://github.com/viamin/paid/issues/6310",
+      "description": "## Problem and agreed direction\n\nRepository workflows currently create issues/PRs as github-actions[bot] using GITHUB_TOKEN. Their self-applied activation labels do not establish trusted owner authorization in Paid, and generated PRs may have no exact-head CI. The owner selected a simpler integration: generate a per-project Paid token, store it in Actions secrets, and call Paid to publish through its existing GitHub integration. No additional GitHub App installation is required where Paid already has sufficient repository access.\n\nConsumer: viamin/agent-harness#621. Related coordinated-upgrades work: #6282; this publication capability must not require delivering that entire feature first.\n\n## Required behavior\n\n- Authorized project owners/admins can issue explicitly scoped tokens for creating issues and/or publishing PR proposals, with lifecycle management available through the normal authorized product/API/agent interfaces. Show the secret once; persist a secure digest, not a recoverable bearer secret. Support expiration, revocation, rotation and non-secret identification/audit history.\n- Bind each token to its tenant, project and approved repository on the server. Caller-supplied project/repository IDs cannot broaden access. A project repository change must not silently repoint an existing token's authority.\n- A workflow sends its proposal to Paid using that token. Paid validates the request, applies current project policy and publishes through existing GitHub App/credential and issue/PR publication capabilities. Return publication status and canonical links; never return GitHub credentials or App private keys to the workflow.\n- Token scopes authorize only the selected publication actions. They do not grant merge, arbitrary branch mutation, settings/secret access, other-project actions, or bypass phase policy, CI, review, holds, budgets or tenant isolation. Preserve origin attribution to the requesting project token without adding generic github-actions[bot] to a global trusted-user list.\n- Repeated/retried requests are idempotent within their authorized scope. Conflicting reuse of a request key must not overwrite newer work. Define safe creation/update of the producer's own PR proposal/branch; reject direct protected-branch writes, force pushes and mutation of unrelated work.\n- Validate and bound untrusted titles, bodies, refs and proposed changes. Do not execute submitted code on Paid's host. Apply rate/resource limits, redact credentials from logs/errors, and record safe token/action/result attribution. A copied token remains a bearer credential: project binding limits its reach but does not prove which workflow holds it.\n- The integration must produce normal CI on the exact published/updated PR head. Do not substitute scheduler tests on main, a label, or a successful API call for head-bound checks. Preserve GitHub's normal execution protections for untrusted PRs.\n\n## Design and acceptance\n\nFollow Full LID 1.3.0: reconcile the owning GitHub/auth/publication intent and HLD, record the API/token contract and security decisions, update EARS, then write failing-first tests before implementation. Prefer existing services and credentials over a parallel publisher or generic trust engine.\n\nProve cross-project/account/repository denial (including tampered parameters and repointed projects), scope denial, expiry/revocation, safe rotation, token secrecy, bounded/idempotent publication and exact-head provenance. Verify ordinary authorized automation can consume created work without weakening trust gates. Exercise create/update/retry through a representative workflow client and existing GitHub integration.\n\nDocument a minimal Actions example with PAID_TOKEN and configured Paid URL, credential management, and actual network reachability requirements. The devcontainer is the only operating environment; a GitHub-hosted runner cannot reach its localhost directly. Record tested revision/environment and missing live capabilities honestly.\n\n## Scope\n\nThis issue owns the Paid capability. viamin/agent-harness#621 owns adapting its producer workflows after this contract ships. OIDC can later authenticate to the same API; it is not a first-version prerequisite. Existing project installation/permissions are reused; no dedicated producer App or broad App-key distribution is required. Deployment, token provisioning and workflow enrollment remain explicit owner actions.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -423,21 +438,6 @@
       "expectedProfitUsd": 5,
       "profitPerHourUsd": 60,
       "eligible": true
-    },
-    {
-      "id": "github-6908022300",
-      "source": "github",
-      "title": "[Program] Review open paid contributions",
-      "url": "https://github.com/HHS/simpler-grants-protocol/issues/1504",
-      "description": "### Summary\n\nReview pull requests on funded issues that are ready for review this sprint, if any come in. Follows #1440 from Sprint 7.7. Open right now:\n\n- #1403 for #355 (screen reader fixes)\n- #1431 for #1369 (California Grants Portal plugin), now out of draft\n\n### Acceptance criteria\n\n- [ ] Each pull request on a funded issue that's marked ready for review this sprint is reviewed against that issue's acceptance criteria\n- [ ] Contributors who are waiting on us get a response within the sprint\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6962021437",
@@ -473,6 +473,20 @@
       "title": "[bounty] stdlib.amqp tutorial",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/1433",
       "description": "### Micro-bounty Claim\n\n- **Module**: `stdlib/amqp.ltl`\n- **Bounty**: Recurring — stdlib module blog post tutorial from `BOUNTIES.md` ($25)\n- **Deliverables**:\n  1. `docs/blog/stdlib-amqp-tutorial.md` (AMQP 0-9-1 framing: frame envelope, protocol header, handshake builders, Basic.Publish triple, plus the known wire-encoding pitfalls in #1051)\n  2. `examples/amqp_tutorial.ltl` (Runnable end-to-end example: build a protocol header, a Connection.StartOk / Open handshake, and a full publish triple, then re-parse it with `parse_frame`)\n  3. `tests/stdlib_amqp_tutorial.ltl` + `tests/test_amqp_tutorial.py` (Pinned test vectors verifying exact frame bytes for the header, method frames, and publish frames)\n\nOpening this issue to claim the micro-bounty slot before submitting the pull request.",
+      "rewardUsd": 25,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
+    },
+    {
+      "id": "github-6966342755",
+      "source": "github",
+      "title": "[bounty] stdlib.fmt tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1862",
+      "description": "Claiming the recurring US$25 micro-bounty: a blog tutorial for `stdlib.fmt` with a runnable example and pinned test vectors.\n\nTransparency: the work will be AI-assisted and reviewed and signed off by me (Ethan Cornwill, Axion Ventures), with signed-off commits, MIT-licensed, my own copyright as the rules require. I will follow the layout of existing stdlib tutorials (docs/blog page + example + tests) unless you prefer otherwise.\n\nNote: I am switching from my earlier claim on #1861 (stdlib.rational) after finding that module does not parse under lateralus-lang 3.2.0 — details in a separate bug report. fmt.ltl parses cleanly, so it is the better tutorial target.\n\nPlease confirm eligibility and that the fmt module is not otherwise claimed. Thank you!\n— Ethan",
       "rewardUsd": 25,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -567,20 +581,6 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6549436667",
-      "source": "github",
-      "title": "[bounty] prime-count-port",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/814",
-      "description": "Claiming the $25 port micro-bounty: I ported an idiomatic 50-line Python program (trial-division prime counting, `examples/prime_count/prime_count.py`) to Lateralus (`examples/prime_count/prime_count.ltl`).\n\nVerification: both programs print 78,498 primes below 1,000,000. The port compiles with `lateralus c` + `gcc -O2`, and the benchmark (median of 5 runs) is Python 5.31s vs Lateralus 0.253s — 21.0x faster on wall time. Details in `examples/prime_count/README.md`.\n\nPayment: BTC/LN `pencil@coinos.io`\n\nPR: https://github.com/bad-antics/lateralus-lang/pull/815",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
     }
   ]
 }

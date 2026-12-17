@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:34:19.958Z",
+  "generatedAt": "2026-12-17T15:52:32.123Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 26,
+  "eligible": 24,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -31,6 +31,62 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7074086203",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/49\n\n### 漏洞描述 / Description\n[BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gall\n\nBounty: $200\nLanguage: Python\nScore: 435.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n250 coins\n\n### 真实赏金（USD）/ Real Reward\n$200\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 200,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 200,
+      "profitPerHourUsd": 2400,
+      "eligible": true
+    },
+    {
+      "id": "github-7074086379",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 300,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 300,
+      "profitPerHourUsd": 3600,
+      "eligible": true
+    },
+    {
+      "id": "github-7074086033",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 300,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 300,
+      "profitPerHourUsd": 3600,
+      "eligible": true
+    },
+    {
+      "id": "github-7074085869",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4503",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/51\n\n### 漏洞描述 / Description\n[BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20\n\nBounty: $150\nLanguage: Python\nScore: 326.6\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4487\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n187 coins\n\n### 真实赏金（USD）/ Real Reward\n$150\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 150,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 150,
+      "profitPerHourUsd": 1800,
+      "eligible": true
     },
     {
       "id": "github-7068314914",
@@ -103,62 +159,6 @@
       "eligible": true
     },
     {
-      "id": "github-7056034309",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4444",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/22\n\n### 漏洞描述 / Description\n[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t\n\n**Prime :** $3000\n**Langage :** Python\n**Score :** 5937.5\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4436\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %.\n\n### 积分币奖励 / Coin Reward\n3750 coins\n\n### 真实赏金（USD）/ Real Reward\n$3,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 3000,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 3000,
-      "profitPerHourUsd": 36000,
-      "eligible": true
-    },
-    {
-      "id": "github-7043549326",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4435",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/6\n\n### 漏洞描述 / Description\n[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded \n\n**Prime :** $3000\n**Langage :** Python\n**Score :** 1500.0\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %.\n\n### 积分币奖励 / Coin Reward\n3750 coins\n\n### 真实赏金（USD）/ Real Reward\n$3,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 3000,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 3000,
-      "profitPerHourUsd": 36000,
-      "eligible": true
-    },
-    {
-      "id": "github-7068314631",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] ma",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4494",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/40\n\n### 漏洞描述 / Description\n[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: pars\n\nBounty: $50\nLanguage: Python\nScore: 108.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4481\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 50,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 50,
-      "profitPerHourUsd": 600,
-      "eligible": true
-    },
-    {
-      "id": "github-7064735001",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#37 — [BOUNTY $50] madin-ll/bounty-",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4472",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/5\n\n### 漏洞描述 / Description\n[BOUNTY $50] digitopia376-sketch/bounty-board#37 — [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio\n\nBounty: $50\nLanguage: Python\nScore: 103.7\nLink: https://github.com/digitopia376-sketch/bounty-board/issues/37\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 50,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 50,
-      "profitPerHourUsd": 600,
-      "eligible": true
-    },
-    {
       "id": "github-6747781271",
       "source": "github",
       "title": "feat(cash): codify cash claiming constraints and the six-month finder rule",
@@ -186,6 +186,36 @@
       "expectedProfitUsd": 2,
       "profitPerHourUsd": 24,
       "eligible": true
+    },
+    {
+      "id": "github-7081677555",
+      "source": "github",
+      "title": "Cash in rank / manual ladder season reset",
+      "url": "https://github.com/KeyStarr/SoloStone/issues/608",
+      "description": "Add an optional \"Cash in rank / Reset season\" action so players who hit Legend or plateau on ladder can claim their current rank's end-of-season chest reward and reset their rank back to Bronze 10 for a fresh climb (incrementing their local season counter).\n\nLean v1 of the broader Ladder Prestige & Season Reset concept — prestige modifiers/anomalies can build on this later.\n\nSources:\n- [Cash in rank](https://discord.com/channels/1563953693739458660/1578617090821324950)\n- [Ladder Prestige & Season Reset](https://discord.com/channels/1563953693739458660/1580863190139674676)",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7073183834",
+      "source": "github",
+      "title": "[backend] Cash pickup: add cash_pickup_ready and cash_pickup_redeemed notification types (follow-up to #976)",
+      "url": "https://github.com/ExcelDsigN-tech/DukaPay/issues/1022",
+      "description": "Follow-up from #976 via #1015. #1015 closed #976 without this part.\n\nWhen a cash pickup is credited, `backend/src/services/cashPickupService.ts` notifies the recipient with type `repayment_confirmed`, a loan type. Preferences, filters and the frontend treat it as a loan repayment.\n\n**Definition of Done**\n- [ ] A `cash_pickup_ready` notification type (and `cash_pickup_redeemed` when the claim is redeemed), added wherever the backend, SDK and frontend list notification types\n- [ ] Per-type preference overrides work for the new types\n- [ ] Tests for both notifications\n- [ ] `./scripts/ci-local.sh backend`, `frontend` and `sdk` pass\n- [ ] All required CI checks pass\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6845162179",
@@ -274,34 +304,6 @@
       "risk": 0.15,
       "expectedProfitUsd": 300,
       "profitPerHourUsd": 3600,
-      "eligible": true
-    },
-    {
-      "id": "github-6960244926",
-      "source": "github",
-      "title": "Broken Animals on Goodnight Ranch",
-      "url": "https://github.com/RyMaxim/cotw-mod-builder/issues/23",
-      "description": "The new species for Goodnight Ranch (Wild Hog, Watusi, Pere David's Deer, and Horned Oryx), both males and females, are bugged and are the smallest animals possible. Level 1 and minimum weight estimate. When killed, the harvest screen shows 0.00 kg, and you get a normal cash reward from it. From what I saw, it was just these 5; the other animals in the reserve behaved correctly. The mods in use are pasted below. Thanks for all the work you guys do!\n\nIncrease Cash Reward (3x)\nIncrease Diamond Spawns (0.025 weight bias)\nIncrease Rare Furs (1.5%)\nIncrease Render Distance (600m, 650m)\nIncrease Reserve Population (1.5x)\nIncrease XP Reward (3x XP, 3x Weapon Score)\nModify Binoculars: Apexview 7x42 Rangefinder Binoculars (1.5, 3.2, 6.1, 9.0, 12.0)\nModify Resting Cost ($1, 1x, 1x, 1s)",
-      "rewardUsd": 1,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 1,
-      "profitPerHourUsd": 12,
-      "eligible": true
-    },
-    {
-      "id": "github-6520823710",
-      "source": "github",
-      "title": "Referral reward: give a month, get a month",
-      "url": "https://github.com/discology/storybook-generator-3000/issues/5",
-      "description": "**Why:** at $20/mo and about $14 gross margin, a free month for a successful referral costs about $5.80 in AI spend (we're not paying cash, just serving chapters). That's far cheaper than a paid-ad CAC, so rewards should be generous and simple.\n\n**Proposed mechanic (confirm before building)**\n- Referrer: **1 free month** for every referred family that subscribes (cap 6 months).\n- Referred: **first month free** (or 50% off). Pick one for the test; don't run both.\n- Credit applied through Stripe (customer balance / coupon). No cash, no points.\n- Reward fires on the referred family's first paid invoice, not on signup. This prevents abuse where people sign up just to get previews.\n\n**Abuse guards:** one reward per phone number, self-referral blocked (same device/phone), cap per referrer.\n\n**Depends on:** billing, referral attribution.\n\n**Acceptance:** a test referral from family A subscribing credits family A's next invoice.",
-      "rewardUsd": 20,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 20,
-      "profitPerHourUsd": 240,
       "eligible": true
     },
     {

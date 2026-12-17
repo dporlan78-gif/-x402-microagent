@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:27:12.281Z",
+  "generatedAt": "2026-12-17T08:34:19.958Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 25,
+  "eligible": 26,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -31,6 +31,48 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7068314914",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4496",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/38\n\n### 漏洞描述 / Description\n[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32\n\nBounty: $5000\nLanguage: Python\nScore: 10885.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4482\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n6250 coins\n\n### 真实赏金（USD）/ Real Reward\n$5,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 5000,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 5000,
+      "profitPerHourUsd": 60000,
+      "eligible": true
+    },
+    {
+      "id": "github-7068314777",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4495",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/39\n\n### 漏洞描述 / Description\n[BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore Ope\n\nBounty: $2000\nLanguage: Python\nScore: 4354.1\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4480\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n2500 coins\n\n### 真实赏金（USD）/ Real Reward\n$2,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 2000,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 2000,
+      "profitPerHourUsd": 24000,
+      "eligible": true
+    },
+    {
+      "id": "github-7068314350",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4492",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/42\n\n### 漏洞描述 / Description\n[BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.\n\nBounty: $100\nLanguage: Python\nScore: 217.7\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4479\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 100,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 100,
+      "profitPerHourUsd": 1200,
+      "eligible": true
     },
     {
       "id": "github-7064733535",
@@ -89,6 +131,20 @@
       "eligible": true
     },
     {
+      "id": "github-7068314631",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] ma",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4494",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/40\n\n### 漏洞描述 / Description\n[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: pars\n\nBounty: $50\nLanguage: Python\nScore: 108.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4481\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 50,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 50,
+      "profitPerHourUsd": 600,
+      "eligible": true
+    },
+    {
       "id": "github-7064735001",
       "source": "github",
       "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#37 — [BOUNTY $50] madin-ll/bounty-",
@@ -100,62 +156,6 @@
       "risk": 0.15,
       "expectedProfitUsd": 50,
       "profitPerHourUsd": 600,
-      "eligible": true
-    },
-    {
-      "id": "github-7064732209",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (1",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4455",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/28\n\n### 漏洞描述 / Description\n[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board\n\nBounty: $925\nLanguage: Python\nScore: 1017.5\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n1156 coins\n\n### 真实赏金（USD）/ Real Reward\n$925\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 925,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 925,
-      "profitPerHourUsd": 11100,
-      "eligible": true
-    },
-    {
-      "id": "github-7064732449",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (1",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4456",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/27\n\n### 漏洞描述 / Description\n[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, acc\n\nBounty: $925\nLanguage: Python\nScore: 1017.5\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n1156 coins\n\n### 真实赏金（USD）/ Real Reward\n$925\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 925,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 925,
-      "profitPerHourUsd": 11100,
-      "eligible": true
-    },
-    {
-      "id": "github-7064732073",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (1",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4454",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/29\n\n### 漏洞描述 / Description\n[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT,\n\nBounty: $925\nLanguage: Python\nScore: 1017.5\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n1156 coins\n\n### 真实赏金（USD）/ Real Reward\n$925\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 925,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 925,
-      "profitPerHourUsd": 11100,
-      "eligible": true
-    },
-    {
-      "id": "github-7043549884",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (1",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4440",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/1\n\n### 漏洞描述 / Description\n[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board\n\n**Prime :** $925\n**Langage :** Python\n**Score :** 925.0\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %.\n\n### 积分币奖励 / Coin Reward\n1156 coins\n\n### 真实赏金（USD）/ Real Reward\n$925\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 925,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 925,
-      "profitPerHourUsd": 11100,
       "eligible": true
     },
     {
@@ -364,6 +364,20 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7068876861",
+      "source": "github",
+      "title": "add paid-event marking (track who has paid)",
+      "url": "https://github.com/grierj/fold/issues/82",
+      "description": "Some classes and events cost money — a workbook class at $25/person, a\nretreat deposit, a study series with materials. Today the leader tracks who\nhas paid on a paper list or a spreadsheet that drifts out of sync with the\nroster. Fold already knows who's attending; it should also know who's paid.\n\nThis is bookkeeping only, and the boundary is permanent: **Fold NEVER\nprocesses payments — not in this issue, not later, not ever.** No cards,\nno Stripe, no payment links. \"Paid\" means the person physically paid the\nchurch the way they already do — cash at the info desk, or the church's\nSquare terminal. A leader then marks them paid in Fold, replacing the\npaper list. The feature exists so leaders know who to pester; nothing\nmore.\n\n### Core model\n\n1. An event can have an optional cost, set by the organizer: an amount and\n   a label (\"$25/person — includes workbook\"). No cost set = no payment\n   tracking on that event at all; rosters look exactly as they do today.\n2. When a cost is set, every person on the roster — member or guest —\n   carries a payment state: **unpaid**, **paid**, or **waived**. New\n   RSVPs start unpaid.\n3. Waived covers comps and scholarships: the leader marks someone waived\n   and they drop off the unpaid list without pretending money changed\n   hands. The unpaid list has to be truthful or nobody trusts it.\n4. Marking someone paid records: who marked it, when, and the amount\n   (defaulting to the event cost). An optional note covers the rest —\n   method (\"cash — info desk\", \"Square\", \"check #1042\"), or an amount\n   that differs from the cost. Partial payments and deposits are note-level in v1: the state\n   stays unpaid until the leader marks it paid, and the note says\n   \"paid $10 of $25\" in the meantime. (See open decisions.)\n5. Payment state belongs to the roster entry, not the person. The same\n   person can be paid for the retreat and unpaid for the class; there's\n   no global \"balance\" and no cross-event ledger.\n\n### Leader flows\n\n6. Leaders/admins mark and unmark from the roster: tap a name, set\n   paid / waived / back to unpaid, optional note. Unmarking is allowed\n   (mistakes happen) and is recorded the same way — who, when.\n7. Guests are marked exactly like members. A guest who RSVP'd to a paid\n   class appears on the roster and the leader marks them paid when the\n   check arrives; no account needed on the guest's side.\n8. Coordinator view, same gap-list pattern as the potluck sheet: the nag\n   list (\"still unpaid: 4 people\") and totals — collected so far vs\n   expected (cost × non-waived attendees). This is the screen that\n   replaces the paper list.\n9. The nag list is the tool; leaders pester personally. Reminder emails\n   do not carry an automated \"payment due\" line — the list exists so a\n   leader knows who to talk to, not so the app duns people.\n\n### Privacy\n\n10. Payment state is leader/admin-only. Attendees never see anyone else's\n    state — not on the roster, not on any public or group view.\n11. A person can see their own state (on the event page if they're a\n    member, or via their manage link if they're a guest): \"you're marked\n    paid\" / \"payment due: $25\". Nobody else's. Ever.\n\n### Edge cases\n\n12. **Cost changed after people paid.** People already marked paid stay\n    paid — the recorded amount is what they actually paid, and totals\n    reflect history, not the new price. The new cost applies to unpaid\n    expectations going forward. Changing the cost never silently rewrites\n    a payment record.\n13. **Attendee removed after paying.** Removing someone from the roster\n    does not delete their payment record. They move to a \"removed\" list\n    on the coordinator view with their payment state intact, so when they\n    ask where their $25 went, there's an answer.\n14. **Event cancelled.** Payment records are kept, not deleted. A leader\n    can mark entries **refunded** as money goes back out; the coordinator\n    view shows refunded totals alongside collected. History survives\n    cancellation.\n15. **Event series.** Open question — see below. Recommendation: payment\n    state lives on the series enrollment, not per occurrence. A\n    10-week class is paid once; per-occurrence state would regenerate the\n    nag list every week for a bill that isn't weekly. Per-session payment\n    (drop-in classes that charge weekly) is a different pattern and is\n    explicitly later.\n\n### Never (not \"later\" — never)\n\n- Payment processing of any kind: cards, Stripe, payment links, \"pay\n  now\" buttons, tying into the church's giving platform. Paid means\n  cash or Square at the info desk, full stop.\n\n### Explicitly later (not v1)\n\n- Receipts, invoices, or tax/donation statements\n- Per-person variable pricing (early-bird, couple rates, tiered costs) —\n  v1 is one cost per event; the amount field on a payment covers the\n  odd exception by hand\n- Per-occurrence payment for series (drop-in / pay-weekly classes)\n- Household/family payment grouping (\"the Smiths paid $100 for 4\")\n\n---\n\n## Open decisions for Grier\n\n- Series payment (item 15): confirm the recommendation — state on the\n  series enrollment, paid once for the whole run — or is there a real\n  per-week charging case at Cloverdale/MBTS-style classes that needs\n  per-occurrence from the start?\n- Partial payments: draft keeps them note-level (state stays unpaid,\n  note says how much has come in). If classes commonly take deposits,\n  a real \"amount paid so far\" field with an automatic paid flip at full\n  might be worth doing in v1 instead. Flag which way your churches\n  actually run it.\n\nSettled Dec 16, 2026 (no longer open): no payments in Fold, ever —\n\"paid\" means cash or the Square terminal at the info desk; and reminder\nemails carry no automated payment-due line, because the nag list exists\nso leaders know who to pester personally.",
+      "rewardUsd": 25,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
+    },
+    {
       "id": "github-7061992186",
       "source": "github",
       "title": "feat: Partial Paid Leave (Annual Paid) based on salary component",
@@ -391,21 +405,6 @@
       "expectedProfitUsd": 79,
       "profitPerHourUsd": 948,
       "eligible": true
-    },
-    {
-      "id": "github-7064834916",
-      "source": "github",
-      "title": "[Maintenance] OpenCode maintenance issues detected",
-      "url": "https://github.com/dianlight/opencode-modelselect-action/issues/250",
-      "description": "# OpenCode Maintenance Report\n\n> Automatically detected by the `opencode-maintenance` workflow.\n> Run date: 2026-12-16\n\n> Score research and the coverage-fix PR are opened automatically by this run — no action needed here. The issue stays open until the PR merges.\n\n## 📋 Model Coverage Issues\n\n### Models Missing Score Data\n\nThe following OpenCode models have **no score data** from LiveBench or the static fallback. Consider adding them to `config/model-scores.yaml`.\n\n| Model | Tier |\n|-------|------|\n| freemodel/gpt-6-astra | Partner |\n| freemodel/gpt-6.1-sol | Partner |\n| gemini-3.8-flash | Go (Paid) |\n| gemini-3.8-flash-lite-tts | Go (Paid) |\n| gemini-3.8-flash-tts | Go (Paid) |\n| gemini-4-argon | Go (Paid) |\n| gemini-decision-2 | Go (Paid) |\n| gemini-transcribe-1 | Go (Paid) |\n| google/gemini-2.5-computer-use-preview-10-2025 | Partner |\n| gpt-6-astra | Go (Paid) |\n| gpt-6.1-sol | Go (Paid) |\n| gpt-6.2-astra | Go (Paid) |\n| gpt-transcribe | Go (Paid) |\n| grok-4.6 | Go (Paid) |\n| grok-voice-transcribe-2.0 | Go (Paid) |\n| grok-voice-tts-1.0 | Go (Paid) |\n| kokoro-82m | Go (Paid) |\n| openrouter/antdigital/lingdt-decision-fast-1.0:free | Partner |\n| openrouter/baidu/ernie-5.5-flash-preview:free | Partner |\n| openrouter/google/lyria-4 | Partner |\n| openrouter/inclusionai/ling-3.2-flash:free | Partner |\n| openrouter/nace-ai/drex-v1.5 | Partner |\n| openrouter/nace-ai/drex-v2.0 | Partner |\n| openrouter/nvidia/nemotron-3-embed-1b:free | Partner |\n| openrouter/nvidia/nemotron-3.5-decision-8b:free | Partner |\n| openrouter/openrouter/free | Partner |\n| openrouter/parallel/decisions-fast | Partner |\n| openrouter/particle-ai/particle-1:free | Partner |\n| openrouter/perplexity/pplx-decider-flash-v1.3:free | Partner |\n| openrouter/perplexity/pplx-decider-v1.3:free | Partner |\n| … and 17 more | |\n\n---\n*Generated by `opencode-maintenance` workflow.*\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6919733690",

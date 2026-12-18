@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:43:51.893Z",
+  "generatedAt": "2026-12-18T13:59:33.312Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 23,
+  "eligible": 22,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -174,25 +174,26 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6904987657",
-      "source": "github",
-      "title": "Bug bounty reward confirmation",
-      "url": "https://github.com/FinesseStudioLab/Trivela/issues/1702",
-      "description": "Hello, SECURITY.md lists a bug bounty program with Critical rewards of $2,500-$5,000+. Could you please confirm that this program is currently active and funded, and that validated Critical/High reports submitted privately via GitHub Security Advisory are eligible for the published cash/crypto rewards? Please also confirm the payout asset and process. No vulnerability details are included here. Thank you. — R.A.",
-      "rewardUsd": 2,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 2,
-      "profitPerHourUsd": 24,
-      "eligible": true
-    },
-    {
       "id": "github-7081677555",
       "source": "github",
       "title": "Cash in rank / manual ladder season reset",
       "url": "https://github.com/KeyStarr/SoloStone/issues/608",
       "description": "Add an optional \"Cash in rank / Reset season\" action so players who hit Legend or plateau on ladder can claim their current rank's end-of-season chest reward and reset their rank back to Bronze 10 for a fresh climb (incrementing their local season counter).\n\nLean v1 of the broader Ladder Prestige & Season Reset concept — prestige modifiers/anomalies can build on this later.\n\nSources:\n- [Cash in rank](https://discord.com/channels/1563953693739458660/1578617090821324950)\n- [Ladder Prestige & Season Reset](https://discord.com/channels/1563953693739458660/1580863190139674676)",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7048508687",
+      "source": "github",
+      "title": "Compare two cash plans",
+      "url": "https://github.com/Ac0rdP/AccordProtocol/issues/1184",
+      "description": "## Summary\n\nCompare two cash plans. Help owners anticipate funding gaps before changing live schedules.\n\n## What Needs to Be Done\n\n- Run projections on a copy of the inputs. Preserve live balances and recurring schedules.\n- Use synthetic fixtures so contributors can verify the behavior without live treasury access.\n\n## Acceptance Criteria\n\n- [ ] Align #1179 scenarios by date and asset and display balance differences.\n- [ ] Handle an asset missing from one plan.\n- [ ] Include a reproducible test or example covering the expected result and an edge case.\n\n## Suggested Files\n\n- `frontend/src/lib/forecast.ts`\n- `frontend/src/pages/RecurringPage.tsx`\n\n**Area:** Cash planning scenarios  \n**Difficulty:** medium\n\n---\n_Part of the Accord feature-expansion backlog. Follow `CONTRIBUTING.md` for branch, test, and review requirements._",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -304,21 +305,6 @@
       "expectedProfitUsd": 1,
       "profitPerHourUsd": 12,
       "eligible": true
-    },
-    {
-      "id": "github-7087268337",
-      "source": "github",
-      "title": "Issuing paid licences",
-      "url": "https://github.com/gwn/test-2/issues/12",
-      "description": "# Problem\n\nTake this up only when the owner wants to charge for Pegboard.\nThe free Early Access file can be shared by everyone. If a\npurchase covers two computers, sending that same file to a buyer\nwould let them forward it to any number of friends. How should\nsomeone activate a laptop and a desktop, then replace a broken\nlaptop without losing access?\n\n# Proposed solution\n\n1. **Recommended starting point — issue two device licences\n   locally without running a licence server.** For a one-time\n   purchase, each computer generates a key pair. The buyer sends\n   two public requests. Check the order, record the two public\n   key fingerprints against it and sign one perpetual file per\n   key offline. Return the files privately. Reissuing for the\n   same key uses no extra slot. Review a third key manually.\n   This keeps costs low and works offline. Buyers wait for\n   fulfilment and replacements. A copied file alone fails on a\n   different device, but copying the private key too can clone\n   access. The limit covers issuance. An offline perpetual file\n   cannot be revoked after a refund or replacement.\n\n2. **Host Pegboard's licence server.** Let buyers claim two\n   slots against a verified order and manage replacements.\n   Extend the existing free service with purchase records and\n   slot checks. Perpetual files allow long offline use but\n   retain the revocation problem. Short-lived signed files\n   allow refunds, transfers and subscription endings to take\n   effect at renewal. Decide how long an outage or a trip\n   offline can last before someone loses access. Self-service\n   saves support time but requires hosting, backups and upkeep.\n\n3. **Run activation on demand.** A hosted function can process\n   checkout notifications and sign requests against a managed\n   database. Enforce the slot count in one transaction so two\n   simultaneous requests cannot claim the last slot. This\n   avoids managing a dedicated machine but still needs a secure\n   signing service, reliable storage and handling of retries.\n\n4. **Use a licensing provider.** Buy activation, seat management\n   and a customer portal together. Compare fees, offline support,\n   data handling and whether buyers can keep working if the\n   provider changes terms or shuts down.\n\n5. **Issue one file per buyer.** A personal signed file with an\n   order reference is easy to deliver and move between machines.\n   It relies on trust for the device limit. Consider it only if\n   that trade-off is acceptable.\n\n## References\n\n[Issue 42](https://github.com/gwn/test-2/issues/28) covers the offer\nand checkout. [Issue 40](https://github.com/gwn/test-2/issues/90)\ndescribes the existing service. The development build\nalready demonstrates offline device requests and signing.\nPaid grants need separate trust from free and development grants.\n\n# Done when\n\n- [ ] Once charging is in scope, record the chosen approach,\n  the reasons and what would justify switching.\n\n- [ ] Walk through the first two devices, a third request, a\n  lost key, a refund and offline use. State what is enforceable\n  in each case and who handles exceptions.\n\n- [ ] Agree on the transition with issue 42 before free access\n  ends, including how existing users obtain a paid build.\n\n<!-- pegboard-issue: 1a07f1b3-7349-46a6-b02d-f3ac4623a2a0 -->",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6966923240",
@@ -444,6 +430,21 @@
       "title": "[ISSUE-42] Verified Paid Membership Subscription Workflow",
       "url": "https://github.com/AnishT16/fastora-grocery-delivery/issues/42",
       "description": "- **Module:** `apps.memberships` (Views / Services)\r\n- **User Story:** As a business owner, I want customer membership activation to require a verified payment transaction, eliminating free subscription loopholes.\r\n- **Scope & Description:** Refactor `SubscribeMembershipView`. Require payment intent creation for plan price. Activate `CustomerMembership` only upon verified payment confirmation with transaction reference.\r\n- **Dependencies:** None (Independent)\r\n- **Files Touched:**\r\n  - `backend/apps/memberships/views.py`\r\n  - `backend/apps/memberships/services.py`\r\n- **Acceptance Criteria:** Calling subscribe without payment does not activate membership; verified payment activates 30-day `CustomerMembership(status='ACTIVE')`.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-6939391700",
+      "source": "github",
+      "title": "v4: paid peering invoice delivery and paid-feed gating",
+      "url": "https://github.com/cameri/nostream/issues/1495",
+      "description": "Part of #1369. Target: **v4**.\n\nDeliver a seller's invoice over the authenticated peer connection and gate a paid feed on access. This is the bridge between the seller ledger and the peer sync worker.\n\n## v3 source\n\n- PR #1088 — deliver paid peering invoices, gate feeds on payment.\n- `src/services/peering-billing-service.ts`\n- `src/app/peering-sync-worker.ts`\n- `test/integration/features/peering/peering-sync.feature`\n\n## v4 scope\n\n- Issue the invoice as a kind-402 event over the authenticated connection.\n- Gate the paid feed on `active` access: an unpaid or lapsed peer receives the invoice or a gated response, not events.\n- Keep the free/paid distinction: exactly one positive term means paid.\n- Reuse the seller ledger from the previous slice.\n\n## Acceptance\n\n- A peer with no access gets no feed and receives the invoice.\n- A peer with active access receives the feed.\n- A peer whose access lapsed stops receiving the feed and gets a reason.\n- The v3 `peering-sync` behaviour has a Rust counterpart.\n\n## Dependencies\n\n- Needs the seller ledger.\n- Blocks the access-state slice.\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

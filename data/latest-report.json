@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:59:33.312Z",
+  "generatedAt": "2026-12-18T18:59:45.809Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -189,21 +189,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-7048508687",
-      "source": "github",
-      "title": "Compare two cash plans",
-      "url": "https://github.com/Ac0rdP/AccordProtocol/issues/1184",
-      "description": "## Summary\n\nCompare two cash plans. Help owners anticipate funding gaps before changing live schedules.\n\n## What Needs to Be Done\n\n- Run projections on a copy of the inputs. Preserve live balances and recurring schedules.\n- Use synthetic fixtures so contributors can verify the behavior without live treasury access.\n\n## Acceptance Criteria\n\n- [ ] Align #1179 scenarios by date and asset and display balance differences.\n- [ ] Handle an asset missing from one plan.\n- [ ] Include a reproducible test or example covering the expected result and an edge case.\n\n## Suggested Files\n\n- `frontend/src/lib/forecast.ts`\n- `frontend/src/pages/RecurringPage.tsx`\n\n**Area:** Cash planning scenarios  \n**Difficulty:** medium\n\n---\n_Part of the Accord feature-expansion backlog. Follow `CONTRIBUTING.md` for branch, test, and review requirements._",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-6845162179",
       "source": "github",
       "title": "Show the daily reward allowance per league",
@@ -304,6 +289,20 @@
       "risk": 0.15,
       "expectedProfitUsd": 1,
       "profitPerHourUsd": 12,
+      "eligible": true
+    },
+    {
+      "id": "github-6520823710",
+      "source": "github",
+      "title": "Referral reward: give a month, get a month",
+      "url": "https://github.com/discology/storybook-generator-3000/issues/5",
+      "description": "**Why:** at $20/mo and about $14 gross margin, a free month for a successful referral costs about $5.80 in AI spend (we're not paying cash, just serving chapters). That's far cheaper than a paid-ad CAC, so rewards should be generous and simple.\n\n**Proposed mechanic (confirm before building)**\n- Referrer: **1 free month** for every referred family that subscribes (cap 6 months).\n- Referred: **first month free** (or 50% off). Pick one for the test; don't run both.\n- Credit applied through Stripe (customer balance / coupon). No cash, no points.\n- Reward fires on the referred family's first paid invoice, not on signup. This prevents abuse where people sign up just to get previews.\n\n**Abuse guards:** one reward per phone number, self-referral blocked (same device/phone), cap per referrer.\n\n**Depends on:** billing, referral attribution.\n\n**Acceptance:** a test referral from family A subscribing credits family A's next invoice.",
+      "rewardUsd": 20,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 20,
+      "profitPerHourUsd": 240,
       "eligible": true
     },
     {
@@ -497,6 +496,21 @@
       "eligible": true
     },
     {
+      "id": "github-7104012765",
+      "source": "github",
+      "title": "[bounty] benchmark-ingest",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2357",
+      "description": "Claiming per BOUNTIES.md (claim-before-start). Claimed by femidaali537-afk, 2026-12-18. Delivery sequence: LSP #2355 first, then this. PRs open with `git commit -s` + tests. Scope: five micro-benchmarks (xxhash64/lz4/chacha20/aho_corasick/radix_sort) with Python+Node reference impls, combined-source loader, committed results file.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-7092031663",
       "source": "github",
       "title": "[bounty] port-knapsack-01-dp",
@@ -573,20 +587,6 @@
       "title": "[bounty] benchmark-ingest",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/1843",
       "description": "I would like to claim the benchmark-ingest bounty ($250).\n\n**Plan:**\n1. Extend `benchmarks/run_benchmarks.py` to drop `import xxhash` / `import lz4` / `import chacha20` / `import aho_corasick` modules into a combined source file\n2. Run five new micro-benchmarks:\n   - xxhash64 over 2 MB of data\n   - lz4 compress + decompress round-trip of 4 MB\n   - chacha20 encrypt 1 MB\n   - aho_corasick search of 1,000 patterns in 1 MB of text\n   - radix_sort_u32 on 100,000 keys\n3. Create matching Python + Node reference implementations\n4. Commit results as `benchmarks/results/stdlib_results.md`\n\n**Payment:** BTC (address: 1DiQzvdZFrPkkNDPuWzLXx9ocPVswdNChZ)\n\nI will start working on this immediately and submit a PR for review.",
-      "rewardUsd": 250,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 250,
-      "profitPerHourUsd": 3000,
-      "eligible": true
-    },
-    {
-      "id": "github-6831460977",
-      "source": "github",
-      "title": "[bounty] benchmark-ingest",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1717",
-      "description": "Claiming the $250 benchmark-ingest bounty under BOUNTIES.md rules. Planned deliverables: extend benchmarks/run_benchmarks.py with 5 micro-benchmarks (xxhash64 2MB, lz4 round-trip 4MB, chacha20 1MB, aho_corasick 1000 patterns, radix_sort_u32 100k keys) with matching Python + Node reference implementations, results committed to benchmarks/results/stdlib_results.md.",
       "rewardUsd": 250,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

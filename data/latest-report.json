@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:23:57.966Z",
+  "generatedAt": "2026-12-19T15:29:39.969Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 22,
+  "eligible": 23,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -31,6 +31,20 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7068314350",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4492",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/42\n\n### 漏洞描述 / Description\n[BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.\n\nBounty: $100\nLanguage: Python\nScore: 217.7\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4479\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 100,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 100,
+      "profitPerHourUsd": 1200,
+      "eligible": true
     },
     {
       "id": "github-7082061102",
@@ -145,40 +159,11 @@
       "eligible": true
     },
     {
-      "id": "github-7068314350",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4492",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/42\n\n### 漏洞描述 / Description\n[BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.\n\nBounty: $100\nLanguage: Python\nScore: 217.7\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4479\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 100,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 100,
-      "profitPerHourUsd": 1200,
-      "eligible": true
-    },
-    {
       "id": "github-6747781271",
       "source": "github",
       "title": "feat(cash): codify cash claiming constraints and the six-month finder rule",
       "url": "https://github.com/DavidDgxd/BIRUK-SUBLI/issues/196",
       "description": "## Context\nCash already has finder details (US-27), a 14-day reminder (US-28) and a six-month payout flow (US-34, Art. 719/720). What is missing is one enforceable, documented set of claiming constraints and the statutory finder award rule.\n\n## Tasks\n- [ ] Define and enforce owner-claim evidence for cash: amount, denomination/description, claimant identity and ID reference; staff cannot record a release without them.\n- [ ] Encode the six-month rule: `reward_date = date_received + 6 months`; on/after that date unclaimed cash may be awarded to the finder; before payout an owner claim follows the Art. 720 one-tenth rule; after payout no owner release is possible.\n- [ ] Block invalid actions in the UI and DB (early payout, double payout, release without evidence, payout on a non-cash item) with clear staff copy.\n- [ ] Add the legal/policy wording to the docs and T&C source, and keep the audit fields/receipts.\n- [ ] Cover the rules with SQL, unit and e2e tests, including boundary dates.\n\n## Acceptance\n- [ ] Cash cannot be released or paid out without the required evidence and valid status.\n- [ ] The 6-month boundary awards the finder only on/after `reward_date`, and the one-tenth rule applies to a pre-payout owner claim.\n- [ ] Reminders, item details and receipts display the rule consistently.\n- [ ] Policy text is documented and linked from the relevant screens.\n- [ ] Tests cover the boundary and forbidden transitions.\n\n**Affected:** `supabase/migrations/` (`calculate_cash_reward_date`, `release_cash_reward`, owner-claim RPCs), `ai-service/supabase/schema.sql`, `web/src/lib/cashReminders.js`, `web/src/components/CashReminders.jsx`, `web/src/lib/cashReward.js`, `web/src/components/FinderPayoutForm.jsx`, `web/src/pages/ItemDetails.jsx`, `web/src/components/CustodyRecord.jsx`, `supabase/tests/test_release_cash_reward_sql.py`, `web/e2e/release-cash-reward.e2e.js`, `web/README.md`",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-7081677555",
-      "source": "github",
-      "title": "Cash in rank / manual ladder season reset",
-      "url": "https://github.com/KeyStarr/SoloStone/issues/608",
-      "description": "Add an optional \"Cash in rank / Reset season\" action so players who hit Legend or plateau on ladder can claim their current rank's end-of-season chest reward and reset their rank back to Bronze 10 for a fresh climb (incrementing their local season counter).\n\nLean v1 of the broader Ladder Prestige & Season Reset concept — prestige modifiers/anomalies can build on this later.\n\nSources:\n- [Cash in rank](https://discord.com/channels/1563953693739458660/1578617090821324950)\n- [Ladder Prestige & Season Reset](https://discord.com/channels/1563953693739458660/1580863190139674676)",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -303,6 +288,20 @@
       "risk": 0.15,
       "expectedProfitUsd": 20,
       "profitPerHourUsd": 240,
+      "eligible": true
+    },
+    {
+      "id": "github-7121210510",
+      "source": "github",
+      "title": "Award chart page changed: global/award-charts/cathay-asia-miles (https://suitesmile.com/blog/2026/05/02/cathay-pacific-asia-miles-award-charts/)",
+      "url": "https://github.com/momentmaker/open-points/issues/508",
+      "description": "2026-12-19: The DBS card's cash welcome offer changed from S$430 to S$500 cash (with the Grab alternative from S$460 to S$530), and the OCBC alternative reward changed from a Dyson Airstrait to an S$450 Amazon option, all of which are welcome-offer terms.\nThis page is a blog source (secondary), watched because the program has no official chart page we can read. Check the program's own site before changing the chart.\n\n```diff\n- Table of Contents\n- S$300 cash + S$100 Grab OCBC | or Dyson Airstrait\n- S$430 cash DBS | or S$460 Grab\n- Advertising Disclosure\n- About Us | Contact | Privacy Policy\n+ Table of contents\n+ S$300 cash + S$100 Grab OCBC | or S$450 Amazon\n+ S$500 cash DBS | or S$530 Grab\n+ Advertising disclosure\n+ About us | Contact | Privacy policy\n```",
+      "rewardUsd": 430,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 430,
+      "profitPerHourUsd": 5160,
       "eligible": true
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:18:03.362Z",
+  "generatedAt": "2026-12-20T20:09:06.007Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 19,
+  "eligible": 18,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -33,20 +33,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-7082061575",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/55\n\n### 漏洞描述 / Description\n[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New \n\nBounty: $5000\nLanguage: Python\nScore: 10885.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n6250 coins\n\n### 真实赏金（USD）/ Real Reward\n$5,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 5000,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 5000,
-      "profitPerHourUsd": 60000,
-      "eligible": true
-    },
-    {
       "id": "github-7082061102",
       "source": "github",
       "title": "[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] ",
@@ -61,17 +47,17 @@
       "eligible": true
     },
     {
-      "id": "github-7074086203",
+      "id": "github-7082061575",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/49\n\n### 漏洞描述 / Description\n[BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gall\n\nBounty: $200\nLanguage: Python\nScore: 435.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n250 coins\n\n### 真实赏金（USD）/ Real Reward\n$200\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 200,
+      "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/55\n\n### 漏洞描述 / Description\n[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New \n\nBounty: $5000\nLanguage: Python\nScore: 10885.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n6250 coins\n\n### 真实赏金（USD）/ Real Reward\n$5,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 5000,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 200,
-      "profitPerHourUsd": 2400,
+      "expectedProfitUsd": 5000,
+      "profitPerHourUsd": 60000,
       "eligible": true
     },
     {
@@ -100,6 +86,20 @@
       "risk": 0.15,
       "expectedProfitUsd": 300,
       "profitPerHourUsd": 3600,
+      "eligible": true
+    },
+    {
+      "id": "github-7074086203",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/49\n\n### 漏洞描述 / Description\n[BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gall\n\nBounty: $200\nLanguage: Python\nScore: 435.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n250 coins\n\n### 真实赏金（USD）/ Real Reward\n$200\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 200,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 200,
+      "profitPerHourUsd": 2400,
       "eligible": true
     },
     {
@@ -294,18 +294,19 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6885727008",
+      "id": "github-7124117720",
       "source": "github",
-      "title": "Zero-cost reward pipeline: verified opportunities and eligibility tracker",
-      "url": "https://github.com/bobhay75/Watch-Dawg-AI/issues/44",
-      "description": "Goal: fund Watch-Dawg through legitimate, zero-entry-fee opportunities without paying for hosting or testing out of scope. No revenue or eligibility is presumed.\n\n## First verified lead — Bugcrowd's own ongoing public bounty\nOfficial terms: https://bugcrowd.com/engagements/bugcrowd (checked 2026-12-08). Main in-scope bounty chart: P4 $300, P3 $301–$900, P2 $901–$2,500, P1 $2,501–$10,000. A separate identity beta has different rewards. Only targets explicitly listed in the live brief are authorized; www.bugcrowd.com is explicitly out of scope. No testing performed, no finding submitted, no cash earned. Automated scanner results alone are not eligible without manual validation. Re-read live rules, account eligibility, safe harbor, exclusions and availability before any activity.\n\n## Other categories to evaluate\n- Other paid public bug bounty programs: verified official terms, scope, restrictions, payout and authorization first.\n- Federal innovation prizes: Challenge.gov was sunset March 30, 2026; locate active competitions through USA.gov innovation directory, then verify each agency's current contest rules and deadline: https://www.usa.gov/challenges\n- Private company innovation prizes and open source grants: only with official application/eligibility and no upfront fee.\n- Government whistleblower rewards or recovery rewards: pursue only if independently documented facts and qualifying legal rules; don't manufacture claims, bypass privacy or assume a guaranteed payout.\n- In parallel, offer clearly scoped, authorized Watch-Dawg pilot services, which may offer more predictable cash flow than contest prizes.\n\n## For each candidate record\nSponsor; official terms URL; program open/closed and date checked; payout and currency; who can participate; restrictions; precise authorized scope; time and cost to qualify; required proof; deadline; duplicate/first-reporter rules; estimated payout probability (unverified, never promised); approval before external testing or submission; outcome/payment evidence. No credentials, personal data, private investigative evidence or disclosure-restricted findings in public issues.\n\n## Priority\n1. Existing tested work that meets a published prize requirement with no incremental spend.\n2. Low-effort public competitions and authorized bounties.\n3. Longer-horizon whistleblower/recovery programs where evidence already exists.\n\nThis issue is an opportunity queue, **not** an automated monitoring service or proof of bounty earnings.",
-      "rewardUsd": 300,
+      "title": "Crypto Harvest Hub: automate verified daily free opportunities without fabricated wallet credits",
+      "url": "https://github.com/josephruhangariyo96-bot/rwanda-ai-sales-agency/issues/448",
+      "description": "## Goal\nKeep the existing free opportunity section inside Crypto Harvest Hub and refresh it reliably every day, while distinguishing educational/testnet/faucet tasks from real withdrawable mining rewards.\n\n## Required behavior\n- Retain all currently approved free opportunities; do not delete or hide them merely because they are testnet/faucet opportunities.\n- Add a scheduled daily refresh using a real server-side scheduler compatible with the free deployment tier, with a visible last-checked time, source status, and failure state.\n- Validate source URLs, provider identity, task availability, region restrictions, expiry, reward asset, network, and whether the reward is actually withdrawable.\n- Deduplicate by canonical source/task identity; preserve admin-reviewed entries and audit every automatic update.\n- Label each item accurately: testnet/no cash value, faucet/points, promotional reward, or verified withdrawable asset. Never label testnet tokens as money or mining income.\n- A member may submit proof/claim status, but the system must not create an account credit from a task completion screenshot, estimate, referral click, or unverified claim.\n- Only a provider-confirmed, actually withdrawable reward with verifiable transaction/payout evidence may enter the appropriate settlement flow. It must not be transferred to the owner's personal wallet automatically unless the owner is the verified beneficiary and the transaction is confirmed.\n- Keep member rewards and admin-owned mining payouts in separate ledgers/accounts; never sweep member funds to the owner.\n- Admin controls: approve/reject source, pause source, edit expiry, view evidence, and inspect scheduled run logs.\n- Add tests for stale/expired opportunities, invalid URLs, duplicate sources, provider outage, testnet rewards, region exclusions, false proofs, duplicate payout references, and verified real payouts.\n\n## Safety and money rules\n- Do not promise that free opportunities generate cash or that they can be converted to USDT/RWF.\n- Deposits remain free.\n- Do not charge the CHH 5% referral + 15% platform split on opportunity listings or testnet rewards; that split applies only to eligible verified net mining-profit withdrawals.\n- Do not apply a production migration, transfer funds, or credit any wallet while implementing this issue.",
+      "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 300,
-      "profitPerHourUsd": 3600,
-      "eligible": true
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-6966923240",

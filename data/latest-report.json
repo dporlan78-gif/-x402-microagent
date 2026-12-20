@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:20:29.509Z",
+  "generatedAt": "2026-12-20T15:18:03.362Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 21,
+  "eligible": 19,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -61,17 +61,17 @@
       "eligible": true
     },
     {
-      "id": "github-7074086033",
+      "id": "github-7074086203",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 300,
+      "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/49\n\n### 漏洞描述 / Description\n[BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gall\n\nBounty: $200\nLanguage: Python\nScore: 435.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n250 coins\n\n### 真实赏金（USD）/ Real Reward\n$200\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 200,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 300,
-      "profitPerHourUsd": 3600,
+      "expectedProfitUsd": 200,
+      "profitPerHourUsd": 2400,
       "eligible": true
     },
     {
@@ -89,17 +89,17 @@
       "eligible": true
     },
     {
-      "id": "github-7074086203",
+      "id": "github-7074086033",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/49\n\n### 漏洞描述 / Description\n[BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gall\n\nBounty: $200\nLanguage: Python\nScore: 435.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n250 coins\n\n### 真实赏金（USD）/ Real Reward\n$200\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 200,
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 200,
-      "profitPerHourUsd": 2400,
+      "expectedProfitUsd": 300,
+      "profitPerHourUsd": 3600,
       "eligible": true
     },
     {
@@ -249,6 +249,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7136341602",
+      "source": "github",
+      "title": "Mining rewards: unified verified-reward collection, conversion and payout pipeline",
+      "url": "https://github.com/josephruhangariyo96-bot/rwanda-ai-sales-agency/issues/498",
+      "description": "## Goal\nProvide one unified area inside Crypto Harvest Hub / Unified Mining Center that aggregates every supported free-mining opportunity and member/admin mining reward source without losing existing sources or confusing testnet tokens with money.\n\n## Required workflow\n1. Maintain a deduplicated catalog of supported sources, chains, assets, claim windows, eligibility, country restrictions, withdrawal minimums, fees, and official source links.\n2. Poll source availability daily and refresh source metadata; reachability alone must never mark an opportunity as claimable or profitable.\n3. Where a provider has an official supported API and the account owner has explicitly connected it, collect only rewards actually credited to the correct member/admin account. Do not automate browser scraping, bypass captchas, or violate provider terms.\n4. Keep testnet, faucet, points, airdrop speculation, pending rewards, and non-transferable assets in separate non-cash categories. Never assign a fiat value or wallet credit until the asset is transferable and an actual transaction is confirmed.\n5. Reconcile on-chain balances and transaction confirmations; store immutable source, owner, asset, amount, network, transaction hash, timestamps, fees, and evidence.\n6. Show each member's rewards only in that member's ledger; owner/admin personal mining rewards stay in the separate owner ledger. Never sweep member rewards to the owner.\n7. For assets with a real exchange market and permitted withdrawal, show a conversion quote including fees, slippage, network, minimum, and expiry. Auto-convert only after an explicit opt-in policy and configured authorized exchange/wallet integration; use idempotency, limits, allowlists, and a manual hold on mismatches.\n8. Transfer only confirmed proceeds to the correct owner wallet, with transaction hash and reconciliation. No hardcoded wallet address, fake valuation, or claim of profit from source checks.\n9. Add admin pause/kill switch, audit trail, alerts, daily summary, and tests for duplicate claims, stale quotes, partial failures, chain reorgs, unsupported assets, wrong-account routing, and member/owner isolation.\n\n## Current evidence / known gap\nThe existing daily source monitor records HTTP reachability for seven source URLs. It does not claim rewards, prove eligibility, convert tokens, or transfer funds. Current production counts previously showed no owner payout evidence and no mining profit settlements. Preserve all existing free-opportunity sources while improving verification.\n\n## Release gates\n- provider-by-provider official API and terms review;\n- no testnet/faucet balance treated as cash;\n- verified on-chain/account credit;\n- exchange/wallet integrations configured by owner with explicit authorization;\n- complete test coverage and a controlled low-value E2E before any automatic conversion or transfer;\n- no production wallet or payout changes until separately approved.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6672756549",
       "source": "github",
       "title": "🎁 Plan the participant reward wallet",
@@ -290,20 +305,6 @@
       "risk": 0.15,
       "expectedProfitUsd": 300,
       "profitPerHourUsd": 3600,
-      "eligible": true
-    },
-    {
-      "id": "github-6520823710",
-      "source": "github",
-      "title": "Referral reward: give a month, get a month",
-      "url": "https://github.com/discology/storybook-generator-3000/issues/5",
-      "description": "**Why:** at $20/mo and about $14 gross margin, a free month for a successful referral costs about $5.80 in AI spend (we're not paying cash, just serving chapters). That's far cheaper than a paid-ad CAC, so rewards should be generous and simple.\n\n**Proposed mechanic (confirm before building)**\n- Referrer: **1 free month** for every referred family that subscribes (cap 6 months).\n- Referred: **first month free** (or 50% off). Pick one for the test; don't run both.\n- Credit applied through Stripe (customer balance / coupon). No cash, no points.\n- Reward fires on the referred family's first paid invoice, not on signup. This prevents abuse where people sign up just to get previews.\n\n**Abuse guards:** one reward per phone number, self-referral blocked (same device/phone), cap per referrer.\n\n**Depends on:** billing, referral attribution.\n\n**Acceptance:** a test referral from family A subscribing credits family A's next invoice.",
-      "rewardUsd": 20,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 20,
-      "profitPerHourUsd": 240,
       "eligible": true
     },
     {
@@ -469,6 +470,21 @@
       "eligible": true
     },
     {
+      "id": "github-7134132995",
+      "source": "github",
+      "title": "[bounty] benchmark-ingest",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2552",
+      "description": "Claiming the 50 benchmark-ingest bounty from BOUNTIES.md. I will extend benchmarks/run_benchmarks.py to drop import modules into a combined source file and run five new micro-benchmarks (xxhash64, lz4, chacha20, aho_corasick, radix_sort_u32), with results committed as benchmarks/results/stdlib_results.md.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-7064922647",
       "source": "github",
       "title": "[bounty] stdlib.mime tutorial",
@@ -574,20 +590,6 @@
       "title": "[bounty] stdlib.sys tutorial",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/2099",
       "description": "Claiming the **$25 micro-bounty** for a `stdlib.sys` tutorial per `BOUNTIES.md` (recurring: blog-post tutorial, runnable example + pinned test vector).\n\n**Angle:** System-info module tour: deterministic fields pinned (path separators, exit codes).\n\nDeliverables: tutorial + runnable `.ltl` example + pinned `test_*` vectors (inline-mirror pattern per the known runner gap #260), signed-off commit, PR linked here. Logging in `BOUNTIES-LOG.md`.\n\nPayout: GitHub Sponsors / Ko-Fi / BTC-LN (details at payment).",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
-    },
-    {
-      "id": "github-7065163053",
-      "source": "github",
-      "title": "[bounty] stdlib.promise tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2098",
-      "description": "Claiming the **$25 micro-bounty** for a `stdlib.promise` tutorial per `BOUNTIES.md` (recurring: blog-post tutorial, runnable example + pinned test vector).\n\n**Angle:** Promise/thenable tutorial: chained resolution order pinned to exact output sequences.\n\nDeliverables: tutorial + runnable `.ltl` example + pinned `test_*` vectors (inline-mirror pattern per the known runner gap #260), signed-off commit, PR linked here. Logging in `BOUNTIES-LOG.md`.\n\nPayout: GitHub Sponsors / Ko-Fi / BTC-LN (details at payment).",
       "rewardUsd": 25,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

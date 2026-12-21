@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:40:17.765Z",
+  "generatedAt": "2026-12-21T05:52:01.847Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -61,11 +61,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086033",
+      "id": "github-7074086379",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -75,11 +75,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086379",
+      "id": "github-7074086033",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

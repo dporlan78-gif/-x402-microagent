@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:43:25.580Z",
+  "generatedAt": "2026-12-21T23:05:30.553Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 18,
+  "eligible": 19,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -61,11 +61,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086033",
+      "id": "github-7074086379",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -75,11 +75,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086379",
+      "id": "github-7074086033",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -174,6 +174,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7161291189",
+      "source": "github",
+      "title": "[dup] Reward / Cash SPL proofs re-prove lean-svm SPL lemmas",
+      "url": "https://github.com/aeyakovenko/percolator-lean/issues/308",
+      "description": "- **Repo / labels:** aeyakovenko/percolator-lean · dup\n- **Copies (script cluster id, pass, copies with file:line and non-blank LOC; `identical` = stripped lines equal to the largest copy):**\n  - `F5` (fuzzy, 168 dup lines): `tokenTransferChecked_default_spl` Reward/Proofs/RewardBidCore.lean:170-428 (259 L, largest); `tokenTransferCheckedSigned_default_spl` Reward/Proofs/RewardCpiHelpers.lean:241-458 (218 L, 168 identical)\n  - `F21` (fuzzy, 85 dup lines): `defaultCpi_spl_auth` Core/Proofs/Cash.lean:62-147 (86 L, largest); `defaultCpi_spl_auth` Reward/Proofs/RewardBidCore.lean:81-166 (86 L, 85 identical)\n  - `A13` (alpha, 25 dup lines): `mulDiv64_memStackOr` Reward/Proofs/RewardHelpers.lean:115-139 (25 L, largest); `mulDiv64Ceil_memStackOr` Reward/Proofs/RewardHelpers.lean:141-165 (25 L, 22 identical)\n  - `F120` (fuzzy, 20 dup lines): `fwd_getSlot_plain` Reward/Proofs/RewardBidNV.lean:179-207 (29 L, largest); `fwd_getSlot_ok` Reward/Proofs/RewardHelpers.lean:451-478 (28 L, 20 identical)\n  - `F121` (fuzzy, 20 dup lines): `claim160_setup` Reward/Proofs/RewardClaimNV.lean:117-138 (22 L, largest); `claim160_setup_nosig` Reward/Proofs/RewardClaimNV.lean:140-161 (22 L, 20 identical)\n  - `F32` (fuzzy, 63 dup lines): `tokenTransferCheckedSigned_stackAbove_and_sp` Core/Proofs/LiquidateDslNVMode1FeeAux.lean:12-221 (210 L, largest); `tokenTransferCheckedSigned_general_frame` SVM:LeanSVM/Verify/SplTokenSpecs.lean:1697-1875 (179 L, 63 identical)\n  - `F39` (fuzzy, 52 dup lines): `transferInputs_canonical_after` Core/Proofs/Cash.lean:677-745 (69 L, largest); `transferInputs_after` SVM:LeanSVM/Verify/SplExitAuto.lean:68-134 (67 L, 52 identical)\n  - `F61` (fuzzy, 37 dup lines): `pv_donation_attack_unprofitable` PercolatorVault.lean:215-299 (82 L, largest); `dead_shares_inflation_bound` SVM:LeanSVM/Verify/SharePoolMath.lean:676-742 (67 L, 37 identical)\n  - (clusters A59: every copy already counted in an earlier cluster; each decl is counted once)\n  - `roMetas_none_writable'` / `roMetas_none_signer'` Verify/PromiseCoreWaveHandlersTradeMatcher.lean:508-520 copy `roMetas_none_writable` svm:LeanSVM/Verify/DslTrailAndMatcher.lean:557-561 (alpha A59); `Impl.trade6Roles` Core/Impl/TradeDsl.lean:167-170 = svm DslTrailAndMatcherTest.lean:28-31 (shortname S126)\n- **Single home:** lean-svm SplTokenSpecs / SplExitAuto / DslSplForward* (the SPL facts) and SharePoolMath (dead-shares bound)\n- **Change:** `defaultCpi_spl_auth` (Core/Proofs/Cash.lean:62-147 and Reward/Proofs/RewardBidCore.lean:81-166, 85 of 86 lines identical) moves to one place (Core/Proofs or lean-svm); `tokenTransferChecked*_default_spl` (Reward) and `tokenTransferCheckedSigned_stackAbove_and_sp` (Core/Proofs/LiquidateDslNVMode1FeeAux.lean:12-221) are replaced by the lean-svm `…_general_frame` / #22 forward lemmas; `pv_donation_attack_unprofitable` PercolatorVault.lean:215-299 by `SharePoolMath.dead_shares_inflation_bound`\n- **Depends on:** P-SPLFWD adoption (#22 / #34)\n\n---\nFrom the DSL sweep of percolator-lean a3360a7 (lean-svm pin 8e28b46): percolator-cli 77dcea8 `proof-ledger/dsl-sweep/` (draft DUP-34; method + data in `tools/` / `data/`).",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-7125146605",
       "source": "github",
       "title": "[P1][Bug] Avoid flights that consume the entire cash reward in timed Auto",
@@ -219,6 +234,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7161271675",
+      "source": "github",
+      "title": "[dup] Core vault-bucket proofs: insurance / buffer / reward / collateral arms proved one by one",
+      "url": "https://github.com/aeyakovenko/percolator-lean/issues/295",
+      "description": "- **Repo / labels:** aeyakovenko/percolator-lean · dup\n- **Copies (script cluster id, pass, copies with file:line and non-blank LOC; `identical` = stripped lines equal to the largest copy):**\n  - `A1` (alpha, 68 dup lines): `marketTransfers_insurance` Verify/AbstractVaultSpecsCollateral.lean:1049-1116 (68 L, largest); `marketTransfers_buffer` Verify/AbstractVaultSpecsCollateral.lean:1118-1185 (68 L, 45 identical)\n  - `F31` (fuzzy, 66 dup lines): `withdraw_read_ok` Verify/AbstractCompanionSuite.lean:949-1053 (105 L, largest); `payout_read_ok` Verify/AbstractCompanionSuite.lean:1076-1179 (104 L, 66 identical)\n  - `A4` (alpha, 42 dup lines): `withdrawInsuranceBooksAndAuth_proved` Core/Proofs/BufferAndInsSafety.lean:259-300 (42 L, largest); `withdrawBufferBooksAndAuth_proved` Core/Proofs/BufferAndInsSafety.lean:374-415 (42 L, 32 identical)\n  - `A6` (alpha, 38 dup lines): `mk_wIns_nv` Core/Proofs/BufferAndIns.lean:764-801 (38 L, largest); `mk_wBuf_nv` Core/Proofs/BufferAndIns.lean:880-917 (38 L, 21 identical)\n  - `A8` (alpha, 36 dup lines): `withdrawInsuranceRejectsUnauthorizedNV_proved` Core/Proofs/BufferAndIns.lean:809-820 (12 L, largest); `depositBufferRejectsUnsignedNV_proved` Core/Proofs/BufferAndIns.lean:867-878 (12 L, 4 identical); `withdrawBufferRejectsUnauthorizedNV_proved` Core/Proofs/BufferAndIns.lean:925-936 (12 L, 4 identical); `claimRewardRejectsUnauthorizedNV_proved` Core/Proofs/BufferAndIns.lean:989-1000 (12 L, 4 identical)\n  - `A11` (alpha, 27 dup lines): `dexSolvent_sub_insurance` Core/Proofs/BufferAndInsSafety.lean:123-131 (9 L, largest); `dexSolvent_sub_buffer` Core/Proofs/BufferAndInsSafety.lean:142-150 (9 L, 4 identical); `dexSolvent_sub_rewards` Core/Proofs/BufferAndInsSafety.lean:152-160 (9 L, 4 identical); `dexSolvent_sub_capital` Core/Proofs/Withdraw.lean:145-153 (9 L, 3 identical)\n  - `A31` (alpha, 16 dup lines): `dexSolvent_add_buffer` Core/Proofs/BufferAndInsSafety.lean:133-140 (8 L, largest); `dexSolvent_add_capital` Core/Proofs/Cash.lean:367-374 (8 L, 3 identical); `dexSolvent_add_insurance` Core/Proofs/Cash.lean:376-383 (8 L, 3 identical)\n  - `A24` (alpha, 20 dup lines): `op9_pre_facts` Core/Proofs/BufferAndInsSafety.lean:164-183 (20 L, largest); `op25_pre_facts` Core/Proofs/BufferAndInsSafety.lean:185-204 (20 L, 13 identical)\n  - `A18` (alpha, 21 dup lines): `dispatch_initDex_eq` Core/Proofs/AdminAndOracle.lean:548-554 (7 L, largest); `dispatch_createMarket_eq` Core/Proofs/AdminAndOracle.lean:1388-1394 (7 L, 4 identical); `dispatch_op9_eq` Core/Proofs/BufferAndInsSafety.lean:47-53 (7 L, 3 identical); `dispatch_op25_eq` Core/Proofs/BufferAndInsSafety.lean:63-69 (7 L, 3 identical)\n  - `E56` (exact, 6 dup lines): `vaultLive_to_transferFunds` Core/Proofs/BufferAndInsSafety.lean:109-111 (3 L, largest); `cash_vaultLive_to_transferFunds` Core/Proofs/Cash.lean:58-60 (3 L, 2 identical); `vaultLive_to_transferFunds` Core/Proofs/Withdraw.lean:57-59 (3 L, 3 identical)\n  - `F23` (fuzzy, 79 dup lines): `draw_dispatch_ok` Core/Proofs/BufferAndIns.lean:186-344 (159 L, largest); `op21_dispatch_ok_of` Core/Proofs/BufferAndIns.lean:608-737 (130 L, 79 identical)\n  - `F20` (fuzzy, 86 dup lines): `dep_forward_run` Core/Proofs/Cash.lean:759-908 (150 L, 86 identical); `depCore_dispatch_ok_gen` Insurance/Proofs/InsuranceCpiNVCore.lean:108-318 (211 L, largest)\n  - `F24` (fuzzy, 38 dup lines): `depositBufferBooksAndSolvency_proved` Core/Proofs/BufferAndInsSafety.lean:318-358 (41 L, 18 identical); `claimRewardBooksAndAuth_proved` Core/Proofs/BufferAndInsSafety.lean:433-496 (64 L, largest); `depositCollateralBooksAndOwner_proved` Core/Proofs/Cash.lean:436-487 (52 L, 9 identical); `depositInsuranceBooksAndSolvency_proved` Core/Proofs/Cash.lean:511-560 (50 L, 11 identical) → the 6 `*BooksAnd{Auth,Solvency,Owner}_proved` share the read / transfer skeleton: one bucket-parametric lemma\n  - `F116` (fuzzy, 20 dup lines): `depositCollateralBooksAndOwnerNV_proved` Core/Proofs/Cash.lean:1036-1082 (47 L, largest); `depositInsuranceBooksAndSolvencyNV_proved` Core/Proofs/Cash.lean:1100-1146 (47 L, 20 identical) → `depositCollateralBooksAndOwnerNV_proved` / `depositInsuranceBooksAndSolvencyNV_proved`: one NV over the deposit bucket\n  - `F117` (fuzzy, 20 dup lines): `depositHandler_bounded` Verify/AbstractVaultSpecsCollateral.lean:92-160 (69 L, largest); `payoutHandler_bounded` Verify/AbstractVaultSpecsCollateral.lean:463-504 (42 L, 20 identical) → `depositHandler_bounded` / `payoutHandler_bounded`: one bounded lemma over the shared vault read prefix (REVIEW-9164c2e §7)\n  - (clusters F22, F58, F93, F110: every copy already counted in an earlier cluster; each decl is counted once)\n  - `Checks.payout_read_ok` Verify/PromiseCoreDebitFwd.lean:182-283 (102) re-peels the same read as `payout_read_ok` Verify/AbstractCompanionSuite.lean:1076-1179\n  - dead after the 9164c2e port (grep -rnw at a3360a7): `vaultKeys` / `signedTail` Verify/AbstractCompanionSuite.lean:900-909 have 1 reference each (the definition); `custody_ok` Verify/PromiseCoreDebitFwd.lean:99-115 has 3, all inside that file\n  - `withdrawInsuranceRejectsUnauthorized_proved` / `withdrawBufferRejectsUnauthorized_proved` Core/Proofs/BufferAndInsSafety.lean:302-316 / 417-431 (alpha A36); `depositCollateral…` / `depositInsuranceRejectsUnsignedNV_proved` Core/Proofs/Cash.lean:1084-1098 / 1148-1162 (alpha A37)\n- **Single home:** one bucket-parametric lemma per shape over `payoutHandler (authOff bucketOff dexBucketOff)` / `depositHandler` (the Impl is already parametric: Core/Impl/VaultPayoutsDsl.lean:44, Core/Impl/Cash.lean:67)\n- **Change:** state `marketTransfers`, `*_read_ok`, `*BooksAndAuth_proved`, `*RejectsUnauthorized*`, `dexSolvent_{add,sub}` once over the bucket offset; derive the read peels from `payoutHandler_eval_ok_iff` + `_bounded` (run = eval)\n- **Delete:** the per-bucket copies (2 of 3 `marketTransfers_*`, both PCDF / ACS read peels, 3 of 4 NV / dexSolvent twins)\n- **Supersedes #264 row / review item:** REVIEW-9164c2e §7 (marketTransfers ~−110; read peels ~−150; dead 43)\n\n---\nFrom the DSL sweep of percolator-lean a3360a7 (lean-svm pin 8e28b46): percolator-cli 77dcea8 `proof-ledger/dsl-sweep/` (draft DUP-21; method + data in `tools/` / `data/`).",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-7131780658",
       "source": "github",
       "title": "StockTradingEnv counts unfilled buys as trades when cash cannot cover one share",
@@ -232,6 +262,20 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7029534524",
+      "source": "github",
+      "title": "[P05] Reward-quoting shadow book",
+      "url": "https://github.com/WalterGropius/midas/issues/13",
+      "description": "## Why\nThe reward scanner shows large income estimates (for example about $116 a day on $480), but a replay of naive quoting measured rewards of +$53.7/day against trading losses of −$57.6/day. Whether a smarter quote nets positive is the most valuable open question in the project, and it can be answered without risking anything: quote hypothetically against the real tape.\n\n## Scope\nBuild `apps/engine/src/intel/shadowbook.ts`, a scheduled task that for the top reward markets:\n- places hypothetical two-sided quotes from `planRewardQuotes` (`packages/core/src/rewards.ts`) into `shadow_quote`, with queue position from `initialQueueAhead`;\n- fills them from real trade prints (`hub.drainPrints`, `fillRestingBuy` in `packages/core/src/makerfill.ts`), never from a quote touch;\n- scores each minute's reward share with `estimateReward` against the real book, and each fill's markout at 1, 5 and 30 minutes;\n- carries inventory with a cap, marks it at the bid, and writes daily totals to `shadow_quote_day`.\n\nCompare at least three policies side by side (naive at the band edge; skewed by inventory; pulled on news or on a fast tape) under distinct policy ids. Any new maths goes in `packages/core` with tests.\n\n## Files owned\n`apps/engine/src/intel/shadowbook.ts`, `packages/core/src/quoting.ts` (+ test), append-only blocks in `apps/engine/src/config.ts`, `ledger/scheduler.ts`, `index.ts`.\n\n## Done when\n- Runs against live data for an hour locally with no errors and writes rows; restart resumes from the tables.\n- Unit tests cover fills, markout and the daily roll-up on a scripted tape.\n- Results are labelled as shadow results and expose net = rewards + fill PnL + inventory mark per policy, with the number of market-days behind them. No order of any kind is placed.\n\n## Out of scope\nTrading on the result. Reporting it (P17 reads `shadow_quote_day`).\n\n## Depends on\nF1.\n\n---\n**Wave rules (apply to every issue in this wave — full text in the tracking issue #6):** work on a branch `wave-1/<id>` cut from `wave-1`, open a PR **into `wave-1`**, never into `main`. Touch only the files this issue owns. Nothing under `spacetimedb/src` or `packages/stdb-bindings/src` changes outside stage 1. `CLAUDE.md`, `README.md`, `docs/**` and `.env.example` change only in stage 3 — leave a **Docs handoff** comment on this issue instead. `npm test` and `npm run typecheck` pass. The hard rules in `CLAUDE.md` hold; no money gate is weakened; nothing places a live order.\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+      "rewardUsd": 116,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 116,
+      "profitPerHourUsd": 1392,
+      "eligible": true
     },
     {
       "id": "github-6248274918",
@@ -264,51 +308,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6672756549",
-      "source": "github",
-      "title": "🎁 Plan the participant reward wallet",
-      "url": "https://github.com/FLI-Golf/FliHub-3/issues/103",
-      "description": "## 🎯 Objective and governing documentation\n\nPlan a centralized participant reward wallet under the Platform Development Roadmap.\n\n## 📦 Scope\n\nShow available and redeemed rewards, status, expiration, restrictions, merchant details, unique credentials and redemption history. Support viewing, claiming and redeeming earned rewards. Treat gift certificates as restricted entitlements pending evaluation of their legal and financial treatment. Transferable cash balances require separate approval.\n\n## 🔗 Dependencies\n\nUse the linked fantasy rewards, merchant and digital redemption assignments. Coordinate shared, accessible components with #75.\n\n## 🛡️ Security and authorization\n\nEnforce participant ownership and tenant scope on the server. Keep private credentials and histories out of public surfaces.\n\n## 🧪 Acceptance and verification\n\nVerify member isolation, claim and redemption state, expiration, revoked rewards, accessible status and history accuracy.\n\n## 🗓️ Planning\n\nUndated Backlog. Separate implementation authorization required.\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6599252983",
-      "source": "github",
-      "title": "Progression: reward-only native integration prerequisites",
-      "url": "https://github.com/HmoobGod/BL4/issues/7",
-      "description": "Target: independent earned character XP, specialization XP, cash and Eridium controls, 1–10x in 0.1 increments; 1x restores vanilla reward processing. Preserve R5 main and experimental R10 PR #6 (300 mock tests). No new runtime admission yet. The public BetterRewards release (https://www.nexusmods.com/borderlands4/mods/381) demonstrates fixed solo Hard/UVH reward bonuses, but requires permission for reuse and does not expose the requested independent adjustable reward-only interface. Need author-approved maintainable reward-only source or independently licensed supported reward consumer evidence; exact supported game/SDK build, local ownership, purchase exclusion, one award only, transition/disable cleanup, and no level-cap changes or save conversion. Eridium needs its own evidence. Do not publish restricted third-party source, templates, binaries or private records. No unrelated build, no direct grants or save edits.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-7124117720",
-      "source": "github",
-      "title": "Crypto Harvest Hub: automate verified daily free opportunities without fabricated wallet credits",
-      "url": "https://github.com/josephruhangariyo96-bot/rwanda-ai-sales-agency/issues/448",
-      "description": "## Goal\nKeep the existing free opportunity section inside Crypto Harvest Hub and refresh it reliably every day, while distinguishing educational/testnet/faucet tasks from real withdrawable mining rewards.\n\n## Required behavior\n- Retain all currently approved free opportunities; do not delete or hide them merely because they are testnet/faucet opportunities.\n- Add a scheduled daily refresh using a real server-side scheduler compatible with the free deployment tier, with a visible last-checked time, source status, and failure state.\n- Validate source URLs, provider identity, task availability, region restrictions, expiry, reward asset, network, and whether the reward is actually withdrawable.\n- Deduplicate by canonical source/task identity; preserve admin-reviewed entries and audit every automatic update.\n- Label each item accurately: testnet/no cash value, faucet/points, promotional reward, or verified withdrawable asset. Never label testnet tokens as money or mining income.\n- A member may submit proof/claim status, but the system must not create an account credit from a task completion screenshot, estimate, referral click, or unverified claim.\n- Only a provider-confirmed, actually withdrawable reward with verifiable transaction/payout evidence may enter the appropriate settlement flow. It must not be transferred to the owner's personal wallet automatically unless the owner is the verified beneficiary and the transaction is confirmed.\n- Keep member rewards and admin-owned mining payouts in separate ledgers/accounts; never sweep member funds to the owner.\n- Admin controls: approve/reject source, pause source, edit expiry, view evidence, and inspect scheduled run logs.\n- Add tests for stale/expired opportunities, invalid URLs, duplicate sources, provider outage, testnet rewards, region exclusions, false proofs, duplicate payout references, and verified real payouts.\n\n## Safety and money rules\n- Do not promise that free opportunities generate cash or that they can be converted to USDT/RWF.\n- Deposits remain free.\n- Do not charge the CHH 5% referral + 15% platform split on opportunity listings or testnet rewards; that split applies only to eligible verified net mining-profit withdrawals.\n- Do not apply a production migration, transfer funds, or credit any wallet while implementing this issue.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-7155247152",
       "source": "github",
       "title": "Issue with uploading paid RXP guides",
@@ -329,21 +328,6 @@
       "title": "Expose issued tenant bills and confirmed paid totals",
       "url": "https://github.com/Thel-nny/EleConSulit-Backend/issues/84",
       "description": "## User story\n\nAs a tenant, I want the service to return only my issued bills and confirmed annual payments so that drafts are not exposed and the paid total is accurate.\n\n## Acceptance criteria\n\n* **Given** my room has issued bills and drafts, **When** my bills are requested, **Then** the service returns only authorized issued bills with period, due date, amount, and status for browsing and filtering.\n* **Given** confirmed and unconfirmed payments span multiple years, **When** a year’s paid total is requested, **Then** the total includes only confirmed payments for that year.\n\n## Testing criteria\n\n* Verify that the service returns only authorized issued bills with period, due date, amount, and status for browsing and filtering when my bills are requested, given my room has issued bills and drafts.\n* Verify that the total includes only confirmed payments for that year when a year’s paid total is requested, given confirmed and unconfirmed payments span multiple years.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-7157695111",
-      "source": "github",
-      "title": "paid",
-      "url": "https://github.com/anomalyco/opencode/issues/74516",
-      "description": "I just paid for the go plan  and i closed my opencode app then restarted  still gives me a message limit\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -455,6 +439,21 @@
       "expectedProfitUsd": 79,
       "profitPerHourUsd": 948,
       "eligible": true
+    },
+    {
+      "id": "github-7125435117",
+      "source": "github",
+      "title": "First paid scans scheduled",
+      "url": "https://github.com/red1blue0/command-center/issues/23",
+      "description": "**Sprint:** Sprint 03 · Exposure report v1 (2027-02-15 to 2027-02-26)\n\n**Done when:** At least 3 client scans booked\n\nClose this task by merging a PR whose description says `Closes #<this issue>`, or close it by hand if it isn't code work.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-7125103488",

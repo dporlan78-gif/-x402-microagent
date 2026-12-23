@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:51:22.792Z",
+  "generatedAt": "2026-12-23T21:22:45.732Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,9 +14,23 @@
     ]
   },
   "discovered": 40,
-  "eligible": 18,
+  "eligible": 19,
   "realMoneySpentUsd": 0,
   "opportunities": [
+    {
+      "id": "github-7227801457",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/81\n\n### 漏洞描述 / Description\n[BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popula\n\nBounty: $875\nLanguage: Python\nScore: 320.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n1093 coins\n\n### 真实赏金（USD）/ Real Reward\n$875\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 875,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 875,
+      "profitPerHourUsd": 10500,
+      "eligible": true
+    },
     {
       "id": "github-6754702591",
       "source": "github",
@@ -61,11 +75,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086379",
+      "id": "github-7074086033",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -75,11 +89,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086033",
+      "id": "github-7074086379",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -142,20 +156,6 @@
       "risk": 0.15,
       "expectedProfitUsd": 2000,
       "profitPerHourUsd": 24000,
-      "eligible": true
-    },
-    {
-      "id": "github-7068314350",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4492",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/42\n\n### 漏洞描述 / Description\n[BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.\n\nBounty: $100\nLanguage: Python\nScore: 217.7\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4479\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n125 coins\n\n### 真实赏金（USD）/ Real Reward\n$100\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 100,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 100,
-      "profitPerHourUsd": 1200,
       "eligible": true
     },
     {
@@ -571,6 +571,20 @@
       "eligible": true
     },
     {
+      "id": "github-7223627398",
+      "source": "github",
+      "title": "[bounty] stdlib.base64 tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2794",
+      "description": "Claiming the recurring $25 micro-bounty for a stdlib tutorial (stdlib/base64.ltl) per BOUNTIES.md. I checked open issues first: no existing stdlib.base64 tutorial claim found (http/calendar/async/mime/algorithms/channel/parsec/sys/promise/bigint are taken; base64 is not).\n\nDeliverables (original work, MIT-licensed, signed-off commits):\n- docs/blog/stdlib-base64-tutorial.md - why base64 exists, encode/decode, padding, URL-safe variant, sizing helpers, and the limits of is_valid (it does not check padding position - documented honestly).\n- examples/stdlib_base64.ltl - runnable example quoted in the tutorial.\n- tests/stdlib_base64_tutorial.ltl - pinned RFC 4648 vectors plus URL-safe/length/validity checks.\n\nDisclosure: AI-assisted draft, human-reviewed before submission.\nPayout preference: Ko-Fi / BTC-LN / GitHub Sponsors - details privately on merge, not in this issue. Please mark taken / confirm funded. Thanks!\n",
+      "rewardUsd": 25,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
+    },
+    {
       "id": "github-7065162785",
       "source": "github",
       "title": "[bounty] stdlib.async tutorial",
@@ -583,21 +597,6 @@
       "expectedProfitUsd": 25,
       "profitPerHourUsd": 300,
       "eligible": true
-    },
-    {
-      "id": "github-7092031663",
-      "source": "github",
-      "title": "[bounty] port-knapsack-01-dp",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2293",
-      "description": "Claiming the 5 recurring micro-bounty to port an idiomatic 50-line Python 0/1 Knapsack dynamic programming solver to Lateralus, compiled with lateralus c and benchmarked against Python. Starting work now.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
     }
   ]
 }

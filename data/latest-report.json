@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:32:55.158Z",
+  "generatedAt": "2026-12-23T07:21:04.105Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 19,
+  "eligible": 18,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -61,11 +61,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086033",
+      "id": "github-7074086379",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -75,11 +75,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086379",
+      "id": "github-7074086033",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -189,6 +189,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7207289600",
+      "source": "github",
+      "title": "Hard Cate Cash: configure miners and network services",
+      "url": "https://github.com/catecash/hard-cate-cash/issues/7",
+      "description": "## Scope\nUpdate miner and optional pool configuration, bootstrap services, monitoring, and operator examples for the independent chain. Mining must use the selected Zcash Equihash, difficulty, block timing, coinbase maturity, and reward schedule unchanged.\n\n## Done when\n- Solo mining produces blocks accepted by independent forked Zebra nodes, with reward and maturity values matching the pinned Zcash baseline.\n- Miners and pools reject wrong-network templates and payout addresses and do not point to legacy Catecash or Zcash by default.\n- Peer, chain-tip, reorg, stalled-block, and payout monitors identify the new network and its genesis.\n- Configuration and deployment examples use isolated ports, data stores, and secrets.\n\nDepends on https://github.com/catecash/hard-cate-cash/issues/4 and https://github.com/catecash/hard-cate-cash/issues/5.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-7161291189",
       "source": "github",
       "title": "[dup] Reward / Cash SPL proofs re-prove lean-svm SPL lemmas",
@@ -204,11 +219,41 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7207285972",
+      "source": "github",
+      "title": "Hard Cate Cash",
+      "url": "https://github.com/catecash/hard-cate-cash/issues/1",
+      "description": "## Goal\nBuild and validate a separate Catecash network from the public Zebra fork. This is a source-code fork with a fresh genesis, not a split that preserves the existing Catecash or Zcash chain history or balances.\n\n## Rules to retain\nKeep Zcash's monetary policy, reward schedule and supply, Equihash mining, difficulty adjustment, transaction validity, and transparent and shielded privacy rules. Do not carry over legacy Catecash custom rewards, unlimited supply, 25-second timing, difficulty changes, or wide amount accounting.\n\n## Work plan\nThe subissues below cover baseline selection, independent chain identity, node and wallet replay separation, ecosystem integration, multi-node evidence, independent review, reproducible release, and public testnet/launch readiness. Each issue records its prerequisites and acceptance criteria. No current live-chain change or deployment is authorized by this plan.\n\n## Checklist issues\n- [ ] Hard Cate Cash: select Zebra baseline and activation rule: https://github.com/catecash/hard-cate-cash/issues/2\n- [ ] Hard Cate Cash: specify independent chain identity: https://github.com/catecash/hard-cate-cash/issues/3\n- [ ] Hard Cate Cash: implement isolated Zebra network identity: https://github.com/catecash/hard-cate-cash/issues/4\n- [ ] Hard Cate Cash: agree node and wallet signing domain and replay protection: https://github.com/catecash/hard-cate-cash/issues/5\n- [ ] Hard Cate Cash: integrate Zaino, wallets, explorer, and RPC defaults: https://github.com/catecash/hard-cate-cash/issues/6\n- [ ] Hard Cate Cash: configure miners and network services: https://github.com/catecash/hard-cate-cash/issues/7\n- [ ] Hard Cate Cash: run independent multi-node testnet acceptance suite: https://github.com/catecash/hard-cate-cash/issues/8\n- [ ] Hard Cate Cash: independent review and reproducible release: https://github.com/catecash/hard-cate-cash/issues/9\n- [ ] Hard Cate Cash: publish public testnet and operator launch plan: https://github.com/catecash/hard-cate-cash/issues/10",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-7125146605",
       "source": "github",
       "title": "[P1][Bug] Avoid flights that consume the entire cash reward in timed Auto",
       "url": "https://github.com/felipebarbosa4/whatnow/issues/1019",
       "description": "## In QA December 19\n\n#1020 merged at c580dd9759df327be1c14cfeadf95da32a7c0309. [Alpha.452 QA and rollback](https://github.com/felipebarbosa4/whatnow/issues/11#issuecomment-7871907439) records 562 packaged groups, CI, download and local installation. Verify actual fares, returns and independent quest receipts in #11. The offline checks used simulated client inputs. Last confirmed active version was alpha.415.\n\nCheck whether a flight that fits the ordinary allowance can still consume all or more than a routine quest pays when no other hand-in or measured farm wins. #1010 and #1016 compare other activities. This case concerns the return on the journey itself.\n\n## Acceptance\n\n- Reproduce in the public predecessor. In timed solo Auto, for one ready ordinary delivery with only a verified cash benefit, require a positive payout after the current fare. Re-evaluate a fitting cheaper flight or available measured free route before deferring. Never grant spending from future rewards.\n- Keep the cue minimal. Explain the actual fare and payout in Details. When no supported route leaves a positive return, keep the quest open and consider other useful work. Re-evaluate changing fares, rewards, routes, access and session fit. Do not silently change unrelated commitments, pins, protected returns, shared stops, uncertain or other benefits, equipment, deadlines or explicit goals.\n- Cover all supported class profiles in packaged replay, check the ledger and preserve independent completion. Verify CI, release, installation, rollback and distinguish signed-in evidence under #11.\n\nRefs #2, #5, #7, #10, #11, #805, #1010 and #1016.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7207287645",
+      "source": "github",
+      "title": "Hard Cate Cash: implement isolated Zebra network identity",
+      "url": "https://github.com/catecash/hard-cate-cash/issues/4",
+      "description": "## Scope\nImplement the reviewed chain identity in the forked Zebra node, including genesis, network magic, seeds, checkpoints, storage separation, address parsing/encoding, and network-specific RPC defaults. Preserve the selected Zcash consensus, subsidy, supply, Equihash, difficulty, transaction, and privacy rules.\n\n## Done when\n- Node identity and serialization vectors match the reviewed manifest.\n- Nodes reject Zcash and legacy Catecash peers, blocks, checkpoints, and addresses; chain data cannot be opened under the wrong network.\n- Relevant unit and integration tests cover genesis, address formats, peer handshakes, startup, and sync.\n- A diff review confirms no custom reward, supply, block-time, difficulty, or wide-amount logic was ported.\n\nDepends on https://github.com/catecash/hard-cate-cash/issues/2 and https://github.com/catecash/hard-cate-cash/issues/3.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -254,50 +299,6 @@
       "title": "[dup] Core vault-bucket proofs: insurance / buffer / reward / collateral arms proved one by one",
       "url": "https://github.com/aeyakovenko/percolator-lean/issues/295",
       "description": "- **Repo / labels:** aeyakovenko/percolator-lean · dup\n- **Copies (script cluster id, pass, copies with file:line and non-blank LOC; `identical` = stripped lines equal to the largest copy):**\n  - `A1` (alpha, 68 dup lines): `marketTransfers_insurance` Verify/AbstractVaultSpecsCollateral.lean:1049-1116 (68 L, largest); `marketTransfers_buffer` Verify/AbstractVaultSpecsCollateral.lean:1118-1185 (68 L, 45 identical)\n  - `F31` (fuzzy, 66 dup lines): `withdraw_read_ok` Verify/AbstractCompanionSuite.lean:949-1053 (105 L, largest); `payout_read_ok` Verify/AbstractCompanionSuite.lean:1076-1179 (104 L, 66 identical)\n  - `A4` (alpha, 42 dup lines): `withdrawInsuranceBooksAndAuth_proved` Core/Proofs/BufferAndInsSafety.lean:259-300 (42 L, largest); `withdrawBufferBooksAndAuth_proved` Core/Proofs/BufferAndInsSafety.lean:374-415 (42 L, 32 identical)\n  - `A6` (alpha, 38 dup lines): `mk_wIns_nv` Core/Proofs/BufferAndIns.lean:764-801 (38 L, largest); `mk_wBuf_nv` Core/Proofs/BufferAndIns.lean:880-917 (38 L, 21 identical)\n  - `A8` (alpha, 36 dup lines): `withdrawInsuranceRejectsUnauthorizedNV_proved` Core/Proofs/BufferAndIns.lean:809-820 (12 L, largest); `depositBufferRejectsUnsignedNV_proved` Core/Proofs/BufferAndIns.lean:867-878 (12 L, 4 identical); `withdrawBufferRejectsUnauthorizedNV_proved` Core/Proofs/BufferAndIns.lean:925-936 (12 L, 4 identical); `claimRewardRejectsUnauthorizedNV_proved` Core/Proofs/BufferAndIns.lean:989-1000 (12 L, 4 identical)\n  - `A11` (alpha, 27 dup lines): `dexSolvent_sub_insurance` Core/Proofs/BufferAndInsSafety.lean:123-131 (9 L, largest); `dexSolvent_sub_buffer` Core/Proofs/BufferAndInsSafety.lean:142-150 (9 L, 4 identical); `dexSolvent_sub_rewards` Core/Proofs/BufferAndInsSafety.lean:152-160 (9 L, 4 identical); `dexSolvent_sub_capital` Core/Proofs/Withdraw.lean:145-153 (9 L, 3 identical)\n  - `A31` (alpha, 16 dup lines): `dexSolvent_add_buffer` Core/Proofs/BufferAndInsSafety.lean:133-140 (8 L, largest); `dexSolvent_add_capital` Core/Proofs/Cash.lean:367-374 (8 L, 3 identical); `dexSolvent_add_insurance` Core/Proofs/Cash.lean:376-383 (8 L, 3 identical)\n  - `A24` (alpha, 20 dup lines): `op9_pre_facts` Core/Proofs/BufferAndInsSafety.lean:164-183 (20 L, largest); `op25_pre_facts` Core/Proofs/BufferAndInsSafety.lean:185-204 (20 L, 13 identical)\n  - `A18` (alpha, 21 dup lines): `dispatch_initDex_eq` Core/Proofs/AdminAndOracle.lean:548-554 (7 L, largest); `dispatch_createMarket_eq` Core/Proofs/AdminAndOracle.lean:1388-1394 (7 L, 4 identical); `dispatch_op9_eq` Core/Proofs/BufferAndInsSafety.lean:47-53 (7 L, 3 identical); `dispatch_op25_eq` Core/Proofs/BufferAndInsSafety.lean:63-69 (7 L, 3 identical)\n  - `E56` (exact, 6 dup lines): `vaultLive_to_transferFunds` Core/Proofs/BufferAndInsSafety.lean:109-111 (3 L, largest); `cash_vaultLive_to_transferFunds` Core/Proofs/Cash.lean:58-60 (3 L, 2 identical); `vaultLive_to_transferFunds` Core/Proofs/Withdraw.lean:57-59 (3 L, 3 identical)\n  - `F23` (fuzzy, 79 dup lines): `draw_dispatch_ok` Core/Proofs/BufferAndIns.lean:186-344 (159 L, largest); `op21_dispatch_ok_of` Core/Proofs/BufferAndIns.lean:608-737 (130 L, 79 identical)\n  - `F20` (fuzzy, 86 dup lines): `dep_forward_run` Core/Proofs/Cash.lean:759-908 (150 L, 86 identical); `depCore_dispatch_ok_gen` Insurance/Proofs/InsuranceCpiNVCore.lean:108-318 (211 L, largest)\n  - `F24` (fuzzy, 38 dup lines): `depositBufferBooksAndSolvency_proved` Core/Proofs/BufferAndInsSafety.lean:318-358 (41 L, 18 identical); `claimRewardBooksAndAuth_proved` Core/Proofs/BufferAndInsSafety.lean:433-496 (64 L, largest); `depositCollateralBooksAndOwner_proved` Core/Proofs/Cash.lean:436-487 (52 L, 9 identical); `depositInsuranceBooksAndSolvency_proved` Core/Proofs/Cash.lean:511-560 (50 L, 11 identical) → the 6 `*BooksAnd{Auth,Solvency,Owner}_proved` share the read / transfer skeleton: one bucket-parametric lemma\n  - `F116` (fuzzy, 20 dup lines): `depositCollateralBooksAndOwnerNV_proved` Core/Proofs/Cash.lean:1036-1082 (47 L, largest); `depositInsuranceBooksAndSolvencyNV_proved` Core/Proofs/Cash.lean:1100-1146 (47 L, 20 identical) → `depositCollateralBooksAndOwnerNV_proved` / `depositInsuranceBooksAndSolvencyNV_proved`: one NV over the deposit bucket\n  - `F117` (fuzzy, 20 dup lines): `depositHandler_bounded` Verify/AbstractVaultSpecsCollateral.lean:92-160 (69 L, largest); `payoutHandler_bounded` Verify/AbstractVaultSpecsCollateral.lean:463-504 (42 L, 20 identical) → `depositHandler_bounded` / `payoutHandler_bounded`: one bounded lemma over the shared vault read prefix (REVIEW-9164c2e §7)\n  - (clusters F22, F58, F93, F110: every copy already counted in an earlier cluster; each decl is counted once)\n  - `Checks.payout_read_ok` Verify/PromiseCoreDebitFwd.lean:182-283 (102) re-peels the same read as `payout_read_ok` Verify/AbstractCompanionSuite.lean:1076-1179\n  - dead after the 9164c2e port (grep -rnw at a3360a7): `vaultKeys` / `signedTail` Verify/AbstractCompanionSuite.lean:900-909 have 1 reference each (the definition); `custody_ok` Verify/PromiseCoreDebitFwd.lean:99-115 has 3, all inside that file\n  - `withdrawInsuranceRejectsUnauthorized_proved` / `withdrawBufferRejectsUnauthorized_proved` Core/Proofs/BufferAndInsSafety.lean:302-316 / 417-431 (alpha A36); `depositCollateral…` / `depositInsuranceRejectsUnsignedNV_proved` Core/Proofs/Cash.lean:1084-1098 / 1148-1162 (alpha A37)\n- **Single home:** one bucket-parametric lemma per shape over `payoutHandler (authOff bucketOff dexBucketOff)` / `depositHandler` (the Impl is already parametric: Core/Impl/VaultPayoutsDsl.lean:44, Core/Impl/Cash.lean:67)\n- **Change:** state `marketTransfers`, `*_read_ok`, `*BooksAndAuth_proved`, `*RejectsUnauthorized*`, `dexSolvent_{add,sub}` once over the bucket offset; derive the read peels from `payoutHandler_eval_ok_iff` + `_bounded` (run = eval)\n- **Delete:** the per-bucket copies (2 of 3 `marketTransfers_*`, both PCDF / ACS read peels, 3 of 4 NV / dexSolvent twins)\n- **Supersedes #264 row / review item:** REVIEW-9164c2e §7 (marketTransfers ~−110; read peels ~−150; dead 43)\n\n---\nFrom the DSL sweep of percolator-lean a3360a7 (lean-svm pin 8e28b46): percolator-cli 77dcea8 `proof-ledger/dsl-sweep/` (draft DUP-21; method + data in `tools/` / `data/`).",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-7131780658",
-      "source": "github",
-      "title": "StockTradingEnv counts unfilled buys as trades when cash cannot cover one share",
-      "url": "https://github.com/AI4Finance-Foundation/FinRL/issues/1519",
-      "description": "### What happens\n\nIn [StockTradingEnv._buy_stock](https://github.com/AI4Finance-Foundation/FinRL/blob/f99a934d06d30f4816c2d06b4fcf79ce76081f60/finrl/meta/env_stock_trading/env_stocktrading.py#L182-L206), a positive price is enough to reach `self.trades += 1`, even if the cash available after fees buys zero shares. This inflates the reported trade count relative to the executed actions. In the two cases below the cash, holdings, reward and fees already agree with the recorded fills.\n\n### Reproduce on f99a934\n\nUsing the existing `make_env` helper in `unit_tests/environments/test_env_stocktrading.py` (initial cash 10,000 and hmax 100), add this test and run it with pytest.\n\n```python\ndef test_unaffordable_buy_is_not_a_trade():\n    env = make_env(np.array([[10_000.0, 50.0]] * 2))\n    env.reset()\n    state, reward, *_ = env.step(np.array([0.01, 0.0]))\n    assert state[0] == 10_000\n    assert reward == env.cost == 0\n    np.testing.assert_array_equal(env.actions_memory[-1], [0, 0])\n    assert env.trades == 0  # observed 1\n```\n\nOne share would cost 10,010 including the default 0.1% fee. A second example is two assets priced at 200 and 50 with zero fees and action `[1.0, 0.5]`. The first order fills 50 shares, consuming all cash. The second fills none. The recorded action is `[50, 0]` but the trade count is 2 instead of 1.\n\n### Proposed fix and verification\n\nReturn zero before changing the account when `buy_num_shares <= 0`. A positive partial fill still counts once. The [patch and regression tests](https://github.com/Aarav-Nagar/FinRL/commit/e83843f3c19ebc415fad8eb298c7b1f5749fdb44) include a subsequent sale and an array-aware comparison for an existing test that failed on the original reset observation. The two new cases failed before the change and pass afterward.\n\nTested on Windows, Python 3.12.10, NumPy 2.5.5, pandas 2.3.3, Gymnasium 1.4.0 and Stable-Baselines3 2.9.2. The environment suite passed with 33 passes, one skip and three expected failures. OpenAI Codex assisted with diagnosis, implementation, tests and this report.\n\r\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-7189653405",
-      "source": "github",
-      "title": "Add skylight plan/apply to keep chores, rewards and routines in a file and converge the frame to it",
-      "url": "https://github.com/sebrandon1/go-skylight/issues/636",
-      "description": "## Problem\n\nFamilies who automate Skylight end up maintaining **desired state as imperative shell**. A real example is a monthly reset that keeps a fixed ladder of cash rewards per child:\n\n```bash\n# reset-rewards.sh (abridged) — runs on the 1st of each month\nTIERS=('$1 Cash|2|💵' '$2 Cash|4|💵' '$5 Cash|10|💰' '$10 Cash|20|💰' '$20 Cash|40|🤑')\nDOLLAR_IDS=$(skylight reward list | jq -r '.[] | select(.title | test(\"^\\\\$[0-9]+ Cash$\")) | .id')\nfor id in $DOLLAR_IDS; do skylight reward delete --reward-id \"$id\" --yes; done\nfor kid in $KIDS; do for tier in \"${TIERS[@]}\"; do skylight reward create …; done; done\n```\n\nThat's 95 lines, a title regex standing in for identity, one CLI process and token exchange per item, and a window mid-run where the frame shows no rewards at all. Seasonal chore charts (\"summer: mow lawn weekly, school year: pack lunch weekdays\") and routine sets follow the same delete-and-recreate pattern.\n\nWhat exists today doesn't close the gap:\n\n- `template save/apply` (`cmd/template.go`) **creates** a chore and reward pair. It never compares against what's already on the frame and never removes anything.\n- `export`/`import --skip-existing` restores a snapshot. It matches by title (`titlesOf`, `fetchExistingSets` in [`cmd/import.go:232-419`](https://github.com/sebrandon1/go-skylight/blob/1feecaee7fcd79c316d6393b67b5111feb017f32/cmd/import.go#L232-L419)) but only adds. It has no notion of \"this field changed\" or \"this shouldn't exist any more\", and the export format is a machine dump, not something a parent would edit.\n- `rotation create` generates assignments but can't update them later.\n\n## Proposal\n\nAdd `skylight plan` and `skylight apply`, a small `kubectl diff`/`terraform plan`-style workflow over a hand-edited YAML file. Profiles are referenced by name.\n\n```yaml\n# household.yaml\nframe: 4123456            # optional; defaults to SKYLIGHT_FRAME_ID\nmanaged_by: household.yaml   # tag used to recognise items this file owns\n\nrewards:\n  - title: \"$5 Cash\"\n    points: 10\n    emoji: 💰\n    profiles: [Sam, Alex]\n    respawn: false\n  - title: \"Movie night\"\n    points: 20\n    profiles: [Sam, Alex]\n\nchores:\n  - title: \"Unload dishwasher\"\n    assignee: Sam\n    points: 2\n    repeat: { every: day }\n  - title: \"Take out trash\"\n    assignee: Alex\n    points: 3\n    repeat: { every: week, on: [mon, thu] }\n    due_time: \"19:00\"\n\nroutines:\n  - title: \"Brush teeth\"\n    profiles: [Sam, Alex]\n    time_of_day: evening\n```\n\n```console\n$ skylight plan -f household.yaml\nrewards\n  + \"Movie night\" (20 pts) for Alex                     create\n  ~ \"$5 Cash\" for Sam: points 8 → 10                    update\nchores\n  - \"Feed the fish\" (Sam, daily)                        delete (managed, no longer in file)\n  = 7 unchanged\nPlan: 1 to create, 1 to update, 1 to delete.\n\n$ skylight apply -f household.yaml\n… same plan …\nApply these changes? [y/N]: y\n✓ created reward 9911 \"Movie night\"\n✓ updated reward 9902 \"$5 Cash\"\n✓ deleted chore 4410 \"Feed the fish\"\nApply complete: 1 created, 1 updated, 1 deleted, 0 failed.\n\n$ skylight plan -f household.yaml --detailed-exitcode; echo $?   # for CI/cron drift checks\n2        # 0 = no changes, 2 = changes pending, 1 = error\n```\n\nThe monthly reward reset becomes `skylight apply -f rewards.yaml --yes --reset rewards`. The open question below covers what `--reset` should mean. Seasonal charts become two files and a cron line.\n\n## Implementation notes\n\n- **Ownership.** Never touch items the file didn't create. Pruning is only safe for items that are recognizably managed. **Open question:** where can a marker live?\n  - Candidates are a suffix in the chore/reward `description` (chores have `--description`, #124), a dedicated label (`label` commands exist), or a local state file `household.yaml.state` mapping keys to IDs, Terraform-style.\n  - A state file is the most robust, since there's no visible marker, but it's lost if the file is moved.\n  - Verify what fields survive a round trip live before choosing.\n- **Identity.** Key = resource type + title + profile, or an explicit `key:` per entry. Recurring chores need the series ID (`seriesChore` in `cmd/import.go:597` already groups occurrences into a series).\n- **Diff engine.** Add `cmd/apply/` (or `cmd/apply.go` + `cmd/plan.go`):\n  1. Fetch the current state with the existing list calls, in parallel via `runConcurrent`.\n  2. Normalize both sides into comparable structs.\n  3. Produce `[]change{op, kind, key, before, after}`.\n  4. Render it as text, or as JSON with `-o json` for agents and CI.\n- **Executing.** Reuse the `lib` create/update/delete calls and the bounded parallelism + per-item failure counting from `parallelImport` ([`cmd/import.go:36`](https://github.com/sebrandon1/go-skylight/blob/1feecaee7fcd79c316d6393b67b5111feb017f32/cmd/import.go#L36)). Apply creates before deletes, so the frame never shows an empty reward list mid-run.\n- **Input.** Profile names via #631. Recurrence via the shared RRULE builder from #632 if it has landed, otherwise the chore recurrence flags' existing mapping. Exit codes, including partial failure, via #629.\n- **New dependency:** a YAML parser, `go.yaml.in/yaml/v3` (the maintained successor of `gopkg.in/yaml.v3`). Justified because a hand-edited family config in JSON (no comments, trailing-comma errors) defeats the purpose. Accepting `.json` too costs nothing.\n- **v1 scope:** rewards, chores (one-off and recurring), routines. The schema should make adding lists, list items and meal categories later a non-breaking change.\n\n## Alternatives considered\n\n- **Extend `template` with `--sync`.** Templates are single chore/reward pairs keyed by template name, and they can't express \"these 12 items and nothing else\".\n- **Extend `import` with `--prune`.** The export JSON is a lossless dump (IDs, timestamps, per-occurrence rows), so it's unpleasant to hand-edit. Pruning by title from a dump would delete things a parent added in the app.\n- **Leave it to scripts.** That's the status quo, with the empty-rewards window, regex identity and N token exchanges per run.\n\n## Acceptance criteria\n\n- [ ] `plan` makes no writes, prints a deterministic, sorted diff, and supports `-o json`.\n- [ ] `--detailed-exitcode` returns 0 for no changes, 2 for changes pending, 1 for errors.\n- [ ] `apply` shows the plan and asks for confirmation, unless `--yes` is given (respecting #625's non-TTY rule). It creates before it deletes and reports per-item results. A partial failure exits with #629's partial code.\n- [ ] Items not managed by the file are never updated or deleted. A test runs a frame with hand-made items with the same titles.\n- [ ] Applying the same file twice yields \"no changes\" on the second run (idempotency test).\n- [ ] Unknown profile names, invalid recurrence and duplicate keys fail at plan time with a line number.\n- [ ] `docs/examples/household-as-code.md` walks through a reward ladder and a seasonal chore chart.\n- [ ] Verified live: create, modify and prune a small file on a real frame, then confirm in the app.\n\n## Compatibility and risks\n\nNew commands only. The real risk is deleting something a family cares about, so: ownership marking, plan-before-apply, create-before-delete, and `--dry-run` as an alias for `plan`. **Open question:** should `--prune` be opt-in for the first release, so v1 only creates and updates?\n\n## Out of scope\n\n- Calendar events (they come from synced sources and recur in complex ways).\n- Photos and frame/device settings.\n- Multi-frame orchestration.\n- A GUI editor.\n\n## Effort\n\nL. Depends on #631 (profile names) and #626 (stable output and IDs). It uses #629 and #632 if they're available.\n",
-      "rewardUsd": 1,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 1,
-      "profitPerHourUsd": 12,
-      "eligible": true
-    },
-    {
-      "id": "github-6248274918",
-      "source": "github",
-      "title": "Intake creates item entries for coins, cash-equivalent treasure and cash quest rewards",
-      "url": "https://github.com/dgrimesii/Chronicle-MagersCampaign/issues/122",
-      "description": "## Problem\nSession 6 Delta Review proposed a NEW `inventory_and_loot` item for every stated amount in one treasure hoard: \"New Item — 1,400 cp\", \"— 1,300 sp\", \"— 70 gp\", \"— Art and Gems (9…)\". Campaign Manager is not an inventory system: only distinct things of significance become items.\n\n## Cause\n- `NARRATIVE_EXTRACT_SYSTEM` rule 6 in `shared/chronicle-ai.js` tells the AI to include coins and to use \"one entry per denomination\", with `\"1400 cp\"` as its example.\n- The mixed-page schema in `fillRoundsFromText()` describes items as `\"<item or coin name>\"`.\n- `_processNarrativeResult()` in `admin/delta-review.html` turns every `result.items` entry into a NEW item.\n- The redesign pipeline has the same gap: the step 2 \"thing\" definition in `shared/chronicle-entities.js` is \"a notable object or treasure\", and step 4 loot facts in `shared/chronicle-facts.js` have no rule.\n- `docs/intake-redesign.md` lists \"coins found\" as an example of a Thing.\n\n## Rule\n- **Cash or cash equivalent, never an item:** coins, currency, payments, and any gem, art object or treasure with a stated cash value (\"emerald worth 100 GP\", \"2 smoky quartz, 25 GP each\", \"art and gems\").\n  - **As a quest reward:** a narrative note on the quest, written as the notes state it (\"Rewarded 200 GP and an emerald worth 30 GP\"), with `reward_received.value_gp` set to the total stated value (230). No item entry, no `item_refs`.\n  - **Found any other way:** narrative in the session (`session_notes` / passages).\n- **Possible item:** a gem or object described by something other than its price, with no value given (\"oddly warm gem\", \"shimmering diamond\"). Proposed for the DM to confirm.\n- **Always an item:** named or magic items (Immovable Rod, +1 Moon Sickle) and quest objects (maps, letters, keys).\n\n## Approach\n- Rewrite rule 6 and the mixed-page items schema to the rule above; route treasure into `session_notes` and quest rewards into the quest.\n- Apply the same rule to step 2 \"thing\" mentions and step 4 loot facts.\n- Client-side guard in `_processNarrativeResult()` that drops currency-only or priced-pile names the AI still returns, and adds them to the page summary as narrative so nothing is lost.\n- Fix the \"coins found\" example in `docs/intake-redesign.md`.\n- Tests: guard cases (cp/sp/gp amounts, \"Art and Gems (…)\", priced gems) vs kept items (Silver Dagger, Golden Idol, Potion of Healing ×2, oddly warm gem); prompt text for all four paths.\n\n## Done when\n- Re-interpreting the session 6 hoard page proposes no coin, priced-gem or pile items, and the treasure appears as narrative.\n- A quest page with a cash reward adds a narrative note and `value_gp` on the quest, and no item.\n- Named items and unpriced distinctive objects still come through.\n\n## Related data cleanup (done directly, not by this issue)\n- Remove `item_009` \"Trade Commission\" and its refs (session_004 `items_found`, qst_004 `reward_received.item_refs`).\n- Remove `item_010` \"Unrefined Emerald\" and its refs (session_005 `items_found` and `key_moments[1].ref`, qst_005 `reward_received.item_refs`). Item says Helen paid it, qst_005 says Krustie Gnome — confirm which before removing.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -542,6 +543,20 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7202502306",
+      "source": "github",
+      "title": "[bounty] stdlib.http tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2765",
+      "description": "Hi — claiming the recurring $25 micro-bounty for a stdlib.http blog tutorial per BOUNTIES.md. Angle: the offline half of HTTP — URL parsing/building, percent-encoding, status code classification, no real requests. Deliverables: docs/blog/stdlib-http-tutorial.md + runnable examples/stdlib_http.ltl + tests/stdlib_http_tutorial.ltl (33 pinned vectors, PASS), signed-off commits. Disclosure: prepared with AI assistance, verified locally. Payout preference: Ko-Fi https://ko-fi.com/yyxzzhope . Please mark taken / confirm funded. Thanks!",
+      "rewardUsd": 25,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
+    },
+    {
       "id": "github-7125067402",
       "source": "github",
       "title": "[bounty] stdlib.levenshtein tutorial",
@@ -583,20 +598,6 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-7065163277",
-      "source": "github",
-      "title": "[bounty] stdlib.sys tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2099",
-      "description": "Claiming the **$25 micro-bounty** for a `stdlib.sys` tutorial per `BOUNTIES.md` (recurring: blog-post tutorial, runnable example + pinned test vector).\n\n**Angle:** System-info module tour: deterministic fields pinned (path separators, exit codes).\n\nDeliverables: tutorial + runnable `.ltl` example + pinned `test_*` vectors (inline-mirror pattern per the known runner gap #260), signed-off commit, PR linked here. Logging in `BOUNTIES-LOG.md`.\n\nPayout: GitHub Sponsors / Ko-Fi / BTC-LN (details at payment).",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
     }
   ]
 }

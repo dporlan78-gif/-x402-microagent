@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:22:45.732Z",
+  "generatedAt": "2026-12-24T02:43:52.145Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 19,
+  "eligible": 18,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -89,20 +89,6 @@
       "eligible": true
     },
     {
-      "id": "github-7074086379",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 300,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 300,
-      "profitPerHourUsd": 3600,
-      "eligible": true
-    },
-    {
       "id": "github-7074086203",
       "source": "github",
       "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
@@ -114,6 +100,20 @@
       "risk": 0.15,
       "expectedProfitUsd": 200,
       "profitPerHourUsd": 2400,
+      "eligible": true
+    },
+    {
+      "id": "github-7074086379",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 300,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 300,
+      "profitPerHourUsd": 3600,
       "eligible": true
     },
     {
@@ -443,18 +443,19 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6498230500",
+      "id": "github-7229939501",
       "source": "github",
-      "title": "Issue Refunds immediately, for the amount paid",
-      "url": "https://github.com/Kerr1st/cohort-005-project/issues/3",
-      "description": "Blocked by: #2\n\n## Problem\n- An eligible request only stores a `refunds` row with status `requested` (`app/routes/courses.$slug.refund.ts:216-223`).\n- Nothing ever approves it, returns money, or ends the Enrollment.\n- The amount uses the list price unless the Purchase was discounted (`app/routes/courses.$slug.refund.ts:206`, `app/routes/courses.$slug.tsx:492`). The email calls that \"the amount you paid\", while Settings shows `amountPaid`.\n\n## Scenario\nLiam paid $79, and the Instructor later reprices the course to $99. His email promises \"$99, the amount you paid\".\n\n## Expected behavior\nA Refund takes effect immediately. The Learner gets back exactly the amount they paid, and their Enrollment ends.\n\n## Acceptance criteria\n- [ ] The Refund is recorded with the amount equal to `amountPaid` and a timestamp.\n- [ ] The Enrollment ends, and the Learner can no longer open the course's lessons.\n- [ ] The confirmation email states the amount paid. It's still only logged, because no mail transport exists.\n- [ ] No more `requested` or \"pending\" state. The schema is simplified with a migration and the seed updated.\n- [ ] The Learner lands on a page showing what was refunded.\n- [ ] Tests cover the repricing scenario.\n\n## Out of scope\nA real payment provider (none exists), and refunds for Team Purchases (#12).\n\n---\n**Context:** terms follow `GLOSSARY.md`. The PR that fixes this should include `Closes #<this issue>`.",
-      "rewardUsd": 79,
+      "title": "lock access: C: issue a fresh code after a paid booking",
+      "url": "https://github.com/rrahn/spind/issues/153",
+      "description": "Part of #65 · blocked by #151, #152\n\nAfter a paid booking is confirmed, give the new occupant a **fresh code**, so that last year's occupant can no longer open the locker. Booking for a new year opens only in the summer gap between two school years (see #150), so advancing the code at booking time never locks out a legitimate occupant.\n\n## Design (agreed 2026-12-23)\n- Codes are **never stored** by Spind. The code system is the source of truth, and `current_code` is read live on reveal (#70).\n- `AccessCredential` (1:1 with `Booking`) tracks provisioning: `pending → ready | failed | unknown`. Drop `encrypted_code`.\n- After `check_payment.confirm()` commits, call `new_code` for the booked locker, outside the payment transaction.\n  - Before the call, store an HMAC-SHA256 **fingerprint** of the pre-advance code (keyed by a secret setting, never the code itself).\n  - Success → `ready`. `LockUnknown` or an unmapped locker → `failed`, logged as an error for staff. `CodeSystemUnavailable` → stays `pending`. `OutcomeUnknown` → `unknown`.\n- The `reconcile_payments` job (or a sibling command run on the same schedule) retries `pending` credentials. For `unknown`, it reads `current_code` and compares fingerprints: equal → retry `new_code`; different → `ready`. It never advances twice blindly.\n- Add **django-auditlog** (pinned version). Log provisioning outcomes (actor = system), never code values.\n- The overview exposes `code_status` per current booking (no code).\n\n## Definition of done\n- [ ] Stored in PostgreSQL (credential status + fingerprint), visible in the overview response\n- [ ] Backend tests (`just test-db`) for success, failure, unavailable and unknown-reconcile paths through the interface\n- [ ] Checked against seeded data with the simulator and with a RAS-mapped locker\n- [ ] Docs updated: ADR 0004 (code provisioning after payment), design doc\n",
+      "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 79,
-      "profitPerHourUsd": 948,
-      "eligible": true
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-7125103488",

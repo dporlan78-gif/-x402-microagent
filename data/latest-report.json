@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:38:07.790Z",
+  "generatedAt": "2026-12-24T17:48:31.346Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -75,20 +75,6 @@
       "eligible": true
     },
     {
-      "id": "github-7074086033",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 300,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 300,
-      "profitPerHourUsd": 3600,
-      "eligible": true
-    },
-    {
       "id": "github-7074086203",
       "source": "github",
       "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
@@ -108,6 +94,20 @@
       "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
       "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 300,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 300,
+      "profitPerHourUsd": 3600,
+      "eligible": true
+    },
+    {
+      "id": "github-7074086033",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -447,7 +447,7 @@
       "source": "github",
       "title": "lock access: C: issue a fresh code after a paid booking",
       "url": "https://github.com/rrahn/spind/issues/153",
-      "description": "Part of #65 · blocked by #151, #152\n\nAfter a paid booking is confirmed, give the new occupant a **fresh code**, so that last year's occupant can no longer open the locker. Booking for a new year opens only in the summer gap between two school years (see #150), so advancing the code at booking time never locks out a legitimate occupant.\n\n## Design (agreed 2026-12-23)\n- Codes are **never stored** by Spind. The code system is the source of truth, and `current_code` is read live on reveal (#70).\n- `AccessCredential` (1:1 with `Booking`) tracks provisioning: `pending → ready | failed | unknown`. Drop `encrypted_code`.\n- After `check_payment.confirm()` commits, call `new_code` for the booked locker, outside the payment transaction.\n  - Before the call, store an HMAC-SHA256 **fingerprint** of the pre-advance code (keyed by a secret setting, never the code itself).\n  - Success → `ready`. `LockUnknown` or an unmapped locker → `failed`, logged as an error for staff. `CodeSystemUnavailable` → stays `pending`. `OutcomeUnknown` → `unknown`.\n- The `reconcile_payments` job (or a sibling command run on the same schedule) retries `pending` credentials. For `unknown`, it reads `current_code` and compares fingerprints: equal → retry `new_code`; different → `ready`. It never advances twice blindly.\n- Add **django-auditlog** (pinned version). Log provisioning outcomes (actor = system), never code values.\n- The overview exposes `code_status` per current booking (no code).\n\n## Definition of done\n- [ ] Stored in PostgreSQL (credential status + fingerprint), visible in the overview response\n- [ ] Backend tests (`just test-db`) for success, failure, unavailable and unknown-reconcile paths through the interface\n- [ ] Checked against seeded data with the simulator and with a RAS-mapped locker\n- [ ] Docs updated: ADR 0004 (code provisioning after payment), design doc\n",
+      "description": "Part of #65 · blocked by #151, #152\n\nAfter a paid booking is confirmed, give the new occupant a **fresh code**, so that last year's occupant can no longer open the locker. Booking for a new year opens only in the summer gap between two school years (see #150), so advancing the code at booking time never locks out a legitimate occupant.\n\n## Design (agreed 2026-12-24; replaces the fingerprint design of 2026-12-23)\n- Codes are **never stored** by Spind. The code system is the source of truth, and `current_code` is read live on reveal (#70).\n- The code state lives on `Locker`: `code_status` (`pending → ready | error`, empty until Spind first issues a code) plus `code_error`, a staff-only message. The unused `AccessCredential` model is dropped.\n- **One advance, one place.** In `check_payment.confirm()`, the branch that creates the `Booking` also sets the booked locker's code status to `pending`, and registers one `new_code` call via `transaction.on_commit`. The guardian's check and `reconcile_payments` both go through `confirm()`, and its row locks let only one of them create the booking, so a code is advanced at most once per booking. Nothing retries automatically.\n- Success → `ready`. Every failure (unmapped locker, `LockUnknown`, `CodeSystemUnavailable`, `OutcomeUnknown`, an unexpected exception) → `error` with a sanitized message (failure kind, lock id, HTTP status; never a code or a raw RAS answer). Staff handle it (#157). The callback never turns a paid booking into an error response.\n- **Rule for every later advance:** claim the locker with one conditional update on its code status, and only the request that wins the claim calls the code system: `ready → pending` for the guardian (#71), `error → pending` for staff (#157).\n- **Assumption:** a lock accepts the latest RAS code even when earlier advances were never entered. RAS describes a shared code algorithm, but no source confirms skipped steps; record the assumption in ADR 0004 and verify it on a physical lock.\n- The overview exposes `code_status` per current booking (no code, no message).\n- Out of scope: stalled `pending` (#156), staff re-issue (#157), django-auditlog (#158).\n\n## Definition of done\n- [ ] Stored in PostgreSQL (locker code status + message), visible in the overview response\n- [ ] Backend tests (`just test-db`) through the interface: success, each failure → `error`, guardian check racing `reconcile_payments` → one advance, rollback → no advance\n- [ ] Checked against seeded data with the simulator and with a RAS-mapped locker\n- [ ] Physical lock: after two advances without entering the first code, the newest code opens the lock\n- [ ] Docs updated: ADR 0004 (code provisioning after payment, skipped-code assumption), design doc\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

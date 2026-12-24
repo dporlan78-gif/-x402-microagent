@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:48:31.346Z",
+  "generatedAt": "2026-12-24T23:02:55.366Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 18,
+  "eligible": 19,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -89,11 +89,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086379",
+      "id": "github-7074086033",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -103,11 +103,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086033",
+      "id": "github-7074086379",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -204,21 +204,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-7219734120",
-      "source": "github",
-      "title": "Credit cards: record cash back",
-      "url": "https://github.com/ajcuddeback/budget-app/issues/148",
-      "description": "From the owner: most of the household's cards pay cash back, and they want to record it somewhere.\n\n**Plan (0.7.0):**\n- On a card's page (web and phone), **Record cash back**, with the amount, the date and where it went:\n  - **Statement credit:** lowers what the card owes, recording a credit on the card account.\n  - **Deposit:** money into an account you choose, recording a deposit there.\n- Money that moves, moves an account (rule 13). Undo removes only what it recorded (ADR-0045).\n- Cash back earned is shown per card and in total, for this year and last year, and can be found in reports.\n- With a bank connection, a synced \"cash back\" or \"rewards\" row on the card or in checking is offered through *Use the bank's row*, so it isn't recorded twice.\n- Optional: a reward rate per card (for example 1.5%), to show an estimate for this month's spending on it.\n- Points that aren't cash yet are out of scope for now.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-7207285972",
       "source": "github",
       "title": "Hard Cate Cash",
@@ -299,6 +284,21 @@
       "title": "StockTradingEnv counts unfilled buys as trades when cash cannot cover one share",
       "url": "https://github.com/AI4Finance-Foundation/FinRL/issues/1519",
       "description": "### What happens\n\nIn [StockTradingEnv._buy_stock](https://github.com/AI4Finance-Foundation/FinRL/blob/f99a934d06d30f4816c2d06b4fcf79ce76081f60/finrl/meta/env_stock_trading/env_stocktrading.py#L182-L206), a positive price is enough to reach `self.trades += 1`, even if the cash available after fees buys zero shares. This inflates the reported trade count relative to the executed actions. In the two cases below the cash, holdings, reward and fees already agree with the recorded fills.\n\n### Reproduce on f99a934\n\nUsing the existing `make_env` helper in `unit_tests/environments/test_env_stocktrading.py` (initial cash 10,000 and hmax 100), add this test and run it with pytest.\n\n```python\ndef test_unaffordable_buy_is_not_a_trade():\n    env = make_env(np.array([[10_000.0, 50.0]] * 2))\n    env.reset()\n    state, reward, *_ = env.step(np.array([0.01, 0.0]))\n    assert state[0] == 10_000\n    assert reward == env.cost == 0\n    np.testing.assert_array_equal(env.actions_memory[-1], [0, 0])\n    assert env.trades == 0  # observed 1\n```\n\nOne share would cost 10,010 including the default 0.1% fee. A second example is two assets priced at 200 and 50 with zero fees and action `[1.0, 0.5]`. The first order fills 50 shares, consuming all cash. The second fills none. The recorded action is `[50, 0]` but the trade count is 2 instead of 1.\n\n### Proposed fix and verification\n\nReturn zero before changing the account when `buy_num_shares <= 0`. A positive partial fill still counts once. The [patch and regression tests](https://github.com/Aarav-Nagar/FinRL/commit/e83843f3c19ebc415fad8eb298c7b1f5749fdb44) include a subsequent sale and an array-aware comparison for an existing test that failed on the original reset observation. The two new cases failed before the change and pass afterward.\n\nTested on Windows, Python 3.12.10, NumPy 2.5.5, pandas 2.3.3, Gymnasium 1.4.0 and Stable-Baselines3 2.9.2. The environment suite passed with 33 passes, one skip and three expected failures. OpenAI Codex assisted with diagnosis, implementation, tests and this report.\n\r\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7207286378",
+      "source": "github",
+      "title": "Hard Cate Cash: select Zebra baseline and activation rule",
+      "url": "https://github.com/catecash/hard-cate-cash/issues/2",
+      "description": "## Scope\nChoose the upstream Zebra/Zcash release or exact commit from which the independent Catecash network will start. Specify which Zcash network upgrade rules apply at the first block and how later upstream upgrades are assessed. This is a fresh network with its own genesis, not a split that preserves existing Zcash or Catecash history and balances.\n\n## Done when\n- A reviewed, pinned source commit and first-block upgrade rule set are published with rationale and test vectors.\n- The fork contract explicitly retains Zcash monetary policy, reward schedule and supply, Equihash mining, difficulty adjustment, transaction validity, and transparent and shielded privacy rules.\n- The plan explicitly excludes legacy Catecash custom rewards, unlimited supply, 25-second timing, difficulty changes, and wide amount accounting.\n- The migration statement says existing Catecash history and balances are not imported or preserved by a fresh genesis.\n\nThis issue is the prerequisite for the chain identity and implementation issues. The existing Roadmap's legacy-chain release gates remain separate.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -443,19 +443,18 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-7229939501",
+      "id": "github-6498230500",
       "source": "github",
-      "title": "lock access: C: issue a fresh code after a paid booking",
-      "url": "https://github.com/rrahn/spind/issues/153",
-      "description": "Part of #65 · blocked by #151, #152\n\nAfter a paid booking is confirmed, give the new occupant a **fresh code**, so that last year's occupant can no longer open the locker. Booking for a new year opens only in the summer gap between two school years (see #150), so advancing the code at booking time never locks out a legitimate occupant.\n\n## Design (agreed 2026-12-24; replaces the fingerprint design of 2026-12-23)\n- Codes are **never stored** by Spind. The code system is the source of truth, and `current_code` is read live on reveal (#70).\n- The code state lives on `Locker`: `code_status` (`pending → ready | error`, empty until Spind first issues a code) plus `code_error`, a staff-only message. The unused `AccessCredential` model is dropped.\n- **One advance, one place.** In `check_payment.confirm()`, the branch that creates the `Booking` also sets the booked locker's code status to `pending`, and registers one `new_code` call via `transaction.on_commit`. The guardian's check and `reconcile_payments` both go through `confirm()`, and its row locks let only one of them create the booking, so a code is advanced at most once per booking. Nothing retries automatically.\n- Success → `ready`. Every failure (unmapped locker, `LockUnknown`, `CodeSystemUnavailable`, `OutcomeUnknown`, an unexpected exception) → `error` with a sanitized message (failure kind, lock id, HTTP status; never a code or a raw RAS answer). Staff handle it (#157). The callback never turns a paid booking into an error response.\n- **Rule for every later advance:** claim the locker with one conditional update on its code status, and only the request that wins the claim calls the code system: `ready → pending` for the guardian (#71), `error → pending` for staff (#157).\n- **Assumption:** a lock accepts the latest RAS code even when earlier advances were never entered. RAS describes a shared code algorithm, but no source confirms skipped steps; record the assumption in ADR 0004 and verify it on a physical lock.\n- The overview exposes `code_status` per current booking (no code, no message).\n- Out of scope: stalled `pending` (#156), staff re-issue (#157), django-auditlog (#158).\n\n## Definition of done\n- [ ] Stored in PostgreSQL (locker code status + message), visible in the overview response\n- [ ] Backend tests (`just test-db`) through the interface: success, each failure → `error`, guardian check racing `reconcile_payments` → one advance, rollback → no advance\n- [ ] Checked against seeded data with the simulator and with a RAS-mapped locker\n- [ ] Physical lock: after two advances without entering the first code, the newest code opens the lock\n- [ ] Docs updated: ADR 0004 (code provisioning after payment, skipped-code assumption), design doc\n",
-      "rewardUsd": 0,
+      "title": "Issue Refunds immediately, for the amount paid",
+      "url": "https://github.com/Kerr1st/cohort-005-project/issues/3",
+      "description": "Blocked by: #2\n\n## Problem\n- An eligible request only stores a `refunds` row with status `requested` (`app/routes/courses.$slug.refund.ts:216-223`).\n- Nothing ever approves it, returns money, or ends the Enrollment.\n- The amount uses the list price unless the Purchase was discounted (`app/routes/courses.$slug.refund.ts:206`, `app/routes/courses.$slug.tsx:492`). The email calls that \"the amount you paid\", while Settings shows `amountPaid`.\n\n## Scenario\nLiam paid $79, and the Instructor later reprices the course to $99. His email promises \"$99, the amount you paid\".\n\n## Expected behavior\nA Refund takes effect immediately. The Learner gets back exactly the amount they paid, and their Enrollment ends.\n\n## Acceptance criteria\n- [ ] The Refund is recorded with the amount equal to `amountPaid` and a timestamp.\n- [ ] The Enrollment ends, and the Learner can no longer open the course's lessons.\n- [ ] The confirmation email states the amount paid. It's still only logged, because no mail transport exists.\n- [ ] No more `requested` or \"pending\" state. The schema is simplified with a migration and the seed updated.\n- [ ] The Learner lands on a page showing what was refunded.\n- [ ] Tests cover the repricing scenario.\n\n## Out of scope\nA real payment provider (none exists), and refunds for Team Purchases (#12).\n\n---\n**Context:** terms follow `GLOSSARY.md`. The PR that fixes this should include `Closes #<this issue>`.",
+      "rewardUsd": 79,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
+      "expectedProfitUsd": 79,
+      "profitPerHourUsd": 948,
+      "eligible": true
     },
     {
       "id": "github-7125103488",

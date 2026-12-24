@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:43:52.145Z",
+  "generatedAt": "2026-12-24T10:38:07.790Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -219,21 +219,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-7161291189",
-      "source": "github",
-      "title": "[dup] Reward / Cash SPL proofs re-prove lean-svm SPL lemmas",
-      "url": "https://github.com/aeyakovenko/percolator-lean/issues/308",
-      "description": "- **Repo / labels:** aeyakovenko/percolator-lean · dup\n- **Copies (script cluster id, pass, copies with file:line and non-blank LOC; `identical` = stripped lines equal to the largest copy):**\n  - `F5` (fuzzy, 168 dup lines): `tokenTransferChecked_default_spl` Reward/Proofs/RewardBidCore.lean:170-428 (259 L, largest); `tokenTransferCheckedSigned_default_spl` Reward/Proofs/RewardCpiHelpers.lean:241-458 (218 L, 168 identical)\n  - `F21` (fuzzy, 85 dup lines): `defaultCpi_spl_auth` Core/Proofs/Cash.lean:62-147 (86 L, largest); `defaultCpi_spl_auth` Reward/Proofs/RewardBidCore.lean:81-166 (86 L, 85 identical)\n  - `A13` (alpha, 25 dup lines): `mulDiv64_memStackOr` Reward/Proofs/RewardHelpers.lean:115-139 (25 L, largest); `mulDiv64Ceil_memStackOr` Reward/Proofs/RewardHelpers.lean:141-165 (25 L, 22 identical)\n  - `F120` (fuzzy, 20 dup lines): `fwd_getSlot_plain` Reward/Proofs/RewardBidNV.lean:179-207 (29 L, largest); `fwd_getSlot_ok` Reward/Proofs/RewardHelpers.lean:451-478 (28 L, 20 identical)\n  - `F121` (fuzzy, 20 dup lines): `claim160_setup` Reward/Proofs/RewardClaimNV.lean:117-138 (22 L, largest); `claim160_setup_nosig` Reward/Proofs/RewardClaimNV.lean:140-161 (22 L, 20 identical)\n  - `F32` (fuzzy, 63 dup lines): `tokenTransferCheckedSigned_stackAbove_and_sp` Core/Proofs/LiquidateDslNVMode1FeeAux.lean:12-221 (210 L, largest); `tokenTransferCheckedSigned_general_frame` SVM:LeanSVM/Verify/SplTokenSpecs.lean:1697-1875 (179 L, 63 identical)\n  - `F39` (fuzzy, 52 dup lines): `transferInputs_canonical_after` Core/Proofs/Cash.lean:677-745 (69 L, largest); `transferInputs_after` SVM:LeanSVM/Verify/SplExitAuto.lean:68-134 (67 L, 52 identical)\n  - `F61` (fuzzy, 37 dup lines): `pv_donation_attack_unprofitable` PercolatorVault.lean:215-299 (82 L, largest); `dead_shares_inflation_bound` SVM:LeanSVM/Verify/SharePoolMath.lean:676-742 (67 L, 37 identical)\n  - (clusters A59: every copy already counted in an earlier cluster; each decl is counted once)\n  - `roMetas_none_writable'` / `roMetas_none_signer'` Verify/PromiseCoreWaveHandlersTradeMatcher.lean:508-520 copy `roMetas_none_writable` svm:LeanSVM/Verify/DslTrailAndMatcher.lean:557-561 (alpha A59); `Impl.trade6Roles` Core/Impl/TradeDsl.lean:167-170 = svm DslTrailAndMatcherTest.lean:28-31 (shortname S126)\n- **Single home:** lean-svm SplTokenSpecs / SplExitAuto / DslSplForward* (the SPL facts) and SharePoolMath (dead-shares bound)\n- **Change:** `defaultCpi_spl_auth` (Core/Proofs/Cash.lean:62-147 and Reward/Proofs/RewardBidCore.lean:81-166, 85 of 86 lines identical) moves to one place (Core/Proofs or lean-svm); `tokenTransferChecked*_default_spl` (Reward) and `tokenTransferCheckedSigned_stackAbove_and_sp` (Core/Proofs/LiquidateDslNVMode1FeeAux.lean:12-221) are replaced by the lean-svm `…_general_frame` / #22 forward lemmas; `pv_donation_attack_unprofitable` PercolatorVault.lean:215-299 by `SharePoolMath.dead_shares_inflation_bound`\n- **Depends on:** P-SPLFWD adoption (#22 / #34)\n\n---\nFrom the DSL sweep of percolator-lean a3360a7 (lean-svm pin 8e28b46): percolator-cli 77dcea8 `proof-ledger/dsl-sweep/` (draft DUP-34; method + data in `tools/` / `data/`).",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-7207285972",
       "source": "github",
       "title": "Hard Cate Cash",
@@ -299,6 +284,21 @@
       "title": "Reward Issue",
       "url": "https://github.com/nicktg0423/BossRewards/issues/1",
       "description": "Whenever I cash out I have to quit to main menu and get back in the run before I can see the rewards, its the only mod I have active and I tried it on every  game speed",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7131780658",
+      "source": "github",
+      "title": "StockTradingEnv counts unfilled buys as trades when cash cannot cover one share",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/issues/1519",
+      "description": "### What happens\n\nIn [StockTradingEnv._buy_stock](https://github.com/AI4Finance-Foundation/FinRL/blob/f99a934d06d30f4816c2d06b4fcf79ce76081f60/finrl/meta/env_stock_trading/env_stocktrading.py#L182-L206), a positive price is enough to reach `self.trades += 1`, even if the cash available after fees buys zero shares. This inflates the reported trade count relative to the executed actions. In the two cases below the cash, holdings, reward and fees already agree with the recorded fills.\n\n### Reproduce on f99a934\n\nUsing the existing `make_env` helper in `unit_tests/environments/test_env_stocktrading.py` (initial cash 10,000 and hmax 100), add this test and run it with pytest.\n\n```python\ndef test_unaffordable_buy_is_not_a_trade():\n    env = make_env(np.array([[10_000.0, 50.0]] * 2))\n    env.reset()\n    state, reward, *_ = env.step(np.array([0.01, 0.0]))\n    assert state[0] == 10_000\n    assert reward == env.cost == 0\n    np.testing.assert_array_equal(env.actions_memory[-1], [0, 0])\n    assert env.trades == 0  # observed 1\n```\n\nOne share would cost 10,010 including the default 0.1% fee. A second example is two assets priced at 200 and 50 with zero fees and action `[1.0, 0.5]`. The first order fills 50 shares, consuming all cash. The second fills none. The recorded action is `[50, 0]` but the trade count is 2 instead of 1.\n\n### Proposed fix and verification\n\nReturn zero before changing the account when `buy_num_shares <= 0`. A positive partial fill still counts once. The [patch and regression tests](https://github.com/Aarav-Nagar/FinRL/commit/e83843f3c19ebc415fad8eb298c7b1f5749fdb44) include a subsequent sale and an array-aware comparison for an existing test that failed on the original reset observation. The two new cases failed before the change and pass afterward.\n\nTested on Windows, Python 3.12.10, NumPy 2.5.5, pandas 2.3.3, Gymnasium 1.4.0 and Stable-Baselines3 2.9.2. The environment suite passed with 33 passes, one skip and three expected failures. OpenAI Codex assisted with diagnosis, implementation, tests and this report.\n\r\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -558,6 +558,20 @@
       "eligible": true
     },
     {
+      "id": "github-7240098025",
+      "source": "github",
+      "title": "[bounty] stdlib.websocket tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2824",
+      "description": "Claiming the recurring **$25 stdlib tutorial micro-bounty** from BOUNTIES.md for `stdlib/websocket.ltl`.\n\nI checked the open issues and PRs for a `stdlib.websocket` tutorial claim and found none.\n\nPlanned original, MIT-licensed deliverables:\n- `docs/blog/stdlib-websocket-tutorial.md` — an RFC 6455 walkthrough: handshake, frame structure, masking, and control frames.\n- `examples/stdlib_websocket.ltl` — a runnable WebSocket codec demo.\n- `tests/stdlib_websocket_tutorial.ltl` — pinned test vectors, including the RFC 6455 handshake example and representative masked/unmasked frames.\n\nI will sign off the commit, run the shipped example and vectors locally, and report the exact commands and results in the PR.\n\n**Disclosure:** AI-assisted implementation prepared for @Helper31; the contribution will be verified against `stdlib/websocket.ltl` before submission.",
+      "rewardUsd": 25,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
+    },
+    {
       "id": "github-7125067402",
       "source": "github",
       "title": "[bounty] stdlib.levenshtein tutorial",
@@ -577,20 +591,6 @@
       "title": "[bounty] stdlib.base64 tutorial",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/2794",
       "description": "Claiming the recurring $25 micro-bounty for a stdlib tutorial (stdlib/base64.ltl) per BOUNTIES.md. I checked open issues first: no existing stdlib.base64 tutorial claim found (http/calendar/async/mime/algorithms/channel/parsec/sys/promise/bigint are taken; base64 is not).\n\nDeliverables (original work, MIT-licensed, signed-off commits):\n- docs/blog/stdlib-base64-tutorial.md - why base64 exists, encode/decode, padding, URL-safe variant, sizing helpers, and the limits of is_valid (it does not check padding position - documented honestly).\n- examples/stdlib_base64.ltl - runnable example quoted in the tutorial.\n- tests/stdlib_base64_tutorial.ltl - pinned RFC 4648 vectors plus URL-safe/length/validity checks.\n\nDisclosure: AI-assisted draft, human-reviewed before submission.\nPayout preference: Ko-Fi / BTC-LN / GitHub Sponsors - details privately on merge, not in this issue. Please mark taken / confirm funded. Thanks!\n",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
-    },
-    {
-      "id": "github-7065162785",
-      "source": "github",
-      "title": "[bounty] stdlib.async tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2096",
-      "description": "Claiming the **$25 micro-bounty** for a `stdlib.async` tutorial per `BOUNTIES.md` (recurring: blog-post tutorial, runnable example + pinned test vector).\n\n**Angle:** Async primitives walkthrough: spawn/await patterns with deterministic pinned sequences.\n\nDeliverables: tutorial + runnable `.ltl` example + pinned `test_*` vectors (inline-mirror pattern per the known runner gap #260), signed-off commit, PR linked here. Logging in `BOUNTIES-LOG.md`.\n\nPayout: GitHub Sponsors / Ko-Fi / BTC-LN (details at payment).",
       "rewardUsd": 25,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

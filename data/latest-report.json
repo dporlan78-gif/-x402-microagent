@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:02:55.366Z",
+  "generatedAt": "2026-12-25T03:12:06.488Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -75,20 +75,6 @@
       "eligible": true
     },
     {
-      "id": "github-7074086203",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/49\n\n### 漏洞描述 / Description\n[BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gall\n\nBounty: $200\nLanguage: Python\nScore: 435.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n250 coins\n\n### 真实赏金（USD）/ Real Reward\n$200\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 200,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 200,
-      "profitPerHourUsd": 2400,
-      "eligible": true
-    },
-    {
       "id": "github-7074086033",
       "source": "github",
       "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
@@ -114,6 +100,20 @@
       "risk": 0.15,
       "expectedProfitUsd": 300,
       "profitPerHourUsd": 3600,
+      "eligible": true
+    },
+    {
+      "id": "github-7074086203",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/49\n\n### 漏洞描述 / Description\n[BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gall\n\nBounty: $200\nLanguage: Python\nScore: 435.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n250 coins\n\n### 真实赏金（USD）/ Real Reward\n$200\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 200,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 200,
+      "profitPerHourUsd": 2400,
       "eligible": true
     },
     {

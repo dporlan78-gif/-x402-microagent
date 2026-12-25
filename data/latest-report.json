@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:50:00.497Z",
+  "generatedAt": "2026-12-25T23:02:33.299Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -89,11 +89,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086033",
+      "id": "github-7074086379",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -103,11 +103,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086379",
+      "id": "github-7074086033",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -249,6 +249,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-6063692800",
+      "source": "github",
+      "title": "Reward Issue",
+      "url": "https://github.com/nicktg0423/BossRewards/issues/1",
+      "description": "Whenever I cash out I have to quit to main menu and get back in the run before I can see the rewards, its the only mod I have active and I tried it on every  game speed",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6845162179",
       "source": "github",
       "title": "Show the daily reward allowance per league",
@@ -269,21 +284,6 @@
       "title": "Build funded free-opportunity rewards with verified wallet settlement",
       "url": "https://github.com/josephruhangariyo96-bot/rwanda-ai-sales-agency/issues/636",
       "description": "## Member experience requested\nMembers should be able to tap Mine once, complete the official opportunity, then tap Claim and have a verified reward credited to their wallet without manual settings.\n\n## Current production/source findings (2026-12-25)\n- The Mine action currently creates an idempotent participation record; it does not execute proof-of-work mining.\n- The reward claim form accepts a claimed amount, asset, provider event/transaction hash and HTTPS evidence URL.\n- Claims are reviewed through the service-role-only `admin_review_crypto_reward_claim` RPC.\n- The production RPC marks a claim confirmed and writes an audit event, but does not credit a member wallet or create a wallet ledger transaction.\n- Production counts previously verified: 0 opportunity claims and 0 claims/settlements. Testnet faucets and testnet tokens are not withdrawable income.\n- No verified provider payout connection is currently established.\n\n## Required implementation\n1. Add a simple member flow: Mine opens the verified HTTPS provider URL; after the provider task is completed, Claim requests provider event ID / transaction hash / evidence (only fields required by the opportunity).\n2. Add funded campaign configuration with sponsor/provider, available reward budget, geography/eligibility, task, expiry, exact reward rule, proof method and payout asset/network.\n3. Implement a server-side, idempotent settlement transaction that credits the member wallet only after independent provider/sponsor payout verification and available campaign funds are confirmed.\n4. Keep pending/reviewing/confirmed/rejected/paid distinct; confirmed does not mean paid until ledger credit and payout state are committed.\n5. Prevent duplicate event IDs, replay, self-referral, budget overspend, negative balance, concurrent duplicate settlement and unauthorized member/admin access.\n6. Record append-only ledger entries and immutable audit events; calculate owner/referrer commissions only from verified realized net revenue under the established 20/0/80 or 15/5/80 rules. No commission on deposits, principal, testnet tokens, points, transfers or unverified rewards.\n7. Make no-reward / points-only campaigns explicit. Never manufacture cash or token balances when the sponsor has not funded the reward.\n8. Add SQL + integration tests for RLS, duplicate claim, concurrent settlement, rollback, campaign budget exhaustion, verified payout and commission split.\n\n## Launch gates\n- Do not enable cash-reward claims until funding source, payout verification, wallet ledger, legal review and security tests pass.\n- Do not label faucets, testnets, airdrops or participation tracking as actual mining.\n- Do not deploy or apply production migrations until CI and financial E2E tests pass.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6063692800",
-      "source": "github",
-      "title": "Reward Issue",
-      "url": "https://github.com/nicktg0423/BossRewards/issues/1",
-      "description": "Whenever I cash out I have to quit to main menu and get back in the run before I can see the rewards, its the only mod I have active and I tried it on every  game speed",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

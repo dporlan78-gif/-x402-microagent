@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:12:06.488Z",
+  "generatedAt": "2026-12-25T10:45:37.921Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -45,6 +45,20 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7265596520",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNT",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/117\n\n### 漏洞描述 / Description\n[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro\n\nBounty: $50\nLanguage: Python\nScore: 82.8\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 50,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 50,
+      "profitPerHourUsd": 600,
+      "eligible": true
     },
     {
       "id": "github-7082061102",
@@ -142,20 +156,6 @@
       "risk": 0.15,
       "expectedProfitUsd": 5000,
       "profitPerHourUsd": 60000,
-      "eligible": true
-    },
-    {
-      "id": "github-7068314777",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4495",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/39\n\n### 漏洞描述 / Description\n[BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore Ope\n\nBounty: $2000\nLanguage: Python\nScore: 4354.1\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4480\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n2500 coins\n\n### 真实赏金（USD）/ Real Reward\n$2,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 2000,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 2000,
-      "profitPerHourUsd": 24000,
       "eligible": true
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:45:37.921Z",
+  "generatedAt": "2026-12-25T17:50:00.497Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 19,
+  "eligible": 18,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -264,6 +264,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7268673379",
+      "source": "github",
+      "title": "Build funded free-opportunity rewards with verified wallet settlement",
+      "url": "https://github.com/josephruhangariyo96-bot/rwanda-ai-sales-agency/issues/636",
+      "description": "## Member experience requested\nMembers should be able to tap Mine once, complete the official opportunity, then tap Claim and have a verified reward credited to their wallet without manual settings.\n\n## Current production/source findings (2026-12-25)\n- The Mine action currently creates an idempotent participation record; it does not execute proof-of-work mining.\n- The reward claim form accepts a claimed amount, asset, provider event/transaction hash and HTTPS evidence URL.\n- Claims are reviewed through the service-role-only `admin_review_crypto_reward_claim` RPC.\n- The production RPC marks a claim confirmed and writes an audit event, but does not credit a member wallet or create a wallet ledger transaction.\n- Production counts previously verified: 0 opportunity claims and 0 claims/settlements. Testnet faucets and testnet tokens are not withdrawable income.\n- No verified provider payout connection is currently established.\n\n## Required implementation\n1. Add a simple member flow: Mine opens the verified HTTPS provider URL; after the provider task is completed, Claim requests provider event ID / transaction hash / evidence (only fields required by the opportunity).\n2. Add funded campaign configuration with sponsor/provider, available reward budget, geography/eligibility, task, expiry, exact reward rule, proof method and payout asset/network.\n3. Implement a server-side, idempotent settlement transaction that credits the member wallet only after independent provider/sponsor payout verification and available campaign funds are confirmed.\n4. Keep pending/reviewing/confirmed/rejected/paid distinct; confirmed does not mean paid until ledger credit and payout state are committed.\n5. Prevent duplicate event IDs, replay, self-referral, budget overspend, negative balance, concurrent duplicate settlement and unauthorized member/admin access.\n6. Record append-only ledger entries and immutable audit events; calculate owner/referrer commissions only from verified realized net revenue under the established 20/0/80 or 15/5/80 rules. No commission on deposits, principal, testnet tokens, points, transfers or unverified rewards.\n7. Make no-reward / points-only campaigns explicit. Never manufacture cash or token balances when the sponsor has not funded the reward.\n8. Add SQL + integration tests for RLS, duplicate claim, concurrent settlement, rollback, campaign budget exhaustion, verified payout and commission split.\n\n## Launch gates\n- Do not enable cash-reward claims until funding source, payout verification, wallet ledger, legal review and security tests pass.\n- Do not label faucets, testnets, airdrops or participation tracking as actual mining.\n- Do not deploy or apply production migrations until CI and financial E2E tests pass.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6063692800",
       "source": "github",
       "title": "Reward Issue",
@@ -294,21 +309,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-7207286378",
-      "source": "github",
-      "title": "Hard Cate Cash: select Zebra baseline and activation rule",
-      "url": "https://github.com/catecash/hard-cate-cash/issues/2",
-      "description": "## Scope\nChoose the upstream Zebra/Zcash release or exact commit from which the independent Catecash network will start. Specify which Zcash network upgrade rules apply at the first block and how later upstream upgrades are assessed. This is a fresh network with its own genesis, not a split that preserves existing Zcash or Catecash history and balances.\n\n## Done when\n- A reviewed, pinned source commit and first-block upgrade rule set are published with rationale and test vectors.\n- The fork contract explicitly retains Zcash monetary policy, reward schedule and supply, Equihash mining, difficulty adjustment, transaction validity, and transparent and shielded privacy rules.\n- The plan explicitly excludes legacy Catecash custom rewards, unlimited supply, 25-second timing, difficulty changes, and wide amount accounting.\n- The migration statement says existing Catecash history and balances are not imported or preserved by a fresh genesis.\n\nThis issue is the prerequisite for the chain identity and implementation issues. The existing Roadmap's legacy-chain release gates remain separate.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-7155247152",
       "source": "github",
       "title": "Issue with uploading paid RXP guides",
@@ -329,6 +329,21 @@
       "title": "Expose issued tenant bills and confirmed paid totals",
       "url": "https://github.com/Thel-nny/EleConSulit-Backend/issues/84",
       "description": "## User story\n\nAs a tenant, I want the service to return only my issued bills and confirmed annual payments so that drafts are not exposed and the paid total is accurate.\n\n## Acceptance criteria\n\n* **Given** my room has issued bills and drafts, **When** my bills are requested, **Then** the service returns only authorized issued bills with period, due date, amount, and status for browsing and filtering.\n* **Given** confirmed and unconfirmed payments span multiple years, **When** a year’s paid total is requested, **Then** the total includes only confirmed payments for that year.\n\n## Testing criteria\n\n* Verify that the service returns only authorized issued bills with period, due date, amount, and status for browsing and filtering when my bills are requested, given my room has issued bills and drafts.\n* Verify that the total includes only confirmed payments for that year when a year’s paid total is requested, given confirmed and unconfirmed payments span multiple years.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7272895004",
+      "source": "github",
+      "title": "v4: paid peering invoice issuance and kind-402 delivery",
+      "url": "https://github.com/cameri/nostream/issues/1673",
+      "description": "Part of #1495. Target: v4.\n\nDeliver a seller's paid-peering invoice over the authenticated peer connection, using the seller ledger from #1494.\n\n## v3 source\n\n- `src/services/peering-billing-service.ts` (`getAccess`, `ensureInvoice`, `accessFrom`, open-invoice/recheck behavior)\n- `src/services/payments-service.ts` (`sendPeeringInvoiceNotification`, `ensurePeeringInvoiceNotification`)\n- `src/handlers/subscribe-message-handler.ts` (invoice request filter and cooldown handling)\n- `src/utils/peering-billing.ts` (term snapshot, invoice filter, cooldown/recheck constants)\n- `test/unit/services/peering-billing-service.spec.ts`\n- `test/unit/handlers/subscribe-message-handler.spec.ts`\n\n## Scope\n\n- Resolve paid terms at the seller boundary: empty/all-zero terms are settlement-free (no invoice); exactly one positive supported term is paid; multiple/invalid/unsupported/sub-satoshi terms fail closed. Reuse the same free-vs-paid rule everywhere.\n- Add the seller billing service over `PeeringPaymentRepository`: `getAccess` for the access predicate and `ensureInvoice` for issuing/reusing a peering invoice. Reuse the existing invoice/payment-service creation path and the `purpose = peering` term snapshot from #1494.\n- Manage open invoice pointers on the seller row: reuse an open invoice, mark `invoiced` / `renewal_pending` per the ledger contract, handle expired invoices/recheck cooldown, and fail closed when payments are disabled. Do not add the lifecycle sweep here (#1496).\n- Publish the invoice as a relay-signed kind-402 event with the v3-compatible tags/content (peer `p`, `t=peering`, `i` for the invoice id, BOLT11 invoice, `expiration`). Republish only when no unexpired event for that invoice exists; never mint a second invoice for the same open pointer.\n- Allow an authenticated peer to subscribe to its invoice request (`kinds: [402]`, `#p: [peer]`, `#t: [\"peering\"]`, `limit: 1`) even without active access. The feed path stays subject to the sibling paid-feed gate (#1674); a mixed invoice+feed subscription must not bypass it.\n- Include cooldown/rate-limit handling for reissue (same refusal shape as v3) and keep failure messages operator-visible.\n\n## Acceptance\n\n- A peer with no active access gets no feed and receives its invoice request response/kind-402 notice over the authenticated connection when paid terms are configured.\n- Active/open invoice is reused; no duplicate invoice or duplicate kind-402; settlement-free peering produces no invoice; payments-disabled fails closed.\n- The kind-402 event is signed by the relay and carries the expected tags/content/expiration; republish is idempotent.\n- A malformed, expired, or cooling-down invoice request gets the documented refusal; a mixed invoice+feed filter is not exempt from gating.\n\n## Dependencies\n\n- Needs #1494 seller ledger/term fields and #1671.\n- Blocks #1674 and #1496 (lifecycle reads the same access/invoice helpers).\n- Do not duplicate #1498/#1499 buyer-side invoice payment/ingestion.\n\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -398,6 +413,21 @@
       "eligible": true
     },
     {
+      "id": "github-6939391700",
+      "source": "github",
+      "title": "v4: paid peering invoice delivery and paid-feed gating",
+      "url": "https://github.com/cameri/nostream/issues/1495",
+      "description": "Part of #1369. Target: **v4**.\n\nDeliver a seller's invoice over the authenticated peer connection and gate a paid feed on access. This is the bridge between the seller ledger and the peer sync worker.\n\n## v3 source\n\n- PR #1088 — deliver paid peering invoices, gate feeds on payment.\n- `src/services/peering-billing-service.ts`\n- `src/app/peering-sync-worker.ts`\n- `test/integration/features/peering/peering-sync.feature`\n\n## v4 scope\n\n- Issue the invoice as a kind-402 event over the authenticated connection.\n- Gate the paid feed on `active` access: an unpaid or lapsed peer receives the invoice or a gated response, not events.\n- Keep the free/paid distinction: exactly one positive term means paid.\n- Reuse the seller ledger from the previous slice.\n\n## Acceptance\n\n- A peer with no access gets no feed and receives the invoice.\n- A peer with active access receives the feed.\n- A peer whose access lapsed stops receiving the feed and gets a reason.\n- The v3 `peering-sync` behaviour has a Rust counterpart.\n\n## Dependencies\n\n- Needs the seller ledger.\n- Blocks the access-state slice.\n\n## Sub-issues\n\n- [ ] #1671 — peering peer recognition and NIP-77 server sessions\n- [ ] #1672 — outbound peering sync worker\n- [ ] #1673 — paid peering invoice issuance and kind-402 delivery\n- [ ] #1674 — paid-feed enforcement across REQ/COUNT/NIP-77\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-6896413338",
       "source": "github",
       "title": "Paid Finance issuance: checkout creates the licence grant",
@@ -426,35 +456,6 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-7061992186",
-      "source": "github",
-      "title": "feat: Partial Paid Leave (Annual Paid) based on salary component",
-      "url": "https://github.com/Mobioos/hrmsmob/issues/234",
-      "description": "> Issue d'origine : `https://github.com/frappe/hrms/issues/234`\n> Ouverte par `mujeerhashmi` le 2022-12-18\n\n---\n\nIn the gulf, employees have annual paid leave which is the basic salary of the employee.\r\nThe paid leave currently supports only a fraction of the total salary and is not based on salary components.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6498230500",
-      "source": "github",
-      "title": "Issue Refunds immediately, for the amount paid",
-      "url": "https://github.com/Kerr1st/cohort-005-project/issues/3",
-      "description": "Blocked by: #2\n\n## Problem\n- An eligible request only stores a `refunds` row with status `requested` (`app/routes/courses.$slug.refund.ts:216-223`).\n- Nothing ever approves it, returns money, or ends the Enrollment.\n- The amount uses the list price unless the Purchase was discounted (`app/routes/courses.$slug.refund.ts:206`, `app/routes/courses.$slug.tsx:492`). The email calls that \"the amount you paid\", while Settings shows `amountPaid`.\n\n## Scenario\nLiam paid $79, and the Instructor later reprices the course to $99. His email promises \"$99, the amount you paid\".\n\n## Expected behavior\nA Refund takes effect immediately. The Learner gets back exactly the amount they paid, and their Enrollment ends.\n\n## Acceptance criteria\n- [ ] The Refund is recorded with the amount equal to `amountPaid` and a timestamp.\n- [ ] The Enrollment ends, and the Learner can no longer open the course's lessons.\n- [ ] The confirmation email states the amount paid. It's still only logged, because no mail transport exists.\n- [ ] No more `requested` or \"pending\" state. The schema is simplified with a migration and the seed updated.\n- [ ] The Learner lands on a page showing what was refunded.\n- [ ] Tests cover the repricing scenario.\n\n## Out of scope\nA real payment provider (none exists), and refunds for Team Purchases (#12).\n\n---\n**Context:** terms follow `GLOSSARY.md`. The PR that fixes this should include `Closes #<this issue>`.",
-      "rewardUsd": 79,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 79,
-      "profitPerHourUsd": 948,
-      "eligible": true
     },
     {
       "id": "github-7125103488",

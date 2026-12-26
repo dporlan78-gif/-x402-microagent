@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:02:33.299Z",
+  "generatedAt": "2026-12-26T03:06:38.876Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -219,6 +219,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7281682204",
+      "source": "github",
+      "title": "Who earns a Referral reward, and what is it: subscription credit, cash, or both?",
+      "url": "https://github.com/ShahinRashidbayli/photograph-platform/issues/322",
+      "description": "## Question\n\nUsing [How can Fotolio reward referrals through Stripe Billing, and what do German tax and law require when paying partners?](https://github.com/ShahinRashidbayli/photograph-platform/issues/321): is the first slice a Studio referral, an affiliate partnership, or both? What is the reward (credit on Fotolio's own subscription or cash; a percentage or a fixed amount; once or recurring)? When is it earned (sign-up, end of the 14-day trial, first paid invoice, N paid months), and when is it taken back?\n\nAt launch no Studio has paid yet, so a Studio referral has no referrers on day one, while an affiliate with an audience of photographers does.\n\nSettle the name \"Referral reward\" (a working name at charting) and record it in `GLOSSARY.md`.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-7125146605",
       "source": "github",
       "title": "[P1][Bug] Avoid flights that consume the entire cash reward in timed Auto",
@@ -264,21 +279,6 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-6845162179",
-      "source": "github",
-      "title": "Show the daily reward allowance per league",
-      "url": "https://github.com/andreshere00/LaLiga-Fantasy-Builder/issues/98",
-      "description": "Part of #85. Wave 2, depends on #86, #88. **Blocks:** #101.\n\n## Problem\n\nThe daily login / ad-supported budget claim is €100,000 in Standard leagues and €200,000 in Premium leagues, per league per day. The app shows the cash balance but not whether today's reward is still available or how much it is worth.\n\n## Scope\n\n- Read route (only if #86 finds one rated Medium or High) under `/teams` or `/leagues`: claim status for today and amount. Read model `FlexibleModel`.\n- Market money panel: \"Daily reward: €200,000 available today\" or \"claimed\", per league, with a link to claim in the official app.\n- A claim action in this app only if #86 verifies a claim route that does not skip the rewarded ad; otherwise no claim button.\n- Money estimates do not count an unclaimed reward as available cash.\n\n## Considerations\n\n- Never automate the claim: no worker, CLI or browser-session flow may claim it.\n- If upstream exposes no status, show nothing rather than guessing from the tier.\n\n## Done when\n\n- [ ] Tests: Standard vs Premium amount from upstream, claimed vs available, no status → nothing shown.\n- [ ] Route tests follow the LaLiga checklist if a route was added.\n- [ ] `docs/frontend.md`, the relevant API README, OpenAPI, endpoint schemas and `CHANGELOG.md` updated.\n\n\n\n## Premium highlight (added with #127)\n\nEvery premium feature is shown in purple with a crown, in the light and the dark theme, using the primitives from #127 and never a raw colour. The Premium allowance (€200,000) is highlighted with the crown and purple; the Standard allowance (€100,000) is not.\n\n- [ ] Premium UI in this issue uses the shared premium primitives; a test asserts the crown and the premium class (or the accessible name \"Premium\") in both themes.\n- [ ] The same screens in a Standard league show no crown and no purple highlight.\n",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
       "id": "github-7268673379",
       "source": "github",
       "title": "Build funded free-opportunity rewards with verified wallet settlement",
@@ -294,11 +294,11 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-7131780658",
+      "id": "github-6845162179",
       "source": "github",
-      "title": "StockTradingEnv counts unfilled buys as trades when cash cannot cover one share",
-      "url": "https://github.com/AI4Finance-Foundation/FinRL/issues/1519",
-      "description": "### What happens\n\nIn [StockTradingEnv._buy_stock](https://github.com/AI4Finance-Foundation/FinRL/blob/f99a934d06d30f4816c2d06b4fcf79ce76081f60/finrl/meta/env_stock_trading/env_stocktrading.py#L182-L206), a positive price is enough to reach `self.trades += 1`, even if the cash available after fees buys zero shares. This inflates the reported trade count relative to the executed actions. In the two cases below the cash, holdings, reward and fees already agree with the recorded fills.\n\n### Reproduce on f99a934\n\nUsing the existing `make_env` helper in `unit_tests/environments/test_env_stocktrading.py` (initial cash 10,000 and hmax 100), add this test and run it with pytest.\n\n```python\ndef test_unaffordable_buy_is_not_a_trade():\n    env = make_env(np.array([[10_000.0, 50.0]] * 2))\n    env.reset()\n    state, reward, *_ = env.step(np.array([0.01, 0.0]))\n    assert state[0] == 10_000\n    assert reward == env.cost == 0\n    np.testing.assert_array_equal(env.actions_memory[-1], [0, 0])\n    assert env.trades == 0  # observed 1\n```\n\nOne share would cost 10,010 including the default 0.1% fee. A second example is two assets priced at 200 and 50 with zero fees and action `[1.0, 0.5]`. The first order fills 50 shares, consuming all cash. The second fills none. The recorded action is `[50, 0]` but the trade count is 2 instead of 1.\n\n### Proposed fix and verification\n\nReturn zero before changing the account when `buy_num_shares <= 0`. A positive partial fill still counts once. The [patch and regression tests](https://github.com/Aarav-Nagar/FinRL/commit/e83843f3c19ebc415fad8eb298c7b1f5749fdb44) include a subsequent sale and an array-aware comparison for an existing test that failed on the original reset observation. The two new cases failed before the change and pass afterward.\n\nTested on Windows, Python 3.12.10, NumPy 2.5.5, pandas 2.3.3, Gymnasium 1.4.0 and Stable-Baselines3 2.9.2. The environment suite passed with 33 passes, one skip and three expected failures. OpenAI Codex assisted with diagnosis, implementation, tests and this report.\n\r\n",
+      "title": "Show the daily reward allowance per league",
+      "url": "https://github.com/andreshere00/LaLiga-Fantasy-Builder/issues/98",
+      "description": "Part of #85. Wave 2, depends on #86, #88. **Blocks:** #101.\n\n## Problem\n\nThe daily login / ad-supported budget claim is €100,000 in Standard leagues and €200,000 in Premium leagues, per league per day. The app shows the cash balance but not whether today's reward is still available or how much it is worth.\n\n## Scope\n\n- Read route (only if #86 finds one rated Medium or High) under `/teams` or `/leagues`: claim status for today and amount. Read model `FlexibleModel`.\n- Market money panel: \"Daily reward: €200,000 available today\" or \"claimed\", per league, with a link to claim in the official app.\n- A claim action in this app only if #86 verifies a claim route that does not skip the rewarded ad; otherwise no claim button.\n- Money estimates do not count an unclaimed reward as available cash.\n\n## Considerations\n\n- Never automate the claim: no worker, CLI or browser-session flow may claim it.\n- If upstream exposes no status, show nothing rather than guessing from the tier.\n\n## Done when\n\n- [ ] Tests: Standard vs Premium amount from upstream, claimed vs available, no status → nothing shown.\n- [ ] Route tests follow the LaLiga checklist if a route was added.\n- [ ] `docs/frontend.md`, the relevant API README, OpenAPI, endpoint schemas and `CHANGELOG.md` updated.\n\n\n\n## Premium highlight (added with #127)\n\nEvery premium feature is shown in purple with a crown, in the light and the dark theme, using the primitives from #127 and never a raw colour. The Premium allowance (€200,000) is highlighted with the crown and purple; the Standard allowance (€100,000) is not.\n\n- [ ] Premium UI in this issue uses the shared premium primitives; a test asserts the crown and the premium class (or the accessible name \"Premium\") in both themes.\n- [ ] The same screens in a Standard league show no crown and no purple highlight.\n",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:21:56.594Z",
+  "generatedAt": "2026-12-27T15:26:25.053Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -61,20 +61,6 @@
       "eligible": true
     },
     {
-      "id": "github-7265596520",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNT",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/117\n\n### 漏洞描述 / Description\n[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro\n\nBounty: $50\nLanguage: Python\nScore: 82.8\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 50,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 50,
-      "profitPerHourUsd": 600,
-      "eligible": true
-    },
-    {
       "id": "github-7082061102",
       "source": "github",
       "title": "[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] ",
@@ -86,6 +72,20 @@
       "risk": 0.15,
       "expectedProfitUsd": 430,
       "profitPerHourUsd": 5160,
+      "eligible": true
+    },
+    {
+      "id": "github-7265596520",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNT",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/117\n\n### 漏洞描述 / Description\n[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro\n\nBounty: $50\nLanguage: Python\nScore: 82.8\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n62 coins\n\n### 真实赏金（USD）/ Real Reward\n$50\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 50,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 50,
+      "profitPerHourUsd": 600,
       "eligible": true
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:26:25.053Z",
+  "generatedAt": "2026-12-27T20:44:37.110Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -117,20 +117,6 @@
       "eligible": true
     },
     {
-      "id": "github-7074086379",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 300,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 300,
-      "profitPerHourUsd": 3600,
-      "eligible": true
-    },
-    {
       "id": "github-7074086203",
       "source": "github",
       "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
@@ -142,6 +128,20 @@
       "risk": 0.15,
       "expectedProfitUsd": 200,
       "profitPerHourUsd": 2400,
+      "eligible": true
+    },
+    {
+      "id": "github-7074086379",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 300,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 300,
+      "profitPerHourUsd": 3600,
       "eligible": true
     },
     {
@@ -369,6 +369,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7312467955",
+      "source": "github",
+      "title": "[Issue]: Make the paid agent connection warning easier to dismiss",
+      "url": "https://github.com/Pasta-Devs/Marinara-Engine/issues/11846",
+      "description": "## Summary\nThe paid account warning for agents using the default connection appears on every Marinara Engine refresh. Its existing setting is difficult to find, so users should be able to disable the warning from Settings or directly from the popup.\n\n## Expected behavior\nUsers should be able to find the warning preference in Settings and dismiss or disable the warning directly from its popup.\n\n## Actual behavior\nThe warning appears on every refresh, and its toggle is buried under Connections → Jobs (or All jobs) → Agents settings. Older versions place it under Connections → Defaults → Agents.\n\n## Steps to reproduce\n1. Configure multiple agents to use the default agent connection.\n2. Refresh Marinara Engine.\n3. Observe the warning: \"[bunch of agents] are all using the default agent connection, this may cause paid tokens to be used if this is a paid connection.\"\n4. Look for a setting to disable the warning in the main Settings menu.\n\n## Environment\n- Marinara Engine version: Not provided\n- Install type: Not provided\n- OS + version: Not provided\n- Browser or app shell: Not provided\n\n## Logs, screenshots, or video\nNo logs or attachments provided. The warning text is included above.\n\n## Additional context\nA maintainer identified the existing toggle as “Show paid account warning” under Connections → Jobs (or All jobs) → Agents settings. The requested improvements are to move the preference into Settings proper and add a “Do not show again” option to the popup.\n\nDiscord thread: How to get rid of this unnecessary warning message.\nDiscord thread link: https://discord.com/channels/1417099416812392641/1585544160247681104\nRequested by: DSBwizzard (dsbwizzard, Discord ID 362022164595212289)\n\n<details>\n<summary>Discord thread transcript (10 messages)</summary>\n\n```text\n[2026-12-24T06:26:25.789Z] Leytra: So I keep getting a warning saying \"[bunch of agents] are all using the default agent connection, this may cause paid tokens to be used if this is a paid connection\"\n\nAnd like... Yeah, they're using the default agent connection because that's the point of the default agent connection, I don't need the warning every single time I refresh ME.\n\nCan't find an option in the settings to turn that message off, so how do I banish it?\n[Discord message: https://discord.com/channels/1417099416812392641/1585544160247681104/1585544160247681104]\n\n[2026-12-24T14:04:48.783Z] Marinara: There was a setting for it.\n[Discord message: https://discord.com/channels/1417099416812392641/1585544160247681104/1585659516165427372]\n\n[2026-12-24T14:04:51.321Z] Marinara: AFAIK.\n[Discord message: https://discord.com/channels/1417099416812392641/1585544160247681104/1585659526810701906]\n\n[2026-12-24T18:25:35.647Z] Leytra: I don't think there is, or atleast I can't find it.\n[Discord message: https://discord.com/channels/1417099416812392641/1585544160247681104/1585725143869562993]\n\n[2026-12-24T18:26:23.846Z] Leytra: flipped through the whole settings menu and found nothing\n[Discord message: https://discord.com/channels/1417099416812392641/1585544160247681104/1585725346030813197]\n\n[2026-12-24T19:53:22.392Z] DSBwizzard: Let me look. I did the settings refactor and it may have been eaten by Codex.\n[Discord message: https://discord.com/channels/1417099416812392641/1585544160247681104/1585747234199441429]\n\n[2026-12-24T19:53:27.012Z] DSBwizzard: Gimme a few\n[Discord message: https://discord.com/channels/1417099416812392641/1585544160247681104/1585747253576990825]\n\n[2026-12-24T20:27:19.581Z] DSBwizzard: It’s buried in Connections.\n1. Open Connections → Jobs (or All jobs).\n2. Find Agents and click the sliders icon beside it.\n3. Turn off Show paid account warning.\nOn older versions, it’s under Connections → Defaults → Agents → Show paid connection warning.\n\nAfter the code freeze, I'll make this less hidden (I am going to rework Connections tab) and add a \"Do not show again\" in the popup directly.\n[Discord message: https://discord.com/channels/1417099416812392641/1585544160247681104/1585755778789281924]\n\n[2026-12-25T03:02:05.724Z] Leytra: much appreciated!\n[Discord message: https://discord.com/channels/1417099416812392641/1585544160247681104/1585855125673476097]\n\n[2026-12-27T15:42:47.155Z] DSBwizzard: Prof, this setting saying \"[bunch of agents] are all using the default agent connection, this may cause paid tokens to be used if this is a paid connection\" should be moved into Settings proper, not buried in Connections. Additionally, we should add a \"Do not show again\" in the popup directly.\n[Discord message: https://discord.com/channels/1417099416812392641/1585544160247681104/1586771335441420500]\n```\n\n</details>\n\n## Template check\n\nPlease **uncheck (untick)** the box below before submitting so we know you read the template. It is intentionally pre-checked:\n\n- [ ] I DID NOT read this template and provide the requested details.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-7188288397",
       "source": "github",
       "title": "Promote Cart for paid article series and magazine issues",
@@ -433,21 +448,6 @@
       "title": "Paid Finance issuance: checkout creates the licence grant",
       "url": "https://github.com/lawyerlabs/linchpin/issues/121",
       "description": "### Problem\nFinance ships locked in official builds, and nothing issues paid grants yet. The licensing authority already accepts signed billing events at `/v1/events` and serves receipts through `/v1/check`. The missing piece is payment, then a signed event, then the customer setting their installation credential.\n\n### Proposal\n1. **Checkout:** a hosted checkout page from the payment provider. Price and billing period to be decided.\n2. **Webhook handler** (a small service, or a route on the authority). It verifies the provider's signature, then sends a signed `/v1/events` with `installation`, `workspace`, `module: finance`, `active`, `paid_through` and an increasing `revision`. Renewals, cancellations and failed payments send new revisions.\n3. **Installation credential:** issue `LINCHPIN_INSTALLATION_TOKEN` to the buyer once, and store only its SHA-256 at the authority. Document how to add it to `/opt/linchpin/.env` and restart.\n4. **In the app:** the locked Finance screen links to checkout with the installation and workspace IDs filled in.\n\n### Open decisions\n- Payment provider (Stripe or another) and price.\n- Whether the installation credential is shown once after checkout or emailed.\n- Grace period after a failed payment before the grant goes inactive.\n\n### Acceptance\n- An end-to-end test with the provider's test mode: pay, grant, Finance unlocks; cancel, grant inactive, Finance locks.\n- Replaying a webhook does no harm, because revisions only increase.\n- `test-finance-unlock` passes against the demo using the real event path.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-7154368752",
-      "source": "github",
-      "title": "[Paid] Custom reminders",
-      "url": "https://github.com/Ditectrev/Daily-Plan-Week-Day-Calendar/issues/62",
-      "description": "This is a later paid idea. No price. Charging waits until the app has users. An ordinary reminder stays free, and it is a separate first-release issue.\n\nStatus: partly built.\n\nWhat the app does today: an alert lead can be saved on an item. The phone does not notify yet. There is no extra reminder, no reminder at a place, and no urgent alarm.\n\nWhat still needs to be done: extra reminders, a reminder at a place, and an urgent alarm.\n\nFrom `docs/calendar-competitor-features.md`. Todoist's free plan gives an automatic reminder when a task has a date and time. Custom reminders, including a chosen lead time, a place, or a repeating reminder, are Pro. Structured's free plan includes notifications and alerts. Custom notifications are Pro. Fantastical's free plan includes notifications. Urgent alarms are Premium.\n\nDo not build this in the first phone release.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

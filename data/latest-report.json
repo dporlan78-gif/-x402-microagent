@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:50:53.705Z",
+  "generatedAt": "2026-12-30T01:54:58.157Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -18,20 +18,6 @@
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
-      "id": "github-7227801457",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/81\n\n### 漏洞描述 / Description\n[BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popula\n\nBounty: $875\nLanguage: Python\nScore: 320.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n1093 coins\n\n### 真实赏金（USD）/ Real Reward\n$875\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 875,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 875,
-      "profitPerHourUsd": 10500,
-      "eligible": true
-    },
-    {
       "id": "github-6754702591",
       "source": "github",
       "title": "Bounty reward",
@@ -45,6 +31,20 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7227801457",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/81\n\n### 漏洞描述 / Description\n[BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popula\n\nBounty: $875\nLanguage: Python\nScore: 320.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n1093 coins\n\n### 真实赏金（USD）/ Real Reward\n$875\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 875,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 875,
+      "profitPerHourUsd": 10500,
+      "eligible": true
     },
     {
       "id": "github-7298858704",
@@ -103,11 +103,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086033",
+      "id": "github-7074086379",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -117,11 +117,11 @@
       "eligible": true
     },
     {
-      "id": "github-7074086379",
+      "id": "github-7074086033",
       "source": "github",
-      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/48\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/50\n\n### 漏洞描述 / Description\n[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa\n\nBounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n375 coins\n\n### 真实赏金（USD）/ Real Reward\n$300\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "rewardUsd": 300,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -442,11 +442,11 @@
       "eligible": true
     },
     {
-      "id": "github-6939391700",
+      "id": "github-6896413338",
       "source": "github",
-      "title": "v4: paid peering invoice delivery and paid-feed gating",
-      "url": "https://github.com/cameri/nostream/issues/1495",
-      "description": "Part of #1369. Target: **v4**.\n\nDeliver a seller's invoice over the authenticated peer connection and gate a paid feed on access. This is the bridge between the seller ledger and the peer sync worker.\n\n## v3 source\n\n- PR #1088 — deliver paid peering invoices, gate feeds on payment.\n- `src/services/peering-billing-service.ts`\n- `src/app/peering-sync-worker.ts`\n- `test/integration/features/peering/peering-sync.feature`\n\n## v4 scope\n\n- Issue the invoice as a kind-402 event over the authenticated connection.\n- Gate the paid feed on `active` access: an unpaid or lapsed peer receives the invoice or a gated response, not events.\n- Keep the free/paid distinction: exactly one positive term means paid.\n- Reuse the seller ledger from the previous slice.\n\n## Acceptance\n\n- A peer with no access gets no feed and receives the invoice.\n- A peer with active access receives the feed.\n- A peer whose access lapsed stops receiving the feed and gets a reason.\n- The v3 `peering-sync` behaviour has a Rust counterpart.\n\n## Dependencies\n\n- Needs the seller ledger.\n- Blocks the access-state slice.\n\n## Sub-issues\n\n- [ ] #1671 — peering peer recognition and NIP-77 server sessions\n- [ ] #1672 — outbound peering sync worker\n- [ ] #1673 — paid peering invoice issuance and kind-402 delivery\n- [ ] #1674 — paid-feed enforcement across REQ/COUNT/NIP-77\n",
+      "title": "Paid Finance issuance: checkout creates the licence grant",
+      "url": "https://github.com/lawyerlabs/linchpin/issues/121",
+      "description": "### Problem\nFinance ships locked in official builds, and nothing issues paid grants yet. The licensing authority already accepts signed billing events at `/v1/events` and serves receipts through `/v1/check`. The missing piece is payment, then a signed event, then the customer setting their installation credential.\n\n### Proposal\n1. **Checkout:** a hosted checkout page from the payment provider. Price and billing period to be decided.\n2. **Webhook handler** (a small service, or a route on the authority). It verifies the provider's signature, then sends a signed `/v1/events` with `installation`, `workspace`, `module: finance`, `active`, `paid_through` and an increasing `revision`. Renewals, cancellations and failed payments send new revisions.\n3. **Installation credential:** issue `LINCHPIN_INSTALLATION_TOKEN` to the buyer once, and store only its SHA-256 at the authority. Document how to add it to `/opt/linchpin/.env` and restart.\n4. **In the app:** the locked Finance screen links to checkout with the installation and workspace IDs filled in.\n\n### Open decisions\n- Payment provider (Stripe or another) and price.\n- Whether the installation credential is shown once after checkout or emailed.\n- Grace period after a failed payment before the grant goes inactive.\n\n### Acceptance\n- An end-to-end test with the provider's test mode: pay, grant, Finance unlocks; cancel, grant inactive, Finance locks.\n- Replaying a webhook does no harm, because revisions only increase.\n- `test-finance-unlock` passes against the demo using the real event path.",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,

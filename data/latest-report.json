@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:29:48.341Z",
+  "generatedAt": "2026-12-30T17:44:57.890Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -18,20 +18,6 @@
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
-      "id": "github-7227801457",
-      "source": "github",
-      "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
-      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/81\n\n### 漏洞描述 / Description\n[BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popula\n\nBounty: $875\nLanguage: Python\nScore: 320.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n1093 coins\n\n### 真实赏金（USD）/ Real Reward\n$875\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "rewardUsd": 875,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 875,
-      "profitPerHourUsd": 10500,
-      "eligible": true
-    },
-    {
       "id": "github-6754702591",
       "source": "github",
       "title": "Bounty reward",
@@ -45,6 +31,20 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
+    },
+    {
+      "id": "github-7227801457",
+      "source": "github",
+      "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
+      "description": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/81\n\n### 漏洞描述 / Description\n[BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popula\n\nBounty: $875\nLanguage: Python\nScore: 320.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n1093 coins\n\n### 真实赏金（USD）/ Real Reward\n$875\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "rewardUsd": 875,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 875,
+      "profitPerHourUsd": 10500,
+      "eligible": true
     },
     {
       "id": "github-7298858704",
@@ -354,6 +354,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7386085448",
+      "source": "github",
+      "title": "Bulk \"mark as paid\" must not overwrite paid transactions",
+      "url": "https://github.com/BrininhoBru/aque-web/issues/93",
+      "description": "## Problem Statement\n\nNo fechamento do mês, seleciono tudo e clico em \"Marcar como pago\". O app grava o valor previsto em todas\nas contas selecionadas, inclusive nas que eu já tinha pago com outro valor. Um clique troca todos os\nvalores reais do mês pelos previstos, e a mensagem de sucesso não dá nenhum sinal disso.\n\n## Solution\n\n\"Marcar como pago\" altera só as contas pendentes da seleção. As que já estão pagas ficam como estão, e a\nmensagem diz quantas foram marcadas.\n\n## User Stories\n\n1. Como pessoa da casa, quero selecionar tudo e marcar como pago sem alterar o que já paguei.\n2. Como pessoa da casa, quero que o valor real das contas pagas continue igual depois da ação em massa.\n3. Como pessoa da casa, quero saber quantas contas foram de fato marcadas.\n4. Como pessoa da casa, quero saber quando nenhuma conta selecionada estava pendente, para entender por que nada mudou.\n5. Como pessoa da casa, quero que as contas pendentes sejam marcadas com o valor previsto, como já é hoje.\n6. Como pessoa da casa, quero saber quantas falharam, para tentar de novo.\n7. Como pessoa da casa, quero que uma falha não impeça as outras de serem marcadas.\n8. Como pessoa da casa, quero que a seleção seja limpa no fim, como já é hoje.\n9. Como pessoa da casa, quero que contas selecionadas mas escondidas por um filtro não sejam alteradas, como já é hoje.\n\n## Implementation Decisions\n\n- A ação em massa considera só as contas selecionadas, visíveis e cujo status vai mudar.\n- Se nenhuma se encaixa, nada é enviado ao servidor e um aviso explica o motivo.\n- As contagens de sucesso e de falha usam só as contas enviadas.\n- Contas com exclusão aguardando ficam de fora (issue #92).\n- Nenhum endpoint novo: continua uma chamada por conta.\n\n## Testing Decisions\n\n- Um bom teste verifica quais contas geraram chamada e com que valor.\n- **Ponto de teste:** o componente de Lançamentos com HTTP simulado, no grupo atual de \"seleção múltipla\n  e ação em lote\"; nenhum ponto novo.\n- Casos: seleção mista, em que a conta paga com valor diferente não gera chamada; seleção só com pagas;\n  falha parcial com contagem certa; conta selecionada e filtrada fora da tela.\n\n## Out of Scope\n\n- Escolher o valor de cada conta na ação em massa.\n- Mostrar no botão quantas contas serão alteradas e acertar a contagem da barra de seleção (redesign).\n- Ação em massa no celular.\n\n## Further Notes\n\nO caminho inverso, \"Marcar como pendente\" em massa, está na issue #94.\n",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-7272895004",
       "source": "github",
       "title": "v4: paid peering invoice issuance and kind-402 delivery",
@@ -441,21 +456,6 @@
       "expectedProfitUsd": 48,
       "profitPerHourUsd": 576,
       "eligible": true
-    },
-    {
-      "id": "github-6896413338",
-      "source": "github",
-      "title": "Paid Finance issuance: checkout creates the licence grant",
-      "url": "https://github.com/lawyerlabs/linchpin/issues/121",
-      "description": "### Problem\nFinance ships locked in official builds, and nothing issues paid grants yet. The licensing authority already accepts signed billing events at `/v1/events` and serves receipts through `/v1/check`. The missing piece is payment, then a signed event, then the customer setting their installation credential.\n\n### Proposal\n1. **Checkout:** a hosted checkout page from the payment provider. Price and billing period to be decided.\n2. **Webhook handler** (a small service, or a route on the authority). It verifies the provider's signature, then sends a signed `/v1/events` with `installation`, `workspace`, `module: finance`, `active`, `paid_through` and an increasing `revision`. Renewals, cancellations and failed payments send new revisions.\n3. **Installation credential:** issue `LINCHPIN_INSTALLATION_TOKEN` to the buyer once, and store only its SHA-256 at the authority. Document how to add it to `/opt/linchpin/.env` and restart.\n4. **In the app:** the locked Finance screen links to checkout with the installation and workspace IDs filled in.\n\n### Open decisions\n- Payment provider (Stripe or another) and price.\n- Whether the installation credential is shown once after checkout or emailed.\n- Grace period after a failed payment before the grant goes inactive.\n\n### Acceptance\n- An end-to-end test with the provider's test mode: pay, grant, Finance unlocks; cancel, grant inactive, Finance locks.\n- Replaying a webhook does no harm, because revisions only increase.\n- `test-finance-unlock` passes against the demo using the real event path.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-7125103488",

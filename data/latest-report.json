@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:25:29.515Z",
+  "generatedAt": "2026-12-31T21:55:44.643Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -234,6 +234,21 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
+      "id": "github-7414171285",
+      "source": "github",
+      "title": "Data model: normalize prize amounts, currencies and non-cash rewards",
+      "url": "https://github.com/learnerforge/OPP-Track/issues/87",
+      "description": "Separate numeric amount, ISO currency, reward description and prize availability. Preserve original text and avoid guessing missing values. ## Context\nRepository-wide engineering backlog item identified during the 2026-12-31 OPP-Track audit.\n\n## Acceptance criteria\n- Document the contract and implementation boundaries.\n- Add automated regression/contract tests.\n- Keep generated catalogue data reproducible and avoid hand-editing generated JSON.\n- Surface actionable diagnostics in CI or the application.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
+    },
+    {
       "id": "github-7281682204",
       "source": "github",
       "title": "Who earns a Referral reward, and what is it: subscription credit, cash, or both?",
@@ -284,21 +299,6 @@
       "title": "Build funded free-opportunity rewards with verified wallet settlement",
       "url": "https://github.com/josephruhangariyo96-bot/rwanda-ai-sales-agency/issues/636",
       "description": "## Member experience requested\nMembers should be able to tap Mine once, complete the official opportunity, then tap Claim and have a verified reward credited to their wallet without manual settings.\n\n## Current production/source findings (2026-12-25)\n- The Mine action currently creates an idempotent participation record; it does not execute proof-of-work mining.\n- The reward claim form accepts a claimed amount, asset, provider event/transaction hash and HTTPS evidence URL.\n- Claims are reviewed through the service-role-only `admin_review_crypto_reward_claim` RPC.\n- The production RPC marks a claim confirmed and writes an audit event, but does not credit a member wallet or create a wallet ledger transaction.\n- Production counts previously verified: 0 opportunity claims and 0 claims/settlements. Testnet faucets and testnet tokens are not withdrawable income.\n- No verified provider payout connection is currently established.\n\n## Required implementation\n1. Add a simple member flow: Mine opens the verified HTTPS provider URL; after the provider task is completed, Claim requests provider event ID / transaction hash / evidence (only fields required by the opportunity).\n2. Add funded campaign configuration with sponsor/provider, available reward budget, geography/eligibility, task, expiry, exact reward rule, proof method and payout asset/network.\n3. Implement a server-side, idempotent settlement transaction that credits the member wallet only after independent provider/sponsor payout verification and available campaign funds are confirmed.\n4. Keep pending/reviewing/confirmed/rejected/paid distinct; confirmed does not mean paid until ledger credit and payout state are committed.\n5. Prevent duplicate event IDs, replay, self-referral, budget overspend, negative balance, concurrent duplicate settlement and unauthorized member/admin access.\n6. Record append-only ledger entries and immutable audit events; calculate owner/referrer commissions only from verified realized net revenue under the established 20/0/80 or 15/5/80 rules. No commission on deposits, principal, testnet tokens, points, transfers or unverified rewards.\n7. Make no-reward / points-only campaigns explicit. Never manufacture cash or token balances when the sponsor has not funded the reward.\n8. Add SQL + integration tests for RLS, duplicate claim, concurrent settlement, rollback, campaign budget exhaustion, verified payout and commission split.\n\n## Launch gates\n- Do not enable cash-reward claims until funding source, payout verification, wallet ledger, legal review and security tests pass.\n- Do not label faucets, testnets, airdrops or participation tracking as actual mining.\n- Do not deploy or apply production migrations until CI and financial E2E tests pass.",
-      "rewardUsd": 0,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 0,
-      "profitPerHourUsd": 0,
-      "eligible": false,
-      "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-6063692800",
-      "source": "github",
-      "title": "Reward Issue",
-      "url": "https://github.com/nicktg0423/BossRewards/issues/1",
-      "description": "Whenever I cash out I have to quit to main menu and get back in the run before I can see the rewards, its the only mod I have active and I tried it on every  game speed",
       "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
@@ -486,6 +486,20 @@
       "eligible": true
     },
     {
+      "id": "github-7414277058",
+      "source": "github",
+      "title": "[bounty] recurring-port-smith-numbers",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3542",
+      "description": "Claiming the **$25 recurring port micro-bounty** (BOUNTIES.md → *Recurring micro-bounties*: \"port any idiomatic 50-line Python/Go/Rust program to Lateralus (must compile with `lateralus c` and beat the original on wall time)\").\n\n**Program — Smith-number census.** A Smith number is a composite whose decimal digits sum to the same total as the digits of its prime factors, counted with multiplicity (4, 22, 27, 58, 85, 94, …). The Python reference factors every `n < 100_000` by trial division, prints the first ten Smith numbers and the total count.\n\n**Planned files**\n- `examples/ports/smith_numbers/reference.py` — the Python 3 original\n- `examples/ports/smith_numbers/port.ltl` — the Lateralus port (byte-identical output)\n- `examples/ports/smith_numbers/README.md` — reproduction steps, port notes, benchmark\n\n**Verification planned:** `lateralus check`, `lateralus run`, and `lateralus c` → C99 → `gcc -O2` binary all diffed against `reference.py`; best-of-7 wall-time comparison. Original work, MIT-licensed, signed-off commit. PR link will follow below.\n",
+      "rewardUsd": 25,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 25,
+      "profitPerHourUsd": 300,
+      "eligible": true
+    },
+    {
       "id": "github-7398424313",
       "source": "github",
       "title": "[bounty] stdlib.ringbuf tutorial",
@@ -583,20 +597,6 @@
       "profitPerHourUsd": 0,
       "eligible": false,
       "rejectionReason": "expected profit below threshold"
-    },
-    {
-      "id": "github-7064922647",
-      "source": "github",
-      "title": "[bounty] stdlib.mime tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2092",
-      "description": "Claiming the **$25 micro-bounty** for a `stdlib.mime` tutorial per `BOUNTIES.md` (recurring micro-bounty: blog-post tutorial, runnable example + pinned test vector).\n\n**Angle:** MIME sniffing and content-type handling: map bytes to types with deterministic fixtures.\n\n**Deliverables:** tutorial post + runnable `.ltl` example + pinned test vector in the repo's tutorial style, signed-off commit, PR linked here. Logging the claim in `BOUNTIES-LOG.md` as instructed.\n\nPayout: BTC/LN or Ko-Fi (confirm at payment).",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
     }
   ]
 }

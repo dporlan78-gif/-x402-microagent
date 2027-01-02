@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:53:40.609Z",
+  "generatedAt": "2027-01-02T15:27:53.203Z",
   "policy": {
     "dryRun": true,
     "maxSpendPerTaskUsd": 0,
@@ -14,7 +14,7 @@
     ]
   },
   "discovered": 40,
-  "eligible": 20,
+  "eligible": 18,
   "realMoneySpentUsd": 0,
   "opportunities": [
     {
@@ -444,18 +444,19 @@
       "rejectionReason": "expected profit below threshold"
     },
     {
-      "id": "github-7000650020",
+      "id": "github-7436858116",
       "source": "github",
-      "title": "Paid invoices",
-      "url": "https://github.com/marianbasarab/accountable/issues/4",
-      "description": "## Problem\n\nTo see which invoices have been paid, a teammate opens Invoices and picks the Paid filter every time. Nowhere lists only the invoices that are fully paid, with when each was paid and how long the customer took.\n\n## Proposed outcome\n\nA **Paid invoices** section, with its own link in the top bar straight after Invoices, at `/invoices/paid`.\n\n- It lists only paid invoices: issued, not void, with payments that add up to the total (V3). No drafts, part-paid, overdue or void invoices.\n- Its columns are Number, Organization, Deal, Issued, Paid on, Days to pay and Total. Paid on is the date of the payment that cleared the invoice. Days to pay counts from the issue date to that day.\n- It's sorted newest Paid on first. Every column sorts, as in the other tables (T3).\n- It has a search box like the other tables, matching the number, the organization and the deal.\n- Above the table, one line gives the total of the invoices listed and how many there are, such as \"$48,250.00 paid across 12 invoices\". It follows the search.\n- Choosing a row opens that invoice's own page.\n- With none, it says \"No paid invoices yet.\"\n\n## Constraints\n\n- It reads only: no new tables and no migration. The page and the Invoices table's Paid filter decide \"paid\" by the same rule, so they always list the same invoices.\n- The top bar now has ten sections. All ten must fit on one line at 1280px wide and every width above, in light and dark mode (N1, Q2), with no wrapping and nothing cut off. Every test that counts the top bar's links or lists its sections changes with it.\n- It follows the brand skill and the other tables' layout, works by keyboard with a visible focus ring, and leaves nothing in the console.\n- At the Q1 limits, 1,000 invoices and 1,500 payments, the page opens in under a second.\n\n## Not in this change\n\n- Recording, deleting or editing payments from this page\n- Exporting the list, or filtering it by dates\n- Changes to the Invoices page itself\n\n## Success criteria\n\n1. Paid invoices is in the top bar straight after Invoices. All ten links are on one line at 1280 by 720, in light and dark mode.\n2. On the sample data, the page lists exactly the invoices the Invoices table's Paid filter counts, with the same count.\n3. Recording the payment that clears an invoice puts it on the page. Deleting that payment takes it off.\n4. Choosing a row opens the invoice's page, and the total line matches the rows listed, also after a search.\n5. Backend, frontend and end-to-end tests cover the above.\n",
-      "rewardUsd": 48,
+      "title": "EPIC 7: Getting paid",
+      "url": "https://github.com/cloudmanic/app.skyclerk.com/issues/75",
+      "description": "## What this epic delivers\n\nAn invoice is only useful when the money arrives and the books show it. This epic covers both ways to get\npaid, and keeps the ledger right in each case:\n\n- **By hand.** The owner got a check, cash or a bank transfer, and records it on the invoice. Part payments\n  are normal.\n- **Online.** The client opens the public invoice page, presses Pay, and pays by card or from a US bank\n  account (ACH) on a page hosted by Stripe. The money goes straight to the owner's own Stripe account.\n\nEvery payment that succeeds becomes income in the ledger, once. Stripe fees, refunds and disputes become\nledger entries of their own.\n\nThe epic also repairs the Stripe code Skyclerk already has: it moves to the current SDK, and the existing\ncharge import learns to handle guest payments, slow bank payments, every currency, and invoice payments.\n\n## What a user sees when it is done\n\n- \"Record payment\" on an invoice, and a Payments section that lists what came in and what is left.\n- A payment shows up in the ledger by itself, under the client, in the category the owner chose.\n- Settings has an Online payments screen: connect Stripe, and choose cards, bank payments, both or neither.\n- The client sees a Pay button on the invoice page, and a clear message for every outcome.\n- A bank payment that takes days to clear shows \"Payment pending\". It counts as paid only when it clears.\n- A refund or a dispute made in Stripe appears on the invoice and in the ledger.\n\n## Decisions that govern this epic\n\n1. **The owner is the seller.** The owner links their own Stripe account with Stripe Connect (OAuth, Standard\n   account, `read_write`). Payments are direct charges on that account. Skyclerk never holds money. A platform\n   fee exists as a config value and is 0.\n2. **Stripe hosts the payment page.** Card and bank numbers never touch Skyclerk. There is one Checkout Session\n   per attempt and at most one live attempt per invoice.\n3. **Stripe is the source of truth for online payments.** The webhook, the page the client returns to and a\n   sweep job all call one reconcile function. It fetches the objects from Stripe and applies what it finds.\n   Running it twice changes nothing.\n4. **Online payment is always for the full balance.** Part payments are recorded by hand.\n5. **A payment is never edited.** Remove it and record it again. A payment that came through Stripe cannot be\n   removed in Skyclerk; it is refunded in Stripe.\n6. **Totals are recalculated from the payments, never added to.**\n7. **Nobody can overpay by hand.** The API refuses it with 422. If a check and a bank debit cross in the post,\n   Skyclerk records what really arrived and shows \"Overpaid by …\". It never refunds by itself.\n8. **One way into the ledger.** Every ledger entry that comes from a payment goes through one posting function\n   and has a row in `payment_ledger_entries`. That row stops a second posting.\n9. **Cash basis.** Income is dated the day the money arrived. A bank debit counts on the day it cleared. The\n   full amount is income, sales tax included, and the Stripe fee is a separate expense.\n10. **The methods are the owner's choice**: a business default (cards on, ACH off at first) and a choice on\n    each invoice. A method works only when it is on for the business **and** on for the invoice. An owner or an\n    admin can change these settings. Only the owner can connect or disconnect Stripe.\n11. **Money is whole cents** everywhere except in the ledger itself. A cent is always one hundredth, also for\n    currencies without cents: ¥1,234 is `123400` (1.02 (#13)). Amounts are converted where they enter or leave Stripe, with\n    `money.MinorUnits` and `money.FromMinorUnits` of 1.02 (#13).\n\n## Out of scope\n\n- PayPal and any processor other than Stripe. Bank transfers that the client pushes to an account number given\n  by Stripe. Debit schemes outside the US.\n- Client-chosen part payments online, saved cards, autopay, a platform fee above 0.\n- Answering a dispute inside Skyclerk. The owner does that in the Stripe Dashboard.\n- Converting between currencies.\n- Splitting sales tax out of the ledger income.\n- Deposits held for later work: 9.05 (#109).\n\n## Build order\n\nAll but the last two are CORE.\n\n| Issue | Kind | What it gives |\n|---|---|---|\n| 7.01 (#76) Record payments by hand | FULL | The payments API, the \"Record payment\" sheet, and the Payments section on the invoice |\n| 7.02 (#77) Post payments to the ledger | API | One posting function, one income entry per payment, taken back on removal |\n| 7.03 (#78) Confirm the Stripe Connect registration | TASK | A person checks the Stripe Dashboard. The answer decides how 7.06 (#81) is built |\n| 7.04 (#79) Move all Stripe code to the current Go SDK, with a fake Stripe server for tests | API | One shared client, and tests without a network |\n| 7.05 (#80) Make the existing Stripe charge import safe | API | Guests, slow bank payments, currencies without cents, no double counting |\n| 7.06 (#81) Connect and disconnect Stripe with payment access | API | Status, what the Stripe account can take, \"reconnect to take payments\" |\n| 7.07 (#82) Payment settings and payment methods per invoice | API | The choices of the business and of each invoice, and the `online_payment` block |\n| 7.08 (#83) Payment attempts and the reconcile function | API | The tables, the state rules, the fee, and payments that need a look |\n| 7.09 (#84) Start a payment and report its status | API | The public `pay` and `payment-status` endpoints |\n| 7.10 (#85) Stripe Connect webhook and payment sweep | API | Signature, event log, retries, missing fees |\n| 7.11 (#86) Invoice rules while a payment is live | API | What may change while a client is paying |\n| 7.12 (#87) Online payments screen and the payment methods of each invoice | UI | Connect, choose methods, and the toggles on each invoice |\n| 7.13 (#88) Pay on the public invoice page | UI | The Pay button and every state after it |\n| 7.14 (#89) Refunds and disputes on the invoice and in the ledger | FULL | Money that goes back, shown and booked |\n| 7.15 (#90) Online payment emails, and sample data without Stripe keys | FULL | Received, bank payment started, failed; previews that need no Stripe |\n| 7.16 (#91) Go-live checklist for online payments | TASK | Test script, live keys, one real card and one real bank payment |\n| 7.17 (#92) Refund an online payment from Skyclerk | FULL, LATER | A Refund button |\n| 7.18 (#93) Let the customer pay the credit card fee | FULL, LATER | The card fee on top of the invoice |\n\n1. Start 7.03 (#78) on the first day. It needs a person and may need an answer from Stripe, and it blocks 7.06 (#81).\n2. 7.01 (#76), then 7.02 (#77). They need no Stripe work and are useful alone.\n3. 7.04 (#79), then 7.05 (#80), beside them. 7.05 (#80) must be live before 7.09 (#84) is, so that the import leaves invoice\n   payments to this epic.\n4. 7.06 (#81), 7.07 (#82), 7.08 (#83), 7.09 (#84), in this order. Then 7.10 (#85) and 7.11 (#86).\n5. 7.12 (#87) and 7.13 (#88) can be built side by side. Then 7.14 (#89) and 7.15 (#90).\n6. 7.16 (#91) is last. Nobody outside our test accounts pays online before it is done.\n\n## What a person must do\n\n- **7.03 (#78)**: look in the Stripe Dashboard, answer the questions of that issue, and add two secrets to the deploy.\n- **7.16 (#91)**: set the live keys and the webhook, and make one real card payment and one real bank payment.\n- **7.18 (#93)**: before any code, check that Stripe offers card fees to our kind of account, and ask a lawyer about\n  the rules.\n\n## Endpoints\n\nUnder `/api/v3/:account`:\n\n| Endpoint | Issue |\n|---|---|\n| `GET` and `POST /invoices/:id/payments`, `DELETE /invoice-payments/:id` | 7.01 (#76) |\n| `GET` and `DELETE /stripe/connection`, `POST /stripe/connect`, `GET /stripe/authorize` | 7.06 (#81) |\n| `GET` and `PUT /payment-settings`, `PUT /invoices/:id/payment-methods` | 7.07 (#82) |\n| `GET /payment-reviews`, `POST /payment-reviews/:id/done` | 7.08 (#83) |\n| `POST /invoice-payments/:id/refund` | 7.17 (#92) |\n\nNot under an account: `GET /stripe/auth/callback` (7.06 (#81)), `POST /public/invoices/:token/pay` and\n`GET /public/invoices/:token/payment-status` (7.09 (#84)), `POST /webhooks/stripe-connect` (7.10 (#85)), and the two card\nfee calls of 7.18 (#93).\n\n## Rules every issue here follows\n\n- One function posts to the ledger (7.02 (#77)). One function turns Stripe's answer into payments (7.08 (#83)).\n- A transaction takes the write lock when it starts (1.02 (#13)). Read the invoice and the payment again inside it.\n- No call to Stripe and no email is sent while a transaction is open.\n- The same event, press or retry may come twice. The second time changes nothing.\n- A table, a field, a status or an error code has one name. The issue that creates it decides it.\n",
+      "rewardUsd": 0,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
       "risk": 0.15,
-      "expectedProfitUsd": 48,
-      "profitPerHourUsd": 576,
-      "eligible": true
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-7125103488",
@@ -470,6 +471,21 @@
       "expectedProfitUsd": 25,
       "profitPerHourUsd": 300,
       "eligible": true
+    },
+    {
+      "id": "github-7449833344",
+      "source": "github",
+      "title": "[bounty] benchmark-ingest",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3679",
+      "description": "Claiming this bounty: benchmark-ingest.\n\nPlan: implement the five micro-benchmarks (xxhash64 on 2MB, lz4 on 4MB, chacha20 on 1MB, aho_corasick with 1000 patterns on 1MB, radix_sort on 100k) plus Python and Node reference implementations using the same inputs and outputs, with a results file, per BOUNTIES.md.\n\nPR will follow in this issue.",
+      "rewardUsd": 0,
+      "estimatedCostUsd": 0,
+      "estimatedTimeSeconds": 300,
+      "risk": 0.15,
+      "expectedProfitUsd": 0,
+      "profitPerHourUsd": 0,
+      "eligible": false,
+      "rejectionReason": "expected profit below threshold"
     },
     {
       "id": "github-7437754336",
@@ -575,20 +591,6 @@
       "title": "[bounty] stdlib.bloom tutorial",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/3614",
       "description": "Hi, I am zhujonas. I would like to claim the $25 recurring micro-bounty from BOUNTIES.md: write a tutorial blog post for a single stdlib module — `stdlib.bloom`.\n\nProposed topic: using a Bloom filter to deduplicate a reading list (probabilistic membership checks, false positives, and choosing filter parameters). The tutorial will include a runnable example and a pinned test vector, as required.\n\nBefore I start, could a maintainer please confirm:\n1. This topic is not already taken/assigned to someone else;\n2. The $25 bounty funds are available for this tutorial;\n3. Whether AI-assisted contributions are eligible for this bounty;\n4. Whether payment via Ko-Fi or PayPal can be sent to mainland China.\n\nThank you!",
-      "rewardUsd": 25,
-      "estimatedCostUsd": 0,
-      "estimatedTimeSeconds": 300,
-      "risk": 0.15,
-      "expectedProfitUsd": 25,
-      "profitPerHourUsd": 300,
-      "eligible": true
-    },
-    {
-      "id": "github-7398292707",
-      "source": "github",
-      "title": "[bounty] recurring-port-prime-count",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/3450",
-      "description": "Claiming the recurring $25 port micro-bounty (BOUNTIES.md): port an idiomatic ~40-line Python program to Lateralus.\n\nProgram: prime counting by trial division — count primes <= 300000 and print count + sum. Compiles with `lateralus c`; the C99 binary beats CPython on wall time (~24x). PR follows.",
       "rewardUsd": 25,
       "estimatedCostUsd": 0,
       "estimatedTimeSeconds": 300,
